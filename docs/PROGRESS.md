@@ -1,5 +1,13 @@
 # Migration progress
 
+## Completed (2026-11-28) — Batch 12
+
+- **Hand rewrites (12 templates):** Postfix DMARC report parsing (`security/compliance-nis2-gdpr`); authorized forensics documentation (`security/forensics`); SIEM and SOC alert triage (`security/siem-soc`); backend API MCP focus; coding MCP focus; developer database workflow; design-to-code workflow; frontend MCP focus; game development workflow; Git and GitHub workflow; technical documentation workflow; testing MCP focus. Each now has a full-sentence system prompt, numbered workflow, tool stack, definition of done, security notes, pitfalls, and two self-written examples; new URLs checked for HTTP 200.
+- **Title fix:** `academic-workflow` title changed from the leftover German "Akademische Literatursuche" to "Academic Literature Search" (source frontmatter, `INDEX.md`, `catalog.json`).
+- **Quality backlog:** **108 → 96** entries in `scripts/quality_backlog.txt`.
+- **Validator:** `python3 scripts/validate_and_index.py` and `--check` — 0 errors; regenerated `INDEX.md` and root `catalog.json`.
+- **Template total:** unchanged at **296** templates, **27** domains, **199** categories.
+
 ## Completed (2026-11-28) — Batch 11
 
 - **Eight new templates (thin domains):** KiCad BOM, ERC, and DRC pre-fab review with kicad-cli (`hardware-embedded/cad`); ESPHome device YAML review before flashing (`hardware-embedded/arduino-esp32`); NDA and terms-of-service change diff with lawyer boundary (`legal-admin/contracts`); rental application document checklist with fair-housing wording notes (`real-estate/property-search`); weekly sleep and workout review from wearable exports, explicitly not medical advice (`health-fitness/health-data-organization`); job description bias and clarity review citing EEOC and Gender Decoder (`hr-recruiting/job-postings`); flight disruption rebooking and EU passenger-rights checklist (`travel-events/flights-hotels`); personal subscription audit from statements and receipts (`personal-lifestyle/household`).
@@ -104,6 +112,6 @@
 
 ## Backlog (next)
 
-1. **Hand rewrites for `scripts/quality_backlog.txt`:** Work through the 152 backlog templates in small batches; shrink the backlog as each template passes all quality gates without mechanical padding.
+1. **Hand rewrites for `scripts/quality_backlog.txt`:** Work through the remaining 96 backlog templates in small batches; shrink the backlog as each template passes all quality gates without mechanical padding.
 2. **Example richness:** Expand short expected-output blocks with domain-specific outcomes while rewriting backlog templates.
 3. **Optional:** Add validator coverage for broken workflow placeholder lines (corrupted migration fragments) when found in future audits.

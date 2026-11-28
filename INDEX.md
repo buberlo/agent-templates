@@ -1021,7 +1021,7 @@ Auto-generated. **27** domains, **199** categories, **296** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `academic-workflow` | Akademische Literatursuche | hermes, generic | low | 2 |
+| `academic-workflow` | Academic Literature Search | hermes, generic | low | 2 |
 
 ### `research-knowledge/grounded-citations` (1)
 
@@ -1187,7 +1187,7 @@ Auto-generated. **27** domains, **199** categories, **296** templates.
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `compliance-nis2-gdpr-mcp-focus` | Compliance, NIS2 and GDPR: MCP/skill focus | hermes, generic-mcp-agents | medium | 2 |
-| `email-postfix-dmarc-parse` | DMARC-Reports auswerten | hermes, generic-mcp-agents, generic | low | 2 |
+| `email-postfix-dmarc-parse` | DMARC aggregate report analysis | hermes, grokbot, generic-mcp-agents | low | 2 |
 
 ### `security/forensics` (1)
 
@@ -1240,7 +1240,7 @@ Auto-generated. **27** domains, **199** categories, **296** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `backend-apis-mcp-focus` | Backend and APIs: MCP/Skill Focus | hermes, claude-code, cursor… | medium | 2 |
+| `backend-apis-mcp-focus` | Backend and APIs: MCP/Skill Focus | hermes, grokbot, claude-code… | medium | 2 |
 | `backend-apis-workflow` | Backend and APIs | hermes, claude-code, cursor… | low | 2 |
 
 ### `software-development/code-review` (2)
@@ -1254,7 +1254,7 @@ Auto-generated. **27** domains, **199** categories, **296** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `coding-mcp-focus` | Coding: MCP/Skill-Fokus | hermes, claude-code, cursor… | low | 2 |
+| `coding-mcp-focus` | Coding: MCP and skills focus | hermes, claude-code, cursor… | low | 2 |
 | `coding-workflow` | Coding | hermes, claude-code, cursor… | low | 2 |
 
 ### `software-development/databases-dev` (3)
@@ -1262,21 +1262,21 @@ Auto-generated. **27** domains, **199** categories, **296** templates.
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `databases-dev-mcp-focus` | Datenbanken (Entwicklung): MCP/Skill-Fokus | hermes, claude-code, cursor… | medium | 2 |
-| `databases-dev-workflow` | Datenbanken (Entwicklung) | hermes, claude-code, cursor… | medium | 2 |
+| `databases-dev-workflow` | Databases (Development) | hermes, grokbot, claude-code… | medium | 2 |
 | `supabase-migration-review-rollback-v1` | Supabase MCP schema migration review with rollback plan | cursor, claude-code, hermes… | high | 2 |
 
 ### `software-development/design-to-code` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `design-to-code-workflow` | Design to Code | hermes, claude-code, cursor… | low | 2 |
+| `design-to-code-workflow` | Design to Code | hermes, grokbot, claude-code… | low | 2 |
 | `figma-dev-mode-component-impl-v1` | Figma MCP Dev Mode design-to-component implementation | cursor, claude-code, grokbot… | medium | 2 |
 
 ### `software-development/frontend` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `frontend-mcp-focus` | Frontend: MCP/Skill-Fokus | hermes, claude-code, cursor… | low | 2 |
+| `frontend-mcp-focus` | Frontend debugging with MCP browser tools | hermes, grokbot, claude-code… | low | 2 |
 | `frontend-workflow` | Frontend | hermes, claude-code, cursor… | low | 2 |
 
 ### `software-development/game-dev` (1)
@@ -1289,7 +1289,7 @@ Auto-generated. **27** domains, **199** categories, **296** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `git-github-workflow` | Git and GitHub | hermes, claude-code, cursor… | medium | 2 |
+| `git-github-workflow` | Git and GitHub | hermes, grokbot, claude-code… | medium | 3 |
 
 ### `software-development/mobile-apps` (1)
 
@@ -1308,14 +1308,14 @@ Auto-generated. **27** domains, **199** categories, **296** templates.
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `tech-docs-mcp-focus` | Technical documentation: MCP/skill focus | hermes, claude-code, cursor… | low | 2 |
-| `tech-docs-workflow` | Technical documentation | hermes, claude-code, cursor… | low | 2 |
+| `tech-docs-workflow` | Technical documentation | hermes, grokbot, claude-code… | low | 2 |
 
 ### `software-development/testing` (3)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `playwright-e2e-authoring-flaky-triage-v1` | Playwright MCP E2E test authoring and flaky-test triage | cursor, claude-code, hermes… | medium | 2 |
-| `testing-mcp-focus` | Testing: MCP/Skill-Fokus | hermes, claude-code, cursor… | low | 3 |
+| `testing-mcp-focus` | Testing: MCP and skill focus | hermes, claude-code, cursor… | low | 2 |
 | `testing-workflow` | Testing | hermes, claude-code, cursor… | low | 3 |
 
 ## Domain: `travel-events` (7 templates)
