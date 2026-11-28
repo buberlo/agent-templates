@@ -1,6 +1,6 @@
 ---
 id: academic-workflow
-title: "Akademische Literatursuche"
+title: "Academic Literature Search"
 domain: research-knowledge
 category: academic
 tags:

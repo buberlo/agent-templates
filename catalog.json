@@ -5800,7 +5800,7 @@
     },
     {
       "id": "academic-workflow",
-      "title": "Akademische Literatursuche",
+      "title": "Academic Literature Search",
       "domain": "research-knowledge",
       "category": "academic",
       "tags": [
@@ -6551,23 +6551,25 @@
     },
     {
       "id": "email-postfix-dmarc-parse",
-      "title": "DMARC-Reports auswerten",
+      "title": "DMARC aggregate report analysis",
       "domain": "security",
       "category": "compliance-nis2-gdpr",
       "tags": [
         "dmarc",
         "postfix",
-        "email-security"
+        "email-security",
+        "spf",
+        "dkim"
       ],
       "target_agents": [
         "hermes",
-        "generic-mcp-agents",
-        "generic"
+        "grokbot",
+        "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-28",
       "path": "domains/security/compliance-nis2-gdpr/email-postfix-dmarc-parse.md"
     },
     {
@@ -6578,6 +6580,7 @@
       "tags": [
         "forensics",
         "incident",
+        "chain-of-custody",
         "authorized"
       ],
       "target_agents": [
@@ -6586,8 +6589,8 @@
       ],
       "risk_level": "high",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-11-28",
       "path": "domains/security/forensics/forensics-workflow.md"
     },
     {
@@ -6718,7 +6721,8 @@
       "tags": [
         "siem",
         "soc",
-        "detection"
+        "detection",
+        "threat-hunting"
       ],
       "target_agents": [
         "hermes",
@@ -6727,8 +6731,8 @@
       ],
       "risk_level": "high",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-11-28",
       "path": "domains/security/siem-soc/siem-soc-workflow.md"
     },
     {
@@ -6781,18 +6785,21 @@
       "tags": [
         "api",
         "mcp",
-        "postgres"
+        "postgres",
+        "openapi",
+        "rest"
       ],
       "target_agents": [
         "hermes",
+        "grokbot",
         "claude-code",
         "cursor",
         "generic-mcp-agents"
       ],
       "risk_level": "medium",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-11-28",
       "path": "domains/software-development/backend-apis/backend-apis-mcp-focus.md"
     },
     {
@@ -6863,13 +6870,14 @@
     },
     {
       "id": "coding-mcp-focus",
-      "title": "Coding: MCP/Skill-Fokus",
+      "title": "Coding: MCP and skills focus",
       "domain": "software-development",
       "category": "coding",
       "tags": [
         "coding",
         "mcp",
-        "skills"
+        "skills",
+        "editor"
       ],
       "target_agents": [
         "hermes",
@@ -6879,8 +6887,8 @@
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-11-28",
       "path": "domains/software-development/coding/coding-mcp-focus.md"
     },
     {
@@ -6928,24 +6936,27 @@
     },
     {
       "id": "databases-dev-workflow",
-      "title": "Datenbanken (Entwicklung)",
+      "title": "Databases (Development)",
       "domain": "software-development",
       "category": "databases-dev",
       "tags": [
         "sql",
         "postgres",
-        "migrations"
+        "migrations",
+        "indexes",
+        "explain"
       ],
       "target_agents": [
         "hermes",
+        "grokbot",
         "claude-code",
         "cursor",
         "generic-mcp-agents"
       ],
       "risk_level": "medium",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-11-28",
       "path": "domains/software-development/databases-dev/databases-dev-workflow.md"
     },
     {
@@ -6979,18 +6990,21 @@
       "tags": [
         "design",
         "frontend",
-        "playwright"
+        "playwright",
+        "accessibility",
+        "figma"
       ],
       "target_agents": [
         "hermes",
+        "grokbot",
         "claude-code",
         "cursor",
         "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-11-28",
       "path": "domains/software-development/design-to-code/design-to-code-workflow.md"
     },
     {
@@ -7018,24 +7032,26 @@
     },
     {
       "id": "frontend-mcp-focus",
-      "title": "Frontend: MCP/Skill-Fokus",
+      "title": "Frontend debugging with MCP browser tools",
       "domain": "software-development",
       "category": "frontend",
       "tags": [
         "frontend",
         "mcp",
-        "playwright"
+        "playwright",
+        "debugging"
       ],
       "target_agents": [
         "hermes",
+        "grokbot",
         "claude-code",
         "cursor",
         "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-11-28",
       "path": "domains/software-development/frontend/frontend-mcp-focus.md"
     },
     {
@@ -7068,7 +7084,8 @@
       "tags": [
         "gamedev",
         "unity",
-        "godot"
+        "godot",
+        "gdscript"
       ],
       "target_agents": [
         "hermes",
@@ -7078,8 +7095,8 @@
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-11-28",
       "path": "domains/software-development/game-dev/game-dev-workflow.md"
     },
     {
@@ -7090,18 +7107,21 @@
       "tags": [
         "git",
         "github",
-        "gh"
+        "gh",
+        "pull-request",
+        "code-review"
       ],
       "target_agents": [
         "hermes",
+        "grokbot",
         "claude-code",
         "cursor",
         "generic-mcp-agents"
       ],
       "risk_level": "medium",
-      "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "example_count": 3,
+      "version": "1.1.0",
+      "updated": "2026-11-28",
       "path": "domains/software-development/git-github/git-github-workflow.md"
     },
     {
@@ -7177,18 +7197,20 @@
       "tags": [
         "docs",
         "adr",
-        "readme"
+        "readme",
+        "runbook"
       ],
       "target_agents": [
         "hermes",
+        "grokbot",
         "claude-code",
         "cursor",
         "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-11-28",
       "path": "domains/software-development/tech-docs/tech-docs-workflow.md"
     },
     {
@@ -7217,13 +7239,15 @@
     },
     {
       "id": "testing-mcp-focus",
-      "title": "Testing: MCP/Skill-Fokus",
+      "title": "Testing: MCP and skill focus",
       "domain": "software-development",
       "category": "testing",
       "tags": [
         "testing",
         "mcp",
-        "playwright"
+        "playwright",
+        "e2e",
+        "chrome-devtools"
       ],
       "target_agents": [
         "hermes",
@@ -7232,9 +7256,9 @@
         "generic-mcp-agents"
       ],
       "risk_level": "low",
-      "example_count": 3,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "example_count": 2,
+      "version": "1.1.0",
+      "updated": "2026-11-28",
       "path": "domains/software-development/testing/testing-mcp-focus.md"
     },
     {
