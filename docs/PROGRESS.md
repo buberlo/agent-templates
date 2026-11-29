@@ -1,5 +1,14 @@
 # Migration progress
 
+## Completed (2026-11-29) — Batch 16
+
+- **Hand rewrites (12 data-analytics and communication backlog templates):** Phone and voice agent call planning and review (`communication/phone-voice-agents`); UGC creator briefs and rights checklist (`content-marketing/ugc`); CSAT and support quality review (`customer-service/qos-csat`); BI dashboard specification and metric definitions (`data-analytics/bi-dashboards`); data cleaning with an auditable rulebook (`data-analytics/data-cleaning`); honest data visualization and chart specification (`data-analytics/data-viz`); ETL pipeline design and review (`data-analytics/etl-pipelines`); reproducible tabular model training (`data-analytics/ml-training`); exploratory data analysis with pandas (`data-analytics/spreadsheets-analysis`); ad-hoc reporting with DuckDB (`data-analytics/sql-queries`); structured scraping with Playwright (`data-analytics/web-scraping`); scraping tool routing across Firecrawl, Playwright, and the reference fetch server (`data-analytics/web-scraping`). Each now has English frontmatter with real install URLs (no star counts), a task-specific full-sentence system prompt, a numbered workflow, tool stack, definition of done, security notes, pitfalls, a sources list, and two self-written examples. Agents draft and test only; humans approve calls, recordings, publishes, sends, production writes, deployments, and scraping beyond robots.txt or the agreed budget.
+- **Official facts cited only with listed sources:** ElevenLabs agent platform and MCP docs; Twilio Voice and TwiML `<Record>`; FCC robocall guidance; FTC Endorsement Guides (16 CFR Part 255 and section 255.5); Zendesk satisfaction ratings API; Metabase and Superset dashboard docs; pandas missing-data, `drop_duplicates`, `describe`, and IO docs; OpenRefine docs; matplotlib, Vega-Lite, and WCAG 2.2 contrast minimum; Airflow DAG and best-practice docs; dbt incremental models; scikit-learn cross-validation, common pitfalls, and `train_test_split`; MLflow tracking; DuckDB CSV and SQL docs plus the MotherDuck MCP server; Playwright docs and Playwright MCP; RFC 9309 robots.txt; Firecrawl MCP and the reference fetch server.
+- **Sources:** `research/SOURCES.md` gained 27 URLs under a new Batch 16 heading. Unique HTTP sources 319 → 346.
+- **Quality backlog:** **84 → 72** entries in `scripts/quality_backlog.txt`.
+- **Validator:** `python3 scripts/validate_and_index.py` and `--check` — 0 errors, no warnings for the rewritten templates; regenerated `INDEX.md` and root `catalog.json`.
+- **Template total:** unchanged at **310** templates, **27** domains, **199** categories.
+
 ## Completed (2026-11-29) — Batch 15
 
 - **Seven new templates (thin categories):** Prompt regression eval with promptfoo (`ai-ops/evals-benchmarks`); LiteLLM proxy routing, fallback, and budget config review (`ai-ops/model-routing`); Agent Skills `SKILL.md` specification review (`ai-ops/skills-authoring`); Ollama local model fit check and smoke test (`ai-ops/local-models-ollama`); third-party MCP server pre-install security review (`security/appsec-sast`); crontab to systemd service and timer migration (`automation/cron-routines`); Home Assistant automation trace debug (`automation/smart-home`). Each has English frontmatter, a full-sentence system prompt, a numbered workflow, tool stack, definition of done, security notes, pitfalls, official sources, and two self-written examples. Agents propose configs and fixes only; humans approve installs, downloads, reloads, restarts, and credential changes.
@@ -139,6 +148,6 @@
 
 ## Backlog (next)
 
-1. **Hand rewrites for `scripts/quality_backlog.txt`:** Work through the remaining 84 backlog templates in small batches; shrink the backlog as each template passes all quality gates without mechanical padding.
+1. **Hand rewrites for `scripts/quality_backlog.txt`:** Work through the remaining 72 backlog templates in small batches; shrink the backlog as each template passes all quality gates without mechanical padding.
 2. **Example richness:** Expand short expected-output blocks with domain-specific outcomes while rewriting backlog templates.
 3. **Optional:** Add validator coverage for broken workflow placeholder lines (corrupted migration fragments) when found in future audits.
