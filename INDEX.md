@@ -216,20 +216,20 @@ Auto-generated. **27** domains, **199** categories, **303** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `ads-performance-workflow` | Paid ads performance and creative | hermes, grokbot, generic-mcp-agents… | medium | 2 |
+| `ads-performance-workflow` | Paid Ads Performance and Creative Review | hermes, grokbot, claude-code… | medium | 2 |
 
 ### `content-marketing/branding-design` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `branding-design-mcp-focus` | Branding: Figma vs Canva | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `branding-design-mcp-focus` | Branding Design with Figma and Canva MCP | hermes, grokbot, claude-code… | low | 2 |
 | `branding-design-workflow` | Branding & Design-Briefs | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
 ### `content-marketing/content-strategy` (1)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `content-strategy-workflow` | Content-Strategie | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `content-strategy-workflow` | Content Strategy and Editorial Calendar | hermes, grokbot, claude-code… | low | 2 |
 
 ### `content-marketing/copywriting` (1)
 
@@ -241,7 +241,7 @@ Auto-generated. **27** domains, **199** categories, **303** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `influencer-workflow` | Influencer Research | hermes, grokbot, generic-mcp-agents… | medium | 2 |
+| `influencer-workflow` | Influencer Research and Creator Briefs | hermes, grokbot, claude-code… | medium | 2 |
 
 ### `content-marketing/landing-pages` (1)
 
@@ -253,31 +253,31 @@ Auto-generated. **27** domains, **199** categories, **303** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `newsletter-workflow` | Newsletter Content | hermes, grokbot, generic-mcp-agents… | medium | 2 |
+| `newsletter-workflow` | Newsletter Drafting and Compliance | hermes, grokbot, claude-code… | medium | 2 |
 
 ### `content-marketing/seo` (1)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `seo-workflow` | SEO Audits & On-Page | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `seo-workflow` | SEO Audits and On-Page Optimization | hermes, grokbot, claude-code… | low | 2 |
 
 ### `content-marketing/social-facebook-meta` (1)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `social-facebook-meta-workflow` | Facebook Pages | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `social-facebook-meta-workflow` | Facebook Page Posts and Meta Ads Drafts | hermes, grokbot, claude-code… | medium | 2 |
 
 ### `content-marketing/social-instagram` (1)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `social-instagram-workflow` | Instagram Reels | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `social-instagram-workflow` | Instagram Reels and Carousel Drafts | hermes, grokbot, claude-code… | low | 2 |
 
 ### `content-marketing/social-linkedin` (1)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `social-linkedin-workflow` | LinkedIn Organic | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `social-linkedin-workflow` | LinkedIn Organic Posts | hermes, grokbot, claude-code… | low | 2 |
 
 ### `content-marketing/social-media-strategy` (1)
 
@@ -289,7 +289,7 @@ Auto-generated. **27** domains, **199** categories, **303** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `social-reddit-workflow` | Reddit Community | hermes, grokbot, generic-mcp-agents… | medium | 2 |
+| `social-reddit-workflow` | Reddit Community Posts | hermes, grokbot, claude-code… | medium | 2 |
 
 ### `content-marketing/social-tiktok` (1)
 
@@ -301,13 +301,13 @@ Auto-generated. **27** domains, **199** categories, **303** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `social-x-twitter-workflow` | X Posts & Threads | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `social-x-twitter-workflow` | X Posts and Threads | hermes, grokbot, claude-code… | low | 2 |
 
 ### `content-marketing/social-youtube` (1)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `social-youtube-workflow` | YouTube Metadata | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `social-youtube-workflow` | YouTube Metadata and Thumbnail Briefs | hermes, grokbot, claude-code… | low | 2 |
 
 ### `content-marketing/ugc` (1)
 

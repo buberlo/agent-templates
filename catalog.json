@@ -2082,45 +2082,52 @@
     },
     {
       "id": "ads-performance-workflow",
-      "title": "Paid ads performance and creative",
+      "title": "Paid Ads Performance and Creative Review",
       "domain": "content-marketing",
       "category": "ads-performance",
       "tags": [
         "paid-ads",
-        "meta",
-        "google-ads"
+        "meta-ads",
+        "google-ads",
+        "creative-testing",
+        "campaign-reporting"
       ],
       "target_agents": [
         "hermes",
         "grokbot",
-        "generic-mcp-agents",
-        "generic"
+        "claude-code",
+        "cursor",
+        "generic-mcp-agents"
       ],
       "risk_level": "medium",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/content-marketing/ads-performance/ads-performance-workflow.md"
     },
     {
       "id": "branding-design-mcp-focus",
-      "title": "Branding: Figma vs Canva",
+      "title": "Branding Design with Figma and Canva MCP",
       "domain": "content-marketing",
       "category": "branding-design",
       "tags": [
-        "mcp",
-        "figma"
+        "branding-design",
+        "figma",
+        "canva",
+        "design-system",
+        "asset-routing"
       ],
       "target_agents": [
         "hermes",
         "grokbot",
-        "generic-mcp-agents",
-        "generic"
+        "claude-code",
+        "cursor",
+        "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/content-marketing/branding-design/branding-design-mcp-focus.md"
     },
     {
@@ -2145,22 +2152,27 @@
     },
     {
       "id": "content-strategy-workflow",
-      "title": "Content-Strategie",
+      "title": "Content Strategy and Editorial Calendar",
       "domain": "content-marketing",
       "category": "content-strategy",
       "tags": [
-        "strategy"
+        "content-strategy",
+        "editorial-calendar",
+        "pillar-content",
+        "keyword-research",
+        "funnel-planning"
       ],
       "target_agents": [
         "hermes",
         "grokbot",
-        "generic-mcp-agents",
-        "generic"
+        "claude-code",
+        "cursor",
+        "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/content-marketing/content-strategy/content-strategy-workflow.md"
     },
     {
@@ -2185,22 +2197,27 @@
     },
     {
       "id": "influencer-workflow",
-      "title": "Influencer Research",
+      "title": "Influencer Research and Creator Briefs",
       "domain": "content-marketing",
       "category": "influencer",
       "tags": [
-        "influencer"
+        "influencer",
+        "creator-research",
+        "brand-safety",
+        "disclosure",
+        "shortlist"
       ],
       "target_agents": [
         "hermes",
         "grokbot",
-        "generic-mcp-agents",
-        "generic"
+        "claude-code",
+        "cursor",
+        "generic-mcp-agents"
       ],
       "risk_level": "medium",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/content-marketing/influencer/influencer-workflow.md"
     },
     {
@@ -2226,103 +2243,127 @@
     },
     {
       "id": "newsletter-workflow",
-      "title": "Newsletter Content",
+      "title": "Newsletter Drafting and Compliance",
       "domain": "content-marketing",
       "category": "newsletter",
       "tags": [
-        "newsletter"
+        "newsletter",
+        "email-marketing",
+        "can-spam",
+        "unsubscribe",
+        "utm"
       ],
       "target_agents": [
         "hermes",
         "grokbot",
-        "generic-mcp-agents",
-        "generic"
+        "claude-code",
+        "cursor",
+        "generic-mcp-agents"
       ],
       "risk_level": "medium",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/content-marketing/newsletter/newsletter-workflow.md"
     },
     {
       "id": "seo-workflow",
-      "title": "SEO Audits & On-Page",
+      "title": "SEO Audits and On-Page Optimization",
       "domain": "content-marketing",
       "category": "seo",
       "tags": [
         "seo",
-        "audit"
+        "technical-audit",
+        "on-page",
+        "search-console",
+        "lighthouse"
       ],
       "target_agents": [
         "hermes",
         "grokbot",
-        "generic-mcp-agents",
-        "generic"
+        "claude-code",
+        "cursor",
+        "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/content-marketing/seo/seo-workflow.md"
     },
     {
       "id": "social-facebook-meta-workflow",
-      "title": "Facebook Pages",
+      "title": "Facebook Page Posts and Meta Ads Drafts",
       "domain": "content-marketing",
       "category": "social-facebook-meta",
       "tags": [
-        "facebook"
+        "facebook",
+        "meta-ads",
+        "page-posts",
+        "branded-content",
+        "community-standards"
       ],
       "target_agents": [
         "hermes",
         "grokbot",
-        "generic-mcp-agents",
-        "generic"
+        "claude-code",
+        "cursor",
+        "generic-mcp-agents"
       ],
-      "risk_level": "low",
+      "risk_level": "medium",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/content-marketing/social-facebook-meta/social-facebook-meta-workflow.md"
     },
     {
       "id": "social-instagram-workflow",
-      "title": "Instagram Reels",
+      "title": "Instagram Reels and Carousel Drafts",
       "domain": "content-marketing",
       "category": "social-instagram",
       "tags": [
-        "instagram"
+        "instagram",
+        "reels",
+        "carousel",
+        "branded-content",
+        "caption"
       ],
       "target_agents": [
         "hermes",
         "grokbot",
-        "generic-mcp-agents",
-        "generic"
+        "claude-code",
+        "cursor",
+        "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/content-marketing/social-instagram/social-instagram-workflow.md"
     },
     {
       "id": "social-linkedin-workflow",
-      "title": "LinkedIn Organic",
+      "title": "LinkedIn Organic Posts",
       "domain": "content-marketing",
       "category": "social-linkedin",
       "tags": [
-        "linkedin"
+        "linkedin",
+        "b2b",
+        "social-media",
+        "copywriting",
+        "personal-brand"
       ],
       "target_agents": [
         "hermes",
         "grokbot",
-        "generic-mcp-agents",
-        "generic"
+        "claude-code",
+        "cursor",
+        "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/content-marketing/social-linkedin/social-linkedin-workflow.md"
     },
     {
@@ -2348,22 +2389,27 @@
     },
     {
       "id": "social-reddit-workflow",
-      "title": "Reddit Community",
+      "title": "Reddit Community Posts",
       "domain": "content-marketing",
       "category": "social-reddit",
       "tags": [
-        "reddit"
+        "reddit",
+        "community",
+        "social-media",
+        "copywriting",
+        "moderation"
       ],
       "target_agents": [
         "hermes",
         "grokbot",
-        "generic-mcp-agents",
-        "generic"
+        "claude-code",
+        "cursor",
+        "generic-mcp-agents"
       ],
       "risk_level": "medium",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/content-marketing/social-reddit/social-reddit-workflow.md"
     },
     {
@@ -2389,42 +2435,52 @@
     },
     {
       "id": "social-x-twitter-workflow",
-      "title": "X Posts & Threads",
+      "title": "X Posts and Threads",
       "domain": "content-marketing",
       "category": "social-x-twitter",
       "tags": [
-        "x"
+        "x",
+        "twitter",
+        "threads",
+        "social-media",
+        "copywriting"
       ],
       "target_agents": [
         "hermes",
         "grokbot",
-        "generic-mcp-agents",
-        "generic"
+        "claude-code",
+        "cursor",
+        "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/content-marketing/social-x-twitter/social-x-twitter-workflow.md"
     },
     {
       "id": "social-youtube-workflow",
-      "title": "YouTube Metadata",
+      "title": "YouTube Metadata and Thumbnail Briefs",
       "domain": "content-marketing",
       "category": "social-youtube",
       "tags": [
-        "youtube"
+        "youtube",
+        "video-metadata",
+        "thumbnail-brief",
+        "paid-promotion",
+        "chapter-markers"
       ],
       "target_agents": [
         "hermes",
         "grokbot",
-        "generic-mcp-agents",
-        "generic"
+        "claude-code",
+        "cursor",
+        "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/content-marketing/social-youtube/social-youtube-workflow.md"
     },
     {

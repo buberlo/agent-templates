@@ -1,5 +1,14 @@
 # Migration progress
 
+## Completed (2026-11-29) — Batch 14
+
+- **Hand rewrites (12 content-marketing templates):** Paid ads performance and creative review; branding design routing with Figma and Canva MCP; content strategy and editorial calendar; influencer research and creator briefs; newsletter drafting and compliance; SEO audits and on-page optimization; Facebook Page posts and Meta ads drafts; Instagram Reels and carousel drafts; LinkedIn organic posts; Reddit community posts; X posts and threads; YouTube metadata and thumbnail briefs. Each now has English frontmatter with real install URLs (no star counts), a platform-specific full-sentence system prompt, a numbered workflow, tool stack, definition of done, security notes, platform pitfalls, a sources list, and two self-written examples. Agents draft only and never publish, post, send, or change budgets without explicit approval.
+- **Platform facts cited only with official sources:** X 280 weighted characters and 23-character t.co URLs; LinkedIn 3,000-character posts; YouTube 100-character titles, 5,000-character descriptions, and the paid promotion checkbox; Reddit Rule 2 on authentic participation; Meta Advertising Standards, Community Standards, and Branded Content Policies; FTC Endorsement Guides (16 CFR Part 255); UK ASA ad labelling; CAN-SPAM (15 U.S.C. 7704, 16 CFR Part 316); Gmail sender guidelines and RFC 8058 one-click unsubscribe; Google Search Essentials, title link, snippet, robots.txt, and canonicalization docs; WCAG 2.2 contrast minimum.
+- **Sources:** `research/SOURCES.md` gained 36 URLs; every URL in the rewritten templates checked for HTTP 200. Unique HTTP sources 248 → 284.
+- **Quality backlog:** **96 → 84** entries in `scripts/quality_backlog.txt`.
+- **Validator:** `python3 scripts/validate_and_index.py` and `--check` — 0 errors, no warnings for the rewritten templates; regenerated `INDEX.md` and root `catalog.json`.
+- **Template total:** unchanged at **303** templates, **27** domains, **199** categories.
+
 ## Completed (2026-11-29) — Batch 13
 
 - **Seven new templates (thin categories):** Leaked secret triage in git history with gitleaks (`security/secrets-management`); dbt data test failure triage with the dbt MCP server (`data-analytics/etl-pipelines`); Restic backup restore drill and verification report (`it-operations-support/backup-restore`); Dockerfile lint and hardening review with hadolint (`devops-cloud/docker-container`); HubSpot duplicate contact and company review with the HubSpot MCP server (`sales-crm/crm`); Jira sprint carry-over review with the Atlassian Rovo MCP server (`project-management/jira-linear`); Dependabot pull request triage and merge plan (`software-development/git-github`).
@@ -121,6 +130,6 @@
 
 ## Backlog (next)
 
-1. **Hand rewrites for `scripts/quality_backlog.txt`:** Work through the remaining 96 backlog templates in small batches; shrink the backlog as each template passes all quality gates without mechanical padding.
+1. **Hand rewrites for `scripts/quality_backlog.txt`:** Work through the remaining 84 backlog templates in small batches; shrink the backlog as each template passes all quality gates without mechanical padding.
 2. **Example richness:** Expand short expected-output blocks with domain-specific outcomes while rewriting backlog templates.
 3. **Optional:** Add validator coverage for broken workflow placeholder lines (corrupted migration fragments) when found in future audits.
