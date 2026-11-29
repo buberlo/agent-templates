@@ -2,7 +2,7 @@
 
 As of: 2026-11-29 (Europe/Vienna). Each URL below was cited in at least one category file.
 
-Unique HTTP sources: **319**
+Unique HTTP sources: **346**
 
 Raw research dumps are not versioned (see `.gitignore`).
 
@@ -349,3 +349,33 @@ Important primary sources (short)
 - https://www.home-assistant.io/docs/automation/condition/
 - https://www.home-assistant.io/docs/tools/check_config/
 - https://www.home-assistant.io/integrations/mcp_server/
+
+## Batch 16
+
+- https://elevenlabs.io/docs/agents-platform/overview
+- https://github.com/elevenlabs/elevenlabs-mcp
+- https://www.twilio.com/docs/voice
+- https://www.twilio.com/docs/voice/twiml/record
+- https://www.fcc.gov/consumers/guides/stop-unwanted-robocalls-and-texts
+- https://developer.zendesk.com/api-reference/ticketing/ticket-management/satisfaction_ratings/
+- https://www.metabase.com/docs/latest/dashboards/introduction
+- https://superset.apache.org/docs/intro
+- https://pandas.pydata.org/docs/user_guide/missing_data.html
+- https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop_duplicates.html
+- https://openrefine.org/docs
+- https://matplotlib.org/stable/users/index.html
+- https://vega.github.io/vega-lite/docs/
+- https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dags.html
+- https://airflow.apache.org/docs/apache-airflow/stable/best-practices.html
+- https://docs.getdbt.com/docs/build/incremental-models
+- https://scikit-learn.org/stable/modules/cross_validation.html
+- https://scikit-learn.org/stable/common_pitfalls.html
+- https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html
+- https://mlflow.org/docs/latest/ml/tracking/
+- https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.describe.html
+- https://pandas.pydata.org/docs/user_guide/io.html
+- https://duckdb.org/docs/stable/data/csv/overview
+- https://duckdb.org/docs/stable/sql/introduction
+- https://github.com/motherduckdb/mcp-server-motherduck
+- https://www.rfc-editor.org/rfc/rfc9309.html
+- https://github.com/mendableai/firecrawl-mcp-server

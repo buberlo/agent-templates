@@ -1,15 +1,3 @@
-domains/communication/phone-voice-agents/phone-voice-agents-workflow.md
-domains/content-marketing/ugc/ugc-workflow.md
-domains/customer-service/qos-csat/qos-csat-workflow.md
-domains/data-analytics/bi-dashboards/bi-dashboards-workflow.md
-domains/data-analytics/data-cleaning/data-cleaning-workflow.md
-domains/data-analytics/data-viz/data-viz-workflow.md
-domains/data-analytics/etl-pipelines/etl-pipelines-workflow.md
-domains/data-analytics/ml-training/ml-training-workflow.md
-domains/data-analytics/spreadsheets-analysis/data-python-pandas-eda.md
-domains/data-analytics/sql-queries/data-duckdb-sql-report.md
-domains/data-analytics/web-scraping/web-playwright-research-scrape.md
-domains/data-analytics/web-scraping/web-scraping-mcp-focus.md
 domains/devops-cloud/cloud-azure/cloud-azure-workflow.md
 domains/devops-cloud/cloud-costs/cloud-costs-workflow.md
 domains/devops-cloud/cloud-gcp/cloud-gcp-workflow.md

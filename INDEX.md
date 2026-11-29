@@ -214,7 +214,7 @@ Auto-generated. **27** domains, **199** categories, **310** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `phone-voice-agents-workflow` | Phone and voice agents | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `phone-voice-agents-workflow` | Phone and voice agent call planning and review | hermes, grokbot, generic-mcp-agents… | high | 2 |
 
 ## Domain: `content-marketing` (18 templates)
 
@@ -319,7 +319,7 @@ Auto-generated. **27** domains, **199** categories, **310** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `ugc-workflow` | UGC Briefs | hermes, grokbot, generic-mcp-agents… | medium | 2 |
+| `ugc-workflow` | UGC creator briefs and rights checklist | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 
 ## Domain: `customer-service` (8 templates)
 
@@ -354,7 +354,7 @@ Auto-generated. **27** domains, **199** categories, **310** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `qos-csat-workflow` | Quality and CSAT | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `qos-csat-workflow` | CSAT and support quality review | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 
 ## Domain: `data-analytics` (10 templates)
 
@@ -362,38 +362,38 @@ Auto-generated. **27** domains, **199** categories, **310** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `bi-dashboards-workflow` | BI dashboards and semantics | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `bi-dashboards-workflow` | BI dashboard specification and metric definitions | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
 ### `data-analytics/data-cleaning` (1)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `data-cleaning-workflow` | Data Cleaning Workflow | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `data-cleaning-workflow` | Data cleaning with an auditable rulebook | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
 ### `data-analytics/data-viz` (1)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `data-viz-workflow` | Datenvisualisierung | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `data-viz-workflow` | Honest data visualization and chart specification | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
 ### `data-analytics/etl-pipelines` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `dbt-test-failure-triage-v1` | dbt data test failure triage with the dbt MCP server | hermes, grokbot, claude-code… | medium | 2 |
-| `etl-pipelines-workflow` | ETL-Pipelines & Orchestrierung | hermes, grokbot, generic-mcp-agents… | medium | 2 |
+| `etl-pipelines-workflow` | ETL pipeline design and review | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 
 ### `data-analytics/ml-training` (1)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `ml-training-workflow` | ML training (tabular) | hermes, grokbot, generic-mcp-agents… | medium | 2 |
+| `ml-training-workflow` | Reproducible tabular model training | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 
 ### `data-analytics/spreadsheets-analysis` (1)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `data-python-pandas-eda` | Exploratory analysis with pandas | hermes, generic | low | 2 |
+| `data-python-pandas-eda` | Exploratory data analysis with pandas | hermes, generic | low | 2 |
 
 ### `data-analytics/sql-queries` (1)
 
@@ -405,8 +405,8 @@ Auto-generated. **27** domains, **199** categories, **310** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `web-playwright-research-scrape` | Structured Scraping with Playwright | hermes, grokbot, generic | medium | 2 |
-| `web-scraping-mcp-focus` | Scraping: Firecrawl vs. Playwright | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `web-playwright-research-scrape` | Structured scraping with Playwright | hermes, grokbot, generic | medium | 2 |
+| `web-scraping-mcp-focus` | Scraping tool routing: Firecrawl, Playwright, and fetch | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
 ## Domain: `devops-cloud` (22 templates)
 

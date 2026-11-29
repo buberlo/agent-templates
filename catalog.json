@@ -2227,13 +2227,16 @@
     },
     {
       "id": "phone-voice-agents-workflow",
-      "title": "Phone and voice agents",
+      "title": "Phone and voice agent call planning and review",
       "domain": "communication",
       "category": "phone-voice-agents",
       "tags": [
-        "telefon",
-        "communication",
-        "mcp"
+        "phone-calls",
+        "voice-agents",
+        "elevenlabs",
+        "twilio",
+        "consent",
+        "call-review"
       ],
       "target_agents": [
         "hermes",
@@ -2241,10 +2244,10 @@
         "generic-mcp-agents",
         "generic"
       ],
-      "risk_level": "low",
+      "risk_level": "high",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/communication/phone-voice-agents/phone-voice-agents-workflow.md"
     },
     {
@@ -2652,11 +2655,15 @@
     },
     {
       "id": "ugc-workflow",
-      "title": "UGC Briefs",
+      "title": "UGC creator briefs and rights checklist",
       "domain": "content-marketing",
       "category": "ugc",
       "tags": [
-        "ugc"
+        "ugc",
+        "creator-brief",
+        "rights",
+        "disclosure",
+        "endorsement"
       ],
       "target_agents": [
         "hermes",
@@ -2666,8 +2673,8 @@
       ],
       "risk_level": "medium",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/content-marketing/ugc/ugc-workflow.md"
     },
     {
@@ -2825,13 +2832,15 @@
     },
     {
       "id": "qos-csat-workflow",
-      "title": "Quality and CSAT",
+      "title": "CSAT and support quality review",
       "domain": "customer-service",
       "category": "qos-csat",
       "tags": [
-        "qos",
-        "customer-service",
-        "mcp"
+        "csat",
+        "quality-review",
+        "zendesk",
+        "support-metrics",
+        "themes"
       ],
       "target_agents": [
         "hermes",
@@ -2839,20 +2848,23 @@
         "generic-mcp-agents",
         "generic"
       ],
-      "risk_level": "low",
+      "risk_level": "medium",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/customer-service/qos-csat/qos-csat-workflow.md"
     },
     {
       "id": "bi-dashboards-workflow",
-      "title": "BI dashboards and semantics",
+      "title": "BI dashboard specification and metric definitions",
       "domain": "data-analytics",
       "category": "bi-dashboards",
       "tags": [
         "bi",
         "dashboards",
+        "metrics",
+        "metabase",
+        "superset",
         "motherduck"
       ],
       "target_agents": [
@@ -2863,18 +2875,21 @@
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/data-analytics/bi-dashboards/bi-dashboards-workflow.md"
     },
     {
       "id": "data-cleaning-workflow",
-      "title": "Data Cleaning Workflow",
+      "title": "Data cleaning with an auditable rulebook",
       "domain": "data-analytics",
       "category": "data-cleaning",
       "tags": [
         "data-quality",
-        "cleaning"
+        "cleaning",
+        "pandas",
+        "openrefine",
+        "deduplication"
       ],
       "target_agents": [
         "hermes",
@@ -2884,18 +2899,21 @@
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/data-analytics/data-cleaning/data-cleaning-workflow.md"
     },
     {
       "id": "data-viz-workflow",
-      "title": "Datenvisualisierung",
+      "title": "Honest data visualization and chart specification",
       "domain": "data-analytics",
       "category": "data-viz",
       "tags": [
         "visualization",
-        "charts"
+        "charts",
+        "matplotlib",
+        "vega-lite",
+        "accessibility"
       ],
       "target_agents": [
         "hermes",
@@ -2905,8 +2923,8 @@
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/data-analytics/data-viz/data-viz-workflow.md"
     },
     {
@@ -2938,13 +2956,15 @@
     },
     {
       "id": "etl-pipelines-workflow",
-      "title": "ETL-Pipelines & Orchestrierung",
+      "title": "ETL pipeline design and review",
       "domain": "data-analytics",
       "category": "etl-pipelines",
       "tags": [
         "etl",
-        "n8n",
-        "pipelines"
+        "airflow",
+        "dbt",
+        "orchestration",
+        "incremental-loads"
       ],
       "target_agents": [
         "hermes",
@@ -2954,18 +2974,21 @@
       ],
       "risk_level": "medium",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/data-analytics/etl-pipelines/etl-pipelines-workflow.md"
     },
     {
       "id": "ml-training-workflow",
-      "title": "ML training (tabular)",
+      "title": "Reproducible tabular model training",
       "domain": "data-analytics",
       "category": "ml-training",
       "tags": [
         "machine-learning",
-        "training"
+        "scikit-learn",
+        "cross-validation",
+        "mlflow",
+        "tabular"
       ],
       "target_agents": [
         "hermes",
@@ -2975,19 +2998,21 @@
       ],
       "risk_level": "medium",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/data-analytics/ml-training/ml-training-workflow.md"
     },
     {
       "id": "data-python-pandas-eda",
-      "title": "Exploratory analysis with pandas",
+      "title": "Exploratory data analysis with pandas",
       "domain": "data-analytics",
       "category": "spreadsheets-analysis",
       "tags": [
         "pandas",
         "eda",
-        "jupyter"
+        "jupyter",
+        "data-quality",
+        "profiling"
       ],
       "target_agents": [
         "hermes",
@@ -2995,8 +3020,8 @@
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/data-analytics/spreadsheets-analysis/data-python-pandas-eda.md"
     },
     {
@@ -3007,7 +3032,9 @@
       "tags": [
         "duckdb",
         "sql",
-        "parquet"
+        "parquet",
+        "csv",
+        "reporting"
       ],
       "target_agents": [
         "hermes",
@@ -3016,19 +3043,21 @@
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/data-analytics/sql-queries/data-duckdb-sql-report.md"
     },
     {
       "id": "web-playwright-research-scrape",
-      "title": "Structured Scraping with Playwright",
+      "title": "Structured scraping with Playwright",
       "domain": "data-analytics",
       "category": "web-scraping",
       "tags": [
         "playwright",
         "scraping",
-        "research"
+        "research",
+        "robots-txt",
+        "pagination"
       ],
       "target_agents": [
         "hermes",
@@ -3037,19 +3066,21 @@
       ],
       "risk_level": "medium",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/data-analytics/web-scraping/web-playwright-research-scrape.md"
     },
     {
       "id": "web-scraping-mcp-focus",
-      "title": "Scraping: Firecrawl vs. Playwright",
+      "title": "Scraping tool routing: Firecrawl, Playwright, and fetch",
       "domain": "data-analytics",
       "category": "web-scraping",
       "tags": [
         "firecrawl",
         "playwright",
-        "mcp"
+        "mcp",
+        "fetch",
+        "robots-txt"
       ],
       "target_agents": [
         "hermes",
@@ -3059,8 +3090,8 @@
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-29",
       "path": "domains/data-analytics/web-scraping/web-scraping-mcp-focus.md"
     },
     {
