@@ -2,7 +2,7 @@
 
 As of: 2026-11-29 (Europe/Vienna). Each URL below was cited in at least one category file.
 
-Unique HTTP sources: **284**
+Unique HTTP sources: **319**
 
 Raw research dumps are not versioned (see `.gitignore`).
 
@@ -312,3 +312,40 @@ Important primary sources (short)
 - awesome-mcp-servers: https://github.com/punkpeye/awesome-mcp-servers (98,405 Stars)
 - ClawHub-Audit Feb. 2026: https://thehackernews.com/2026/02/researchers-find-341-malicious-clawhub.html
 
+## Batch 15
+
+- https://www.promptfoo.dev/docs/intro/
+- https://www.promptfoo.dev/docs/configuration/guide/
+- https://www.promptfoo.dev/docs/configuration/expected-outputs/
+- https://www.promptfoo.dev/docs/integrations/ci-cd/
+- https://github.com/promptfoo/promptfoo
+- https://docs.litellm.ai/docs/routing
+- https://docs.litellm.ai/docs/proxy/reliability
+- https://docs.litellm.ai/docs/proxy/configs
+- https://docs.litellm.ai/docs/proxy/users
+- https://github.com/BerriAI/litellm
+- https://agentskills.io/specification
+- https://agentskills.io/home
+- https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills/overview
+- https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills/best-practices
+- https://docs.ollama.com/modelfile
+- https://docs.ollama.com/api
+- https://docs.ollama.com/faq
+- https://ollama.com/library
+- https://modelcontextprotocol.io/specification/draft/basic/security_best_practices
+- https://github.com/invariantlabs-ai/mcp-scan
+- https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks
+- https://genai.owasp.org/llmrisk/llm01-prompt-injection/
+- https://modelcontextprotocol.io/docs/tools/inspector
+- https://github.com/modelcontextprotocol/inspector
+- https://www.freedesktop.org/software/systemd/man/latest/systemd.time.html
+- https://www.freedesktop.org/software/systemd/man/latest/systemd-analyze.html
+- https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html
+- https://wiki.archlinux.org/title/Systemd/Timers
+- https://www.home-assistant.io/docs/automation/
+- https://www.home-assistant.io/docs/automation/troubleshooting/
+- https://www.home-assistant.io/docs/automation/modes/
+- https://www.home-assistant.io/docs/automation/trigger/
+- https://www.home-assistant.io/docs/automation/condition/
+- https://www.home-assistant.io/docs/tools/check_config/
+- https://www.home-assistant.io/integrations/mcp_server/

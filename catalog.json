@@ -39,7 +39,7 @@
     {
       "slug": "ai-ops",
       "category_count": 9,
-      "template_count": 12,
+      "template_count": 16,
       "categories": [
         {
           "slug": "agent-orchestration",
@@ -51,7 +51,7 @@
         },
         {
           "slug": "evals-benchmarks",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "fine-tuning",
@@ -59,7 +59,7 @@
         },
         {
           "slug": "local-models-ollama",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "mcp-server-build",
@@ -67,7 +67,7 @@
         },
         {
           "slug": "model-routing",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "prompt-engineering",
@@ -75,14 +75,14 @@
         },
         {
           "slug": "skills-authoring",
-          "template_count": 1
+          "template_count": 2
         }
       ]
     },
     {
       "slug": "automation",
       "category_count": 8,
-      "template_count": 11,
+      "template_count": 13,
       "categories": [
         {
           "slug": "browser-automation",
@@ -90,7 +90,7 @@
         },
         {
           "slug": "cron-routines",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "desktop-automation",
@@ -114,7 +114,7 @@
         },
         {
           "slug": "smart-home",
-          "template_count": 1
+          "template_count": 2
         }
       ]
     },
@@ -868,11 +868,11 @@
     {
       "slug": "security",
       "category_count": 9,
-      "template_count": 14,
+      "template_count": 15,
       "categories": [
         {
           "slug": "appsec-sast",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "compliance-nis2-gdpr",
@@ -1458,6 +1458,34 @@
       "path": "domains/ai-ops/evals-benchmarks/evals-benchmarks-workflow.md"
     },
     {
+      "id": "promptfoo-prompt-regression-eval-v1",
+      "title": "Prompt regression eval with promptfoo before shipping a prompt or model change",
+      "domain": "ai-ops",
+      "category": "evals-benchmarks",
+      "tags": [
+        "promptfoo",
+        "prompt-regression",
+        "llm-evals",
+        "assertions",
+        "ci-gate",
+        "model-change"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-29",
+      "path": "domains/ai-ops/evals-benchmarks/promptfoo-prompt-regression-eval-v1.md"
+    },
+    {
       "id": "fine-tuning-workflow",
       "title": "Fine-tuning",
       "domain": "ai-ops",
@@ -1501,6 +1529,34 @@
       "version": "1.2.0",
       "updated": "2026-11-25",
       "path": "domains/ai-ops/local-models-ollama/local-models-ollama-workflow.md"
+    },
+    {
+      "id": "ollama-local-model-smoke-test-v1",
+      "title": "Ollama local model fit check and smoke test on given hardware",
+      "domain": "ai-ops",
+      "category": "local-models-ollama",
+      "tags": [
+        "ollama",
+        "local-llm",
+        "modelfile",
+        "num-ctx",
+        "latency",
+        "tokens-per-second"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "low",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-29",
+      "path": "domains/ai-ops/local-models-ollama/ollama-local-model-smoke-test-v1.md"
     },
     {
       "id": "mcp-server-build-mcp-focus",
@@ -1549,6 +1605,34 @@
       "path": "domains/ai-ops/mcp-server-build/mcp-server-build-workflow.md"
     },
     {
+      "id": "litellm-router-fallback-config-review-v1",
+      "title": "LiteLLM proxy routing, fallback, and budget config review",
+      "domain": "ai-ops",
+      "category": "model-routing",
+      "tags": [
+        "litellm",
+        "model-routing",
+        "fallbacks",
+        "retries",
+        "cooldowns",
+        "budgets"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-29",
+      "path": "domains/ai-ops/model-routing/litellm-router-fallback-config-review-v1.md"
+    },
+    {
       "id": "model-routing-workflow",
       "title": "Model routing",
       "domain": "ai-ops",
@@ -1594,6 +1678,33 @@
       "version": "1.2.0",
       "updated": "2026-11-25",
       "path": "domains/ai-ops/prompt-engineering/prompt-engineering-workflow.md"
+    },
+    {
+      "id": "agent-skill-md-spec-review-v1",
+      "title": "Agent Skills SKILL.md specification review with a corrected file",
+      "domain": "ai-ops",
+      "category": "skills-authoring",
+      "tags": [
+        "agent-skills",
+        "skill-md",
+        "frontmatter",
+        "progressive-disclosure",
+        "review"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "low",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-29",
+      "path": "domains/ai-ops/skills-authoring/agent-skill-md-spec-review-v1.md"
     },
     {
       "id": "skills-authoring-workflow",
@@ -1686,6 +1797,34 @@
       "version": "1.2.0",
       "updated": "2026-11-26",
       "path": "domains/automation/cron-routines/cron-routines-workflow.md"
+    },
+    {
+      "id": "cron-to-systemd-timer-migration-v1",
+      "title": "Migrate crontab entries to systemd service and timer units",
+      "domain": "automation",
+      "category": "cron-routines",
+      "tags": [
+        "cron",
+        "systemd-timer",
+        "oncalendar",
+        "systemd-analyze",
+        "migration",
+        "journalctl"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-29",
+      "path": "domains/automation/cron-routines/cron-to-systemd-timer-migration-v1.md"
     },
     {
       "id": "desktop-automation-workflow",
@@ -1840,6 +1979,34 @@
       "version": "1.2.0",
       "updated": "2026-11-26",
       "path": "domains/automation/rpa/rpa-workflow.md"
+    },
+    {
+      "id": "home-assistant-automation-trace-debug-v1",
+      "title": "Debug a Home Assistant automation with traces and a corrected YAML",
+      "domain": "automation",
+      "category": "smart-home",
+      "tags": [
+        "home-assistant",
+        "automation",
+        "traces",
+        "triggers",
+        "conditions",
+        "yaml"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-29",
+      "path": "domains/automation/smart-home/home-assistant-automation-trace-debug-v1.md"
     },
     {
       "id": "smart-home-workflow",
@@ -6722,6 +6889,34 @@
       "version": "1.0.0",
       "updated": "2026-11-23",
       "path": "domains/security/appsec-sast/appsec-sast-workflow.md"
+    },
+    {
+      "id": "third-party-mcp-server-pre-install-review-v1",
+      "title": "Third-party MCP server pre-install security review",
+      "domain": "security",
+      "category": "appsec-sast",
+      "tags": [
+        "mcp-security",
+        "tool-poisoning",
+        "prompt-injection",
+        "supply-chain",
+        "permissions",
+        "mcp-scan"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "high",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-29",
+      "path": "domains/security/appsec-sast/third-party-mcp-server-pre-install-review-v1.md"
     },
     {
       "id": "compliance-nis2-gdpr-mcp-focus",

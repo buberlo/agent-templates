@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-11-29T00:00:00Z",
-  "count": 114,
+  "count": 119,
   "servers": [
     {
       "name": "Agent Skills progressive disclosure",
@@ -1011,7 +1011,7 @@
       "risk_notes": "Enable only when the category needs it; do not pass tokens in argv."
     },
     {
-      "name": "Ollama (lokal, typisch per CLI statt MCP)",
+      "name": "Ollama (local, usually via CLI rather than MCP)",
       "url": "https://ollama.com",
       "type": "CLI / Runtime",
       "stars": null,
@@ -1561,6 +1561,56 @@
       ],
       "auth": "OAuth 2.1 or API token",
       "risk_notes": "Remote server at https://mcp.atlassian.com/v2/mcp acts with the user's existing permissions; admins grant access per permission group, and Enriched tools consume Rovo credits."
+    },
+    {
+      "name": "promptfoo (prompt regression evals)",
+      "url": "https://github.com/promptfoo/promptfoo",
+      "type": "CLI / Eval framework",
+      "categories": [
+        "ai-ops/evals-benchmarks"
+      ],
+      "auth": "provider API keys via environment variables",
+      "risk_notes": "Sends test prompts to the configured providers; keep keys in environment variables, cap concurrency and spend, and do not send customer data without approval."
+    },
+    {
+      "name": "LiteLLM Proxy (routing and budgets)",
+      "url": "https://github.com/BerriAI/litellm",
+      "type": "Proxy / Router",
+      "categories": [
+        "ai-ops/model-routing"
+      ],
+      "auth": "master key and provider API keys",
+      "risk_notes": "The proxy holds provider credentials and spend data; protect the master key, restrict admin routes, and confirm that every fallback provider is approved for the same data."
+    },
+    {
+      "name": "mcp-scan (MCP security scanner)",
+      "url": "https://github.com/invariantlabs-ai/mcp-scan",
+      "type": "CLI / Scanner",
+      "categories": [
+        "security/appsec-sast"
+      ],
+      "auth": "none",
+      "risk_notes": "Scanning stdio servers may execute their commands; run it only in a disposable sandbox with no host secrets and treat a clean scan as evidence, not a guarantee."
+    },
+    {
+      "name": "MCP Inspector (official)",
+      "url": "https://github.com/modelcontextprotocol/inspector",
+      "type": "Developer tool / Inspector",
+      "categories": [
+        "security/appsec-sast"
+      ],
+      "auth": "none",
+      "risk_notes": "The inspector can call any exposed tool; use a sandbox and a test server, and call read-only tools before any write action."
+    },
+    {
+      "name": "Home Assistant MCP Server integration",
+      "url": "https://www.home-assistant.io/integrations/mcp_server/",
+      "type": "Integration / MCP",
+      "categories": [
+        "automation/smart-home"
+      ],
+      "auth": "Home Assistant long-lived token",
+      "risk_notes": "Exposes Home Assistant state and service calls; use a least-privilege token, keep it on the local network, and require approval for locks, alarms, heating, and covers."
     }
   ]
 }
