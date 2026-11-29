@@ -2,7 +2,7 @@
 
 As of: 2026-11-29 (Europe/Vienna). Each URL below was cited in at least one category file.
 
-Unique HTTP sources: **346**
+Unique HTTP sources: **390**
 
 Raw research dumps are not versioned (see `.gitignore`).
 
@@ -379,3 +379,51 @@ Important primary sources (short)
 - https://github.com/motherduckdb/mcp-server-motherduck
 - https://www.rfc-editor.org/rfc/rfc9309.html
 - https://github.com/mendableai/firecrawl-mcp-server
+
+## Batch 17
+
+- https://www.infracost.io/docs/
+- https://www.infracost.io/docs/features/cli_commands/
+- https://www.infracost.io/docs/integrations/cicd/
+- https://github.com/infracost/infracost
+- https://developer.hashicorp.com/terraform/cli/commands/plan
+- https://developer.hashicorp.com/terraform/cli/commands/show
+- https://developer.hashicorp.com/terraform/internals/json-format
+- https://developer.hashicorp.com/terraform/mcp-server
+- https://github.com/hashicorp/terraform-mcp-server
+- https://grafana.com/docs/loki/latest/query/
+- https://grafana.com/docs/loki/latest/query/log_queries/
+- https://grafana.com/docs/loki/latest/query/metric_queries/
+- https://grafana.com/docs/loki/latest/get-started/labels/bp-labels/
+- https://github.com/grafana/mcp-grafana
+- https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html
+- https://docs.aws.amazon.com/IAM/latest/UserGuide/what-is-access-analyzer.html
+- https://docs.aws.amazon.com/IAM/latest/UserGuide/access-analyzer-policy-validation.html
+- https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_elements.html
+- https://github.com/awslabs/mcp
+- https://awslabs.github.io/mcp/
+- https://huggingface.co/docs/trl/sft_trainer
+- https://huggingface.co/docs/trl/dataset_formats
+- https://huggingface.co/docs/peft/index
+- https://huggingface.co/docs/transformers/chat_templating
+- https://huggingface.co/docs/datasets/index
+- https://github.com/huggingface/trl
+- https://beancount.github.io/docs/
+- https://beancount.github.io/docs/beancount_language_syntax/
+- https://beancount.github.io/docs/importing_external_data/
+- https://beancount.github.io/docs/balance_assertions_in_beancount/
+- https://beancount.github.io/docs/running_beancount_and_generating_reports/
+- https://github.com/beancount/beancount
+- https://github.com/beancount/beangulp
+- https://beancount.github.io/fava/
+- https://trivy.dev/docs/latest/guide/
+- https://trivy.dev/docs/latest/configuration/filtering/
+- https://github.com/aquasecurity/trivy
+- https://www.first.org/cvss/
+- https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+- https://www.first.org/epss/
+- https://www.zotero.org/support/
+- https://www.zotero.org/support/duplicate_detection
+- https://www.zotero.org/support/dev/web_api/v3/start
+- https://retorque.re/zotero-better-bibtex/
+- https://github.com/54yyyu/zotero-mcp

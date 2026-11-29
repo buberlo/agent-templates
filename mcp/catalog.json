@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-11-29T00:00:00Z",
-  "count": 119,
+  "count": 126,
   "servers": [
     {
       "name": "Agent Skills progressive disclosure",
@@ -1419,6 +1419,7 @@
       "stars": null,
       "categories": [
         "devops-cloud/incident-response",
+        "devops-cloud/logging",
         "devops-cloud/monitoring-observability"
       ],
       "auth": "Service account token",
@@ -1611,6 +1612,76 @@
       ],
       "auth": "Home Assistant long-lived token",
       "risk_notes": "Exposes Home Assistant state and service calls; use a least-privilege token, keep it on the local network, and require approval for locks, alarms, heating, and covers."
+    },
+    {
+      "name": "Infracost CLI",
+      "url": "https://github.com/infracost/infracost",
+      "type": "CLI",
+      "categories": [
+        "devops-cloud/cloud-costs"
+      ],
+      "auth": "Infracost API key via INFRACOST_API_KEY and cloud credentials",
+      "risk_notes": "Reads Terraform and cloud pricing; the API key and cloud credentials must stay in the environment, and the agent drafts pull request comments instead of posting them."
+    },
+    {
+      "name": "HashiCorp Terraform MCP server",
+      "url": "https://github.com/hashicorp/terraform-mcp-server",
+      "type": "MCP",
+      "categories": [
+        "devops-cloud/iac-terraform"
+      ],
+      "auth": "local Terraform configuration or provider registry access",
+      "risk_notes": "Use provider and module documentation tools for review; keep apply and state-changing tools out of the agent workflow."
+    },
+    {
+      "name": "AWS MCP servers (awslabs)",
+      "url": "https://github.com/awslabs/mcp",
+      "type": "MCP",
+      "categories": [
+        "devops-cloud/cloud-aws"
+      ],
+      "auth": "AWS credentials via profile or environment",
+      "risk_notes": "Some servers can call AWS APIs; use read-only credentials for policy review and require approval for any IAM or resource change."
+    },
+    {
+      "name": "Trivy CLI",
+      "url": "https://github.com/aquasecurity/trivy",
+      "type": "CLI",
+      "categories": [
+        "security/vuln-management"
+      ],
+      "auth": "registry credentials when the image is private",
+      "risk_notes": "Read-only scanner; keep registry credentials out of reports and use explicit, time-boxed ignore entries instead of deleting findings."
+    },
+    {
+      "name": "Beancount and bean-check CLI",
+      "url": "https://github.com/beancount/beancount",
+      "type": "CLI",
+      "categories": [
+        "finance/accounting"
+      ],
+      "auth": "local ledger files",
+      "risk_notes": "Reads and validates a ledger; work on a staging copy and require human approval before editing the main ledger or recording transactions."
+    },
+    {
+      "name": "zotero-mcp (community)",
+      "url": "https://github.com/54yyyu/zotero-mcp",
+      "type": "MCP",
+      "categories": [
+        "research-knowledge/library-zotero"
+      ],
+      "auth": "Zotero API key and library ID",
+      "risk_notes": "Start with read access; merges and deletes are effectively irreversible, so keep write tools disabled until a human approves the change list."
+    },
+    {
+      "name": "Hugging Face TRL",
+      "url": "https://github.com/huggingface/trl",
+      "type": "Library / CLI",
+      "categories": [
+        "ai-ops/fine-tuning"
+      ],
+      "auth": "Hugging Face token when the model or dataset is gated",
+      "risk_notes": "Training consumes GPU time and data; keep tokens in the environment, remove personal data before training, and require approval for GPU spend."
     }
   ]
 }
