@@ -39,7 +39,7 @@
     {
       "slug": "ai-ops",
       "category_count": 9,
-      "template_count": 16,
+      "template_count": 17,
       "categories": [
         {
           "slug": "agent-orchestration",
@@ -55,7 +55,7 @@
         },
         {
           "slug": "fine-tuning",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "local-models-ollama",
@@ -293,7 +293,7 @@
     {
       "slug": "devops-cloud",
       "category_count": 12,
-      "template_count": 22,
+      "template_count": 26,
       "categories": [
         {
           "slug": "cicd",
@@ -301,7 +301,7 @@
         },
         {
           "slug": "cloud-aws",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "cloud-azure",
@@ -309,7 +309,7 @@
         },
         {
           "slug": "cloud-costs",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "cloud-gcp",
@@ -321,7 +321,7 @@
         },
         {
           "slug": "iac-terraform",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "incident-response",
@@ -333,7 +333,7 @@
         },
         {
           "slug": "logging",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "monitoring-observability",
@@ -375,11 +375,11 @@
     {
       "slug": "finance",
       "category_count": 7,
-      "template_count": 11,
+      "template_count": 12,
       "categories": [
         {
           "slug": "accounting",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "banking",
@@ -751,7 +751,7 @@
     {
       "slug": "research-knowledge",
       "category_count": 8,
-      "template_count": 13,
+      "template_count": 14,
       "categories": [
         {
           "slug": "academic",
@@ -763,7 +763,7 @@
         },
         {
           "slug": "library-zotero",
-          "template_count": 2
+          "template_count": 3
         },
         {
           "slug": "news-monitoring",
@@ -868,7 +868,7 @@
     {
       "slug": "security",
       "category_count": 9,
-      "template_count": 15,
+      "template_count": 16,
       "categories": [
         {
           "slug": "appsec-sast",
@@ -904,7 +904,7 @@
         },
         {
           "slug": "vuln-management",
-          "template_count": 2
+          "template_count": 3
         }
       ]
     },
@@ -1506,6 +1506,34 @@
       "version": "1.2.0",
       "updated": "2026-11-25",
       "path": "domains/ai-ops/fine-tuning/fine-tuning-workflow.md"
+    },
+    {
+      "id": "trl-sft-lora-dataset-prep-v1",
+      "title": "Supervised fine-tuning dataset preparation for TRL SFTTrainer with LoRA",
+      "domain": "ai-ops",
+      "category": "fine-tuning",
+      "tags": [
+        "trl",
+        "sfttrainer",
+        "lora",
+        "peft",
+        "dataset-preparation",
+        "chat-template"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "high",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-29",
+      "path": "domains/ai-ops/fine-tuning/trl-sft-lora-dataset-prep-v1.md"
     },
     {
       "id": "local-models-ollama-workflow",
@@ -3141,6 +3169,34 @@
       "path": "domains/devops-cloud/cicd/coding-github-actions-ci-pipeline.md"
     },
     {
+      "id": "aws-iam-least-privilege-policy-review-v1",
+      "title": "AWS IAM least-privilege policy review with Access Analyzer validation",
+      "domain": "devops-cloud",
+      "category": "cloud-aws",
+      "tags": [
+        "aws-iam",
+        "least-privilege",
+        "access-analyzer",
+        "policy-review",
+        "security",
+        "conditions"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "high",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-29",
+      "path": "domains/devops-cloud/cloud-aws/aws-iam-least-privilege-policy-review-v1.md"
+    },
+    {
       "id": "cloud-aws-workflow",
       "title": "Cloud: AWS",
       "domain": "devops-cloud",
@@ -3205,6 +3261,34 @@
       "version": "1.0.0",
       "updated": "2026-11-23",
       "path": "domains/devops-cloud/cloud-costs/cloud-costs-workflow.md"
+    },
+    {
+      "id": "infracost-terraform-cost-diff-review-v1",
+      "title": "Terraform pull request monthly cost diff review with Infracost",
+      "domain": "devops-cloud",
+      "category": "cloud-costs",
+      "tags": [
+        "infracost",
+        "terraform",
+        "cost-estimation",
+        "pull-request",
+        "finops",
+        "usage-based"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-29",
+      "path": "domains/devops-cloud/cloud-costs/infracost-terraform-cost-diff-review-v1.md"
     },
     {
       "id": "cloud-gcp-workflow",
@@ -3300,6 +3384,34 @@
       "version": "1.1.0",
       "updated": "2026-11-23",
       "path": "domains/devops-cloud/iac-terraform/coding-terraform-aws-baseline.md"
+    },
+    {
+      "id": "terraform-plan-change-review-v1",
+      "title": "Terraform plan change review before apply with a risk table",
+      "domain": "devops-cloud",
+      "category": "iac-terraform",
+      "tags": [
+        "terraform",
+        "terraform-plan",
+        "infrastructure-as-code",
+        "change-review",
+        "drift",
+        "risk-assessment"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "high",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-29",
+      "path": "domains/devops-cloud/iac-terraform/terraform-plan-change-review-v1.md"
     },
     {
       "id": "incident-response-mcp-focus",
@@ -3457,6 +3569,34 @@
       "version": "1.0.0",
       "updated": "2026-11-23",
       "path": "domains/devops-cloud/logging/logging-workflow.md"
+    },
+    {
+      "id": "loki-logql-incident-log-query-v1",
+      "title": "Loki LogQL incident investigation with bounded queries and exact evidence",
+      "domain": "devops-cloud",
+      "category": "logging",
+      "tags": [
+        "grafana-loki",
+        "logql",
+        "incident-response",
+        "log-analysis",
+        "observability",
+        "cardinality"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-29",
+      "path": "domains/devops-cloud/logging/loki-logql-incident-log-query-v1.md"
     },
     {
       "id": "grafana-alert-incident-timeline-v1",
@@ -3769,6 +3909,34 @@
       "version": "1.1.0",
       "updated": "2026-11-23",
       "path": "domains/education/tutoring/tutoring-workflow.md"
+    },
+    {
+      "id": "beancount-bank-csv-reconciliation-v1",
+      "title": "Bank CSV reconciliation into a Beancount ledger with bean-check",
+      "domain": "finance",
+      "category": "accounting",
+      "tags": [
+        "beancount",
+        "bean-check",
+        "bank-reconciliation",
+        "csv-import",
+        "double-entry",
+        "balance-assertion"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "high",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-29",
+      "path": "domains/finance/accounting/beancount-bank-csv-reconciliation-v1.md"
     },
     {
       "id": "finance-datev-export-csv",
@@ -6246,6 +6414,34 @@
       "path": "domains/research-knowledge/library-zotero/library-zotero-workflow.md"
     },
     {
+      "id": "zotero-duplicate-merge-citekey-cleanup-v1",
+      "title": "Zotero duplicate merge plan and Better BibTeX citation key cleanup",
+      "domain": "research-knowledge",
+      "category": "library-zotero",
+      "tags": [
+        "zotero",
+        "duplicate-detection",
+        "better-bibtex",
+        "citation-keys",
+        "metadata",
+        "library-cleanup"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "high",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-29",
+      "path": "domains/research-knowledge/library-zotero/zotero-duplicate-merge-citekey-cleanup-v1.md"
+    },
+    {
       "id": "news-monitoring-workflow",
       "title": "News Monitoring and Alerts",
       "domain": "research-knowledge",
@@ -7181,6 +7377,34 @@
       "version": "1.1.0",
       "updated": "2026-11-28",
       "path": "domains/security/siem-soc/siem-soc-workflow.md"
+    },
+    {
+      "id": "trivy-container-image-vuln-triage-v1",
+      "title": "Container image vulnerability triage with Trivy, KEV, and EPSS",
+      "domain": "security",
+      "category": "vuln-management",
+      "tags": [
+        "trivy",
+        "container-security",
+        "vulnerability-triage",
+        "cisa-kev",
+        "epss",
+        "ignore-list"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-29",
+      "path": "domains/security/vuln-management/trivy-container-image-vuln-triage-v1.md"
     },
     {
       "id": "vuln-management-mcp-focus",

@@ -1,6 +1,6 @@
 # Template index
 
-Auto-generated. **27** domains, **199** categories, **310** templates.
+Auto-generated. **27** domains, **199** categories, **318** templates.
 
 ## Domain: `agent-platforms` (17 templates)
 
@@ -56,7 +56,7 @@ Auto-generated. **27** domains, **199** categories, **310** templates.
 | `openclaw-mcp-focus` | OpenClaw: MCP and skill focus | openclaw, generic-mcp-agents | high | 2 |
 | `openclaw-workflow` | OpenClaw | openclaw, generic-mcp-agents | high | 2 |
 
-## Domain: `ai-ops` (16 templates)
+## Domain: `ai-ops` (17 templates)
 
 ### `ai-ops/agent-orchestration` (2)
 
@@ -79,11 +79,12 @@ Auto-generated. **27** domains, **199** categories, **310** templates.
 | `evals-benchmarks-workflow` | Evals and benchmarks | hermes, grokbot, cursor… | low | 2 |
 | `promptfoo-prompt-regression-eval-v1` | Prompt regression eval with promptfoo before shipping a prompt or model change | hermes, grokbot, claude-code… | medium | 2 |
 
-### `ai-ops/fine-tuning` (1)
+### `ai-ops/fine-tuning` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `fine-tuning-workflow` | Fine-tuning | hermes, cursor, generic-mcp-agents… | high | 2 |
+| `trl-sft-lora-dataset-prep-v1` | Supervised fine-tuning dataset preparation for TRL SFTTrainer with LoRA | hermes, grokbot, claude-code… | high | 2 |
 
 ### `ai-ops/local-models-ollama` (2)
 
@@ -408,7 +409,7 @@ Auto-generated. **27** domains, **199** categories, **310** templates.
 | `web-playwright-research-scrape` | Structured scraping with Playwright | hermes, grokbot, generic | medium | 2 |
 | `web-scraping-mcp-focus` | Scraping tool routing: Firecrawl, Playwright, and fetch | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-## Domain: `devops-cloud` (22 templates)
+## Domain: `devops-cloud` (26 templates)
 
 ### `devops-cloud/cicd` (2)
 
@@ -417,10 +418,11 @@ Auto-generated. **27** domains, **199** categories, **310** templates.
 | `cicd-mcp-focus` | CI/CD: MCP/Skill focus | hermes, claude-code, cursor… | medium | 2 |
 | `coding-github-actions-ci-pipeline` | CI Pipeline with GitHub Actions | hermes, grokbot, claude-code… | medium | 2 |
 
-### `devops-cloud/cloud-aws` (1)
+### `devops-cloud/cloud-aws` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `aws-iam-least-privilege-policy-review-v1` | AWS IAM least-privilege policy review with Access Analyzer validation | hermes, grokbot, claude-code… | high | 2 |
 | `cloud-aws-workflow` | Cloud: AWS | hermes, cursor, claude-code… | high | 2 |
 
 ### `devops-cloud/cloud-azure` (1)
@@ -429,11 +431,12 @@ Auto-generated. **27** domains, **199** categories, **310** templates.
 |----|-------|--------|------|----------|
 | `cloud-azure-workflow` | Cloud: Azure | hermes, claude-code, cursor… | high | 2 |
 
-### `devops-cloud/cloud-costs` (1)
+### `devops-cloud/cloud-costs` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `cloud-costs-workflow` | Cloud costs | hermes, claude-code, cursor… | medium | 2 |
+| `infracost-terraform-cost-diff-review-v1` | Terraform pull request monthly cost diff review with Infracost | hermes, grokbot, claude-code… | medium | 2 |
 
 ### `devops-cloud/cloud-gcp` (1)
 
@@ -448,11 +451,12 @@ Auto-generated. **27** domains, **199** categories, **310** templates.
 | `docker-container-workflow` | Docker Container Workflow | hermes, claude-code, cursor… | medium | 2 |
 | `dockerfile-hadolint-hardening-review-v1` | Dockerfile lint and hardening review with hadolint | claude-code, codex, cursor… | low | 2 |
 
-### `devops-cloud/iac-terraform` (1)
+### `devops-cloud/iac-terraform` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `coding-terraform-aws-baseline` | AWS Baseline with Terraform | hermes, claude-code, cursor… | high | 2 |
+| `terraform-plan-change-review-v1` | Terraform plan change review before apply with a risk table | hermes, grokbot, claude-code… | high | 2 |
 
 ### `devops-cloud/incident-response` (3)
 
@@ -470,11 +474,12 @@ Auto-generated. **27** domains, **199** categories, **310** templates.
 | `k8s-kubectl-rollout-debug` | Deployment Rollout and Debug with kubectl | hermes, grokbot, generic-mcp-agents… | high | 2 |
 | `kubernetes-mcp-focus` | Kubernetes: MCP focus | hermes, cursor, claude-code… | high | 2 |
 
-### `devops-cloud/logging` (1)
+### `devops-cloud/logging` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `logging-workflow` | Logging | hermes, claude-code, cursor… | medium | 2 |
+| `loki-logql-incident-log-query-v1` | Loki LogQL incident investigation with bounded queries and exact evidence | hermes, grokbot, claude-code… | medium | 2 |
 
 ### `devops-cloud/monitoring-observability` (3)
 
@@ -527,12 +532,13 @@ Auto-generated. **27** domains, **199** categories, **310** templates.
 | `rubric-assignment-feedback-drafter-v1` | Rubric-based assignment feedback drafter for teachers | hermes, cursor, claude-code… | medium | 2 |
 | `tutoring-workflow` | Training and Tutoring | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-## Domain: `finance` (11 templates)
+## Domain: `finance` (12 templates)
 
-### `finance/accounting` (1)
+### `finance/accounting` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `beancount-bank-csv-reconciliation-v1` | Bank CSV reconciliation into a Beancount ledger with bean-check | hermes, grokbot, claude-code… | high | 2 |
 | `finance-datev-export-csv` | DATEV export from ledger list | hermes, cursor, generic | medium | 2 |
 
 ### `finance/banking` (1)
@@ -1025,7 +1031,7 @@ Auto-generated. **27** domains, **199** categories, **310** templates.
 | `property-search-workflow` | Immobiliensuche | hermes, grokbot, generic-mcp-agents… | low | 2 |
 | `rental-application-checklist-v1` | Rental application document checklist and packet assembly | hermes, grokbot, openclaw… | medium | 2 |
 
-## Domain: `research-knowledge` (13 templates)
+## Domain: `research-knowledge` (14 templates)
 
 ### `research-knowledge/academic` (1)
 
@@ -1039,12 +1045,13 @@ Auto-generated. **27** domains, **199** categories, **310** templates.
 |----|-------|--------|------|----------|
 | `grounded-citations-workflow` | Requirement and source quotations | hermes, grokbot, generic | low | 2 |
 
-### `research-knowledge/library-zotero` (2)
+### `research-knowledge/library-zotero` (3)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `library-zotero-mcp-focus` | Library: Search MCP with Zotero | generic-mcp-agents, hermes | low | 2 |
 | `library-zotero-workflow` | Literature Management with Zotero | hermes, cursor, generic | low | 2 |
+| `zotero-duplicate-merge-citekey-cleanup-v1` | Zotero duplicate merge plan and Better BibTeX citation key cleanup | hermes, grokbot, claude-code… | high | 2 |
 
 ### `research-knowledge/news-monitoring` (1)
 
@@ -1185,7 +1192,7 @@ Auto-generated. **27** domains, **199** categories, **310** templates.
 |----|-------|--------|------|----------|
 | `tech-standards-workflow` | Technical Standards | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-## Domain: `security` (15 templates)
+## Domain: `security` (16 templates)
 
 ### `security/appsec-sast` (2)
 
@@ -1240,10 +1247,11 @@ Auto-generated. **27** domains, **199** categories, **310** templates.
 | `siem-soc-mcp-focus` | SIEM and SOC: MCP/Skill Focus | hermes, generic-mcp-agents | high | 2 |
 | `siem-soc-workflow` | SIEM and SOC | hermes, grokbot, generic-mcp-agents | high | 2 |
 
-### `security/vuln-management` (2)
+### `security/vuln-management` (3)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `trivy-container-image-vuln-triage-v1` | Container image vulnerability triage with Trivy, KEV, and EPSS | hermes, grokbot, claude-code… | medium | 2 |
 | `vuln-management-mcp-focus` | Vulnerability Management: MCP/Skill-Fokus | hermes, generic-mcp-agents | medium | 2 |
 | `vuln-management-workflow` | Vulnerability Management | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 
