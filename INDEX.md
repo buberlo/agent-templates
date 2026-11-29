@@ -1,6 +1,6 @@
 # Template index
 
-Auto-generated. **27** domains, **199** categories, **296** templates.
+Auto-generated. **27** domains, **199** categories, **303** templates.
 
 ## Domain: `agent-platforms` (17 templates)
 
@@ -350,7 +350,7 @@ Auto-generated. **27** domains, **199** categories, **296** templates.
 |----|-------|--------|------|----------|
 | `qos-csat-workflow` | Quality and CSAT | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-## Domain: `data-analytics` (9 templates)
+## Domain: `data-analytics` (10 templates)
 
 ### `data-analytics/bi-dashboards` (1)
 
@@ -370,10 +370,11 @@ Auto-generated. **27** domains, **199** categories, **296** templates.
 |----|-------|--------|------|----------|
 | `data-viz-workflow` | Datenvisualisierung | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-### `data-analytics/etl-pipelines` (1)
+### `data-analytics/etl-pipelines` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `dbt-test-failure-triage-v1` | dbt data test failure triage with the dbt MCP server | hermes, grokbot, claude-code… | medium | 2 |
 | `etl-pipelines-workflow` | ETL-Pipelines & Orchestrierung | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 
 ### `data-analytics/ml-training` (1)
@@ -401,7 +402,7 @@ Auto-generated. **27** domains, **199** categories, **296** templates.
 | `web-playwright-research-scrape` | Structured Scraping with Playwright | hermes, grokbot, generic | medium | 2 |
 | `web-scraping-mcp-focus` | Scraping: Firecrawl vs. Playwright | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-## Domain: `devops-cloud` (21 templates)
+## Domain: `devops-cloud` (22 templates)
 
 ### `devops-cloud/cicd` (2)
 
@@ -434,11 +435,12 @@ Auto-generated. **27** domains, **199** categories, **296** templates.
 |----|-------|--------|------|----------|
 | `cloud-gcp-workflow` | Cloud: GCP | hermes, claude-code, cursor… | high | 2 |
 
-### `devops-cloud/docker-container` (1)
+### `devops-cloud/docker-container` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `docker-container-workflow` | Docker Container Workflow | hermes, claude-code, cursor… | medium | 2 |
+| `dockerfile-hadolint-hardening-review-v1` | Dockerfile lint and hardening review with hadolint | claude-code, codex, cursor… | low | 2 |
 
 ### `devops-cloud/iac-terraform` (1)
 
@@ -687,7 +689,7 @@ Auto-generated. **27** domains, **199** categories, **296** templates.
 | `employee-onboarding-provisioning-v1` | New hire onboarding checklist and provisioning tracker | hermes, grokbot, cursor… | medium | 2 |
 | `onboarding-workflow` | Onboarding | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-## Domain: `it-operations-support` (10 templates)
+## Domain: `it-operations-support` (11 templates)
 
 ### `it-operations-support/active-directory-entra` (1)
 
@@ -695,11 +697,12 @@ Auto-generated. **27** domains, **199** categories, **296** templates.
 |----|-------|--------|------|----------|
 | `active-directory-entra-workflow` | Active Directory and Entra ID | hermes, claude-code, cursor… | high | 2 |
 
-### `it-operations-support/backup-restore` (1)
+### `it-operations-support/backup-restore` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `backup-restore-workflow` | Backup and restore | hermes, claude-code, cursor… | high | 2 |
+| `restic-restore-drill-v1` | Restic backup restore drill and verification report | hermes, grokbot, openclaw… | medium | 2 |
 
 ### `it-operations-support/endpoint-mdm` (1)
 
@@ -957,7 +960,7 @@ Auto-generated. **27** domains, **199** categories, **296** templates.
 |----|-------|--------|------|----------|
 | `shopping-workflow` | shopping | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-## Domain: `project-management` (8 templates)
+## Domain: `project-management` (9 templates)
 
 ### `project-management/agile-kanban` (2)
 
@@ -966,11 +969,12 @@ Auto-generated. **27** domains, **199** categories, **296** templates.
 | `agile-kanban-workflow` | Agile and Kanban | hermes, grokbot, generic-mcp-agents… | low | 2 |
 | `linear-backlog-grooming-sprint-prep-v1` | Linear MCP backlog grooming and sprint prep | cursor, claude-code, grokbot… | medium | 2 |
 
-### `project-management/jira-linear` (1)
+### `project-management/jira-linear` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `jira-linear-workflow` | Jira, Linear and tickets | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `jira-sprint-carryover-review-v1` | Jira sprint carry-over review with the Atlassian Rovo MCP server | grokbot, claude-code, cursor… | medium | 2 |
 
 ### `project-management/planning` (2)
 
@@ -1070,7 +1074,7 @@ Auto-generated. **27** domains, **199** categories, **296** templates.
 | `wikis-documentation-mcp-focus` | Wiki-Docs: MCP for Research | generic-mcp-agents, grokbot | low | 2 |
 | `wikis-documentation-workflow` | Structure wiki documentation | cursor, claude-code, generic | low | 2 |
 
-## Domain: `sales-crm` (13 templates)
+## Domain: `sales-crm` (14 templates)
 
 ### `sales-crm/amazon` (1)
 
@@ -1078,11 +1082,12 @@ Auto-generated. **27** domains, **199** categories, **296** templates.
 |----|-------|--------|------|----------|
 | `amazon-workflow` | Amazon Seller & Listing-Ops | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-### `sales-crm/crm` (1)
+### `sales-crm/crm` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `crm-workflow` | CRM Pipeline & Data Hygiene | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `hubspot-duplicate-contact-review-v1` | HubSpot duplicate contact and company review with the HubSpot MCP server | grokbot, claude-code, cursor… | high | 2 |
 
 ### `sales-crm/e-commerce` (1)
 
@@ -1174,7 +1179,7 @@ Auto-generated. **27** domains, **199** categories, **296** templates.
 |----|-------|--------|------|----------|
 | `tech-standards-workflow` | Technical Standards | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-## Domain: `security` (13 templates)
+## Domain: `security` (14 templates)
 
 ### `security/appsec-sast` (1)
 
@@ -1214,10 +1219,11 @@ Auto-generated. **27** domains, **199** categories, **296** templates.
 |----|-------|--------|------|----------|
 | `reverse-engineering-workflow` | Reverse Engineering (Authorized Only) | hermes, generic-mcp-agents | high | 2 |
 
-### `security/secrets-management` (1)
+### `security/secrets-management` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `gitleaks-leaked-secret-triage-v1` | Leaked secret triage in git history with gitleaks and a rotation plan | hermes, grokbot, claude-code… | high | 2 |
 | `secrets-management-workflow` | Secrets Management | hermes, generic-mcp-agents | high | 2 |
 
 ### `security/siem-soc` (2)
@@ -1234,7 +1240,7 @@ Auto-generated. **27** domains, **199** categories, **296** templates.
 | `vuln-management-mcp-focus` | Vulnerability Management: MCP/Skill-Fokus | hermes, generic-mcp-agents | medium | 2 |
 | `vuln-management-workflow` | Vulnerability Management | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 
-## Domain: `software-development` (22 templates)
+## Domain: `software-development` (23 templates)
 
 ### `software-development/backend-apis` (2)
 
@@ -1285,10 +1291,11 @@ Auto-generated. **27** domains, **199** categories, **296** templates.
 |----|-------|--------|------|----------|
 | `game-dev-workflow` | Game Development | hermes, claude-code, cursor… | low | 2 |
 
-### `software-development/git-github` (1)
+### `software-development/git-github` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `dependabot-pr-triage-v1` | Dependabot pull request triage and merge plan | claude-code, codex, cursor… | medium | 2 |
 | `git-github-workflow` | Git and GitHub | hermes, grokbot, claude-code… | medium | 3 |
 
 ### `software-development/mobile-apps` (1)

@@ -1,8 +1,8 @@
 # Sources
 
-As of: 2026-11-28 (Europe/Vienna). Each URL below was cited in at least one category file.
+As of: 2026-11-29 (Europe/Vienna). Each URL below was cited in at least one category file.
 
-Unique HTTP sources: **211**
+Unique HTTP sources: **248**
 
 Raw research dumps are not versioned (see `.gitignore`).
 
@@ -219,6 +219,43 @@ Raw research dumps are not versioned (see `.gitignore`).
 - https://www.eeoc.gov/prohibited-employment-policiespractices
 - https://www.hud.gov/program_offices/fair_housing_equal_opp
 - https://www.justice.gov/crt/fair-housing-act-1
+- https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
+- https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server
+- https://developers.hubspot.com/mcp
+- https://docs.docker.com/build/building/best-practices/
+- https://docs.docker.com/build/building/multi-stage/
+- https://docs.docker.com/build/building/secrets/
+- https://docs.getdbt.com/docs/build/data-tests
+- https://docs.getdbt.com/docs/dbt-ai/about-mcp
+- https://docs.getdbt.com/reference/commands/build
+- https://docs.getdbt.com/reference/node-selection/syntax
+- https://docs.getdbt.com/reference/resource-configs/severity
+- https://docs.getdbt.com/reference/resource-configs/store_failures
+- https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository
+- https://docs.github.com/en/code-security/dependabot/dependabot-security-updates/about-dependabot-security-updates
+- https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file
+- https://docs.github.com/en/code-security/dependabot/working-with-dependabot/managing-pull-requests-for-dependency-updates
+- https://docs.github.com/en/code-security/reference/supply-chain-security/dependabot-pull-request-comment-commands
+- https://docs.github.com/en/code-security/secret-scanning/about-secret-scanning
+- https://github.com/atlassian/atlassian-mcp-server
+- https://github.com/dbt-labs/dbt-mcp
+- https://github.com/gitleaks/gitleaks
+- https://github.com/hadolint/hadolint
+- https://github.com/restic/restic
+- https://knowledge.hubspot.com/records/deduplication-of-records
+- https://knowledge.hubspot.com/records/merge-records
+- https://restic.readthedocs.io/en/stable/030_preparing_a_new_repo.html
+- https://restic.readthedocs.io/en/stable/045_working_with_repos.html
+- https://restic.readthedocs.io/en/stable/050_restore.html
+- https://restic.readthedocs.io/en/stable/060_forget.html
+- https://semver.org/
+- https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/
+- https://support.atlassian.com/atlassian-rovo-mcp-server/docs/supported-tools/
+- https://support.atlassian.com/jira-software-cloud/docs/complete-a-sprint/
+- https://support.atlassian.com/jira-software-cloud/docs/jql-fields/
+- https://support.atlassian.com/jira-software-cloud/docs/jql-functions/
+- https://support.atlassian.com/jira-software-cloud/docs/what-is-advanced-search-in-jira-cloud/
+- https://support.atlassian.com/security-and-access-policies/docs/understand-atlassian-rovo-mcp-server/
 
 Important primary sources (short)
 

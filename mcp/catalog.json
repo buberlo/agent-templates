@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-24T00:00:00Z",
-  "count": 108,
+  "generated_at": "2026-11-29T00:00:00Z",
+  "count": 114,
   "servers": [
     {
       "name": "Agent Skills progressive disclosure",
@@ -520,7 +520,8 @@
         "project-management/reporting",
         "software-development/code-review",
         "software-development/coding",
-        "software-development/git-github"
+        "software-development/git-github",
+        "security/secrets-management"
       ],
       "auth": "varies",
       "risk_notes": "Enable only when the category needs it; do not pass tokens in argv."
@@ -1494,6 +1495,72 @@
       ],
       "auth": "API token / OAuth (server-specific)",
       "risk_notes": "Enable only when the category needs it; do not pass tokens in argv."
+    },
+    {
+      "name": "gitleaks (CLI)",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "type": "CLI",
+      "stars": 31415,
+      "categories": [
+        "security/secrets-management"
+      ],
+      "auth": "local",
+      "risk_notes": "Run with --redact so secret values never reach logs or stdout; reports contain file, commit, and fingerprint data, so store them like the repository itself."
+    },
+    {
+      "name": "dbt MCP server (dbt-labs)",
+      "url": "https://github.com/dbt-labs/dbt-mcp",
+      "type": "MCP",
+      "stars": 626,
+      "categories": [
+        "data-analytics/etl-pipelines"
+      ],
+      "auth": "local dbt profile or dbt Platform token",
+      "risk_notes": "dbt CLI tools such as run, build, and clone can modify models, sources, and warehouse objects; expose only read tools plus compile, show, list, parse, and test on a dev target for triage."
+    },
+    {
+      "name": "restic (CLI)",
+      "url": "https://github.com/restic/restic",
+      "type": "CLI",
+      "stars": 37542,
+      "categories": [
+        "it-operations-support/backup-restore"
+      ],
+      "auth": "repository password via RESTIC_PASSWORD_FILE",
+      "risk_notes": "Never pass the repository password on the command line; restore only into a new scratch directory and keep forget and prune out of drills."
+    },
+    {
+      "name": "hadolint (CLI)",
+      "url": "https://github.com/hadolint/hadolint",
+      "type": "CLI",
+      "stars": 12558,
+      "categories": [
+        "devops-cloud/docker-container"
+      ],
+      "auth": "none",
+      "risk_notes": "Read-only linter; every inline or .hadolint.yaml ignore should carry a written justification."
+    },
+    {
+      "name": "HubSpot MCP server (remote)",
+      "url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server",
+      "type": "MCP",
+      "stars": null,
+      "categories": [
+        "sales-crm/crm"
+      ],
+      "auth": "OAuth with PKCE via an MCP connector in the HubSpot account",
+      "risk_notes": "Acts with the user's HubSpot permissions; write tools require explicit confirmation, and record merges cannot be undone, so keep merges with a human in the HubSpot UI."
+    },
+    {
+      "name": "Atlassian Rovo MCP server (official)",
+      "url": "https://github.com/atlassian/atlassian-mcp-server",
+      "type": "MCP",
+      "stars": 1197,
+      "categories": [
+        "project-management/jira-linear"
+      ],
+      "auth": "OAuth 2.1 or API token",
+      "risk_notes": "Remote server at https://mcp.atlassian.com/v2/mcp acts with the user's existing permissions; admins grant access per permission group, and Enriched tools consume Rovo credits."
     }
   ]
 }
