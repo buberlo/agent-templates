@@ -1,5 +1,14 @@
 # Migration progress
 
+## Completed (2026-11-29) — Batch 13
+
+- **Seven new templates (thin categories):** Leaked secret triage in git history with gitleaks (`security/secrets-management`); dbt data test failure triage with the dbt MCP server (`data-analytics/etl-pipelines`); Restic backup restore drill and verification report (`it-operations-support/backup-restore`); Dockerfile lint and hardening review with hadolint (`devops-cloud/docker-container`); HubSpot duplicate contact and company review with the HubSpot MCP server (`sales-crm/crm`); Jira sprint carry-over review with the Atlassian Rovo MCP server (`project-management/jira-linear`); Dependabot pull request triage and merge plan (`software-development/git-github`).
+- **MCP catalog:** Added gitleaks, dbt MCP server (dbt-labs), restic, hadolint, HubSpot MCP server (remote), and Atlassian Rovo MCP server (official); reused GitHub Official MCP and the reference filesystem server. **108 → 114** entries.
+- **Sources:** `research/SOURCES.md` gained 37 URLs (gitleaks, GitHub secret scanning and sensitive-data removal, OWASP Secrets Management Cheat Sheet, dbt MCP and dbt docs, restic docs, hadolint, Docker build docs, HubSpot MCP and knowledge base, Atlassian Rovo MCP and Jira docs, Dependabot docs, SemVer); every new URL checked for HTTP 200. Unique HTTP sources 211 → 248.
+- **Counts:** README templates 296 → 303, MCP entries 108 → 114; `mcp/README.md` 108 → 114.
+- **Validator:** `python3 scripts/validate_and_index.py` and `--check` — 0 errors, no warnings for the new templates; regenerated `INDEX.md` and root `catalog.json`.
+- **Template total:** **303** templates, **27** domains, **199** categories. Quality backlog unchanged at **96**.
+
 ## Completed (2026-11-28) — Batch 12
 
 - **Hand rewrites (12 templates):** Postfix DMARC report parsing (`security/compliance-nis2-gdpr`); authorized forensics documentation (`security/forensics`); SIEM and SOC alert triage (`security/siem-soc`); backend API MCP focus; coding MCP focus; developer database workflow; design-to-code workflow; frontend MCP focus; game development workflow; Git and GitHub workflow; technical documentation workflow; testing MCP focus. Each now has a full-sentence system prompt, numbered workflow, tool stack, definition of done, security notes, pitfalls, and two self-written examples; new URLs checked for HTTP 200.
