@@ -2,7 +2,7 @@
 
 As of: 2026-11-29 (Europe/Vienna). Each URL below was cited in at least one category file.
 
-Unique HTTP sources: **248**
+Unique HTTP sources: **284**
 
 Raw research dumps are not versioned (see `.gitignore`).
 
@@ -256,6 +256,42 @@ Raw research dumps are not versioned (see `.gitignore`).
 - https://support.atlassian.com/jira-software-cloud/docs/jql-functions/
 - https://support.atlassian.com/jira-software-cloud/docs/what-is-advanced-search-in-jira-cloud/
 - https://support.atlassian.com/security-and-access-policies/docs/understand-atlassian-rovo-mcp-server/
+- https://business.reddithelp.com/s/article/Reddit-Advertising-Policy-Overview
+- https://commission.europa.eu/law/law-topic/data-protection_en
+- https://datatracker.ietf.org/doc/html/rfc8058
+- https://developer.chrome.com/docs/lighthouse/overview
+- https://developers.facebook.com/docs/instagram-platform/content-publishing
+- https://developers.google.com/search/docs/appearance/snippet
+- https://developers.google.com/search/docs/appearance/title-link
+- https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls
+- https://developers.google.com/search/docs/crawling-indexing/robots/intro
+- https://developers.google.com/search/docs/essentials
+- https://developers.google.com/search/docs/essentials/spam-policies
+- https://developers.google.com/search/docs/fundamentals/creating-helpful-content
+- https://docs.x.com/fundamentals/counting-characters
+- https://redditinc.com/policies/reddit-rules
+- https://search.google.com/search-console/about
+- https://support.google.com/a/answer/81126
+- https://support.google.com/adspolicy/answer/6008942
+- https://support.google.com/analytics/answer/10917952
+- https://support.google.com/youtube/answer/146402
+- https://support.google.com/youtube/answer/154235
+- https://support.google.com/youtube/answer/2801973
+- https://support.google.com/youtube/answer/57404
+- https://support.google.com/youtube/answer/72431
+- https://transparency.meta.com/policies/ad-standards/
+- https://transparency.meta.com/policies/community-standards/
+- https://www.asa.org.uk/advice-online/recognising-ads-social-media.html
+- https://www.canva.dev/docs/connect/canva-mcp-server-setup/
+- https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255
+- https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-316
+- https://www.ecfr.gov/current/title-16/section-255.5
+- https://www.facebook.com/business/help/221149188908254
+- https://www.facebook.com/policies_center/pages_groups_events
+- https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap103-sec7704.htm
+- https://www.linkedin.com/help/linkedin/answer/a528176
+- https://www.linkedin.com/legal/professional-community-policies
+- https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html
 
 Important primary sources (short)
 

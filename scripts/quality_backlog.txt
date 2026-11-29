@@ -1,16 +1,4 @@
 domains/communication/phone-voice-agents/phone-voice-agents-workflow.md
-domains/content-marketing/ads-performance/ads-performance-workflow.md
-domains/content-marketing/branding-design/branding-design-mcp-focus.md
-domains/content-marketing/content-strategy/content-strategy-workflow.md
-domains/content-marketing/influencer/influencer-workflow.md
-domains/content-marketing/newsletter/newsletter-workflow.md
-domains/content-marketing/seo/seo-workflow.md
-domains/content-marketing/social-facebook-meta/social-facebook-meta-workflow.md
-domains/content-marketing/social-instagram/social-instagram-workflow.md
-domains/content-marketing/social-linkedin/social-linkedin-workflow.md
-domains/content-marketing/social-reddit/social-reddit-workflow.md
-domains/content-marketing/social-x-twitter/social-x-twitter-workflow.md
-domains/content-marketing/social-youtube/social-youtube-workflow.md
 domains/content-marketing/ugc/ugc-workflow.md
 domains/customer-service/qos-csat/qos-csat-workflow.md
 domains/data-analytics/bi-dashboards/bi-dashboards-workflow.md
