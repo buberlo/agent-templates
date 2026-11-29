@@ -1,6 +1,6 @@
 # Template index
 
-Auto-generated. **27** domains, **199** categories, **303** templates.
+Auto-generated. **27** domains, **199** categories, **310** templates.
 
 ## Domain: `agent-platforms` (17 templates)
 
@@ -56,7 +56,7 @@ Auto-generated. **27** domains, **199** categories, **303** templates.
 | `openclaw-mcp-focus` | OpenClaw: MCP and skill focus | openclaw, generic-mcp-agents | high | 2 |
 | `openclaw-workflow` | OpenClaw | openclaw, generic-mcp-agents | high | 2 |
 
-## Domain: `ai-ops` (12 templates)
+## Domain: `ai-ops` (16 templates)
 
 ### `ai-ops/agent-orchestration` (2)
 
@@ -72,11 +72,12 @@ Auto-generated. **27** domains, **199** categories, **303** templates.
 | `context-token-management-mcp-focus` | Context and token management: MCP/skill focus | hermes, grokbot, generic-mcp-agents… | low | 2 |
 | `context-token-management-workflow` | Context and token management | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-### `ai-ops/evals-benchmarks` (1)
+### `ai-ops/evals-benchmarks` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `evals-benchmarks-workflow` | Evals and benchmarks | hermes, grokbot, cursor… | low | 2 |
+| `promptfoo-prompt-regression-eval-v1` | Prompt regression eval with promptfoo before shipping a prompt or model change | hermes, grokbot, claude-code… | medium | 2 |
 
 ### `ai-ops/fine-tuning` (1)
 
@@ -84,11 +85,12 @@ Auto-generated. **27** domains, **199** categories, **303** templates.
 |----|-------|--------|------|----------|
 | `fine-tuning-workflow` | Fine-tuning | hermes, cursor, generic-mcp-agents… | high | 2 |
 
-### `ai-ops/local-models-ollama` (1)
+### `ai-ops/local-models-ollama` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `local-models-ollama-workflow` | Local models (Ollama) | hermes, cursor, grokbot… | low | 2 |
+| `ollama-local-model-smoke-test-v1` | Ollama local model fit check and smoke test on given hardware | hermes, grokbot, claude-code… | low | 2 |
 
 ### `ai-ops/mcp-server-build` (2)
 
@@ -97,10 +99,11 @@ Auto-generated. **27** domains, **199** categories, **303** templates.
 | `mcp-server-build-mcp-focus` | Building MCP servers: MCP/skill focus | hermes, grokbot, generic-mcp-agents… | low | 2 |
 | `mcp-server-build-workflow` | Build an MCP server | hermes, cursor, claude-code… | medium | 3 |
 
-### `ai-ops/model-routing` (1)
+### `ai-ops/model-routing` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `litellm-router-fallback-config-review-v1` | LiteLLM proxy routing, fallback, and budget config review | hermes, grokbot, claude-code… | medium | 2 |
 | `model-routing-workflow` | Model routing | hermes, grokbot, cursor… | low | 2 |
 
 ### `ai-ops/prompt-engineering` (1)
@@ -109,13 +112,14 @@ Auto-generated. **27** domains, **199** categories, **303** templates.
 |----|-------|--------|------|----------|
 | `prompt-engineering-workflow` | Prompt engineering | hermes, grokbot, cursor… | low | 2 |
 
-### `ai-ops/skills-authoring` (1)
+### `ai-ops/skills-authoring` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `agent-skill-md-spec-review-v1` | Agent Skills SKILL.md specification review with a corrected file | hermes, grokbot, claude-code… | low | 2 |
 | `skills-authoring-workflow` | Skills authoring | hermes, grokbot, cursor… | low | 2 |
 
-## Domain: `automation` (11 templates)
+## Domain: `automation` (13 templates)
 
 ### `automation/browser-automation` (2)
 
@@ -124,11 +128,12 @@ Auto-generated. **27** domains, **199** categories, **303** templates.
 | `browser-automation-mcp-focus` | Browser automation: MCP tool selection | hermes, cursor, claude-code… | low | 2 |
 | `browser-automation-workflow` | Browser automation with Playwright | hermes, cursor, claude-code… | medium | 2 |
 
-### `automation/cron-routines` (1)
+### `automation/cron-routines` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `cron-routines-workflow` | Cron and scheduled routines | hermes, cursor, claude-code… | medium | 2 |
+| `cron-to-systemd-timer-migration-v1` | Migrate crontab entries to systemd service and timer units | hermes, grokbot, claude-code… | medium | 2 |
 
 ### `automation/desktop-automation` (1)
 
@@ -162,10 +167,11 @@ Auto-generated. **27** domains, **199** categories, **303** templates.
 |----|-------|--------|------|----------|
 | `rpa-workflow` | Robotic process automation design | hermes, cursor, claude-code… | high | 2 |
 
-### `automation/smart-home` (1)
+### `automation/smart-home` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `home-assistant-automation-trace-debug-v1` | Debug a Home Assistant automation with traces and a corrected YAML | hermes, grokbot, claude-code… | medium | 2 |
 | `smart-home-workflow` | Home Assistant smart home design | hermes, cursor, claude-code… | medium | 2 |
 
 ## Domain: `communication` (10 templates)
@@ -1179,13 +1185,14 @@ Auto-generated. **27** domains, **199** categories, **303** templates.
 |----|-------|--------|------|----------|
 | `tech-standards-workflow` | Technical Standards | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-## Domain: `security` (14 templates)
+## Domain: `security` (15 templates)
 
-### `security/appsec-sast` (1)
+### `security/appsec-sast` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `appsec-sast-workflow` | AppSec and SAST | hermes, claude-code, cursor… | medium | 2 |
+| `third-party-mcp-server-pre-install-review-v1` | Third-party MCP server pre-install security review | hermes, grokbot, claude-code… | high | 2 |
 
 ### `security/compliance-nis2-gdpr` (2)
 

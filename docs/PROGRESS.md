@@ -1,5 +1,14 @@
 # Migration progress
 
+## Completed (2026-11-29) — Batch 15
+
+- **Seven new templates (thin categories):** Prompt regression eval with promptfoo (`ai-ops/evals-benchmarks`); LiteLLM proxy routing, fallback, and budget config review (`ai-ops/model-routing`); Agent Skills `SKILL.md` specification review (`ai-ops/skills-authoring`); Ollama local model fit check and smoke test (`ai-ops/local-models-ollama`); third-party MCP server pre-install security review (`security/appsec-sast`); crontab to systemd service and timer migration (`automation/cron-routines`); Home Assistant automation trace debug (`automation/smart-home`). Each has English frontmatter, a full-sentence system prompt, a numbered workflow, tool stack, definition of done, security notes, pitfalls, official sources, and two self-written examples. Agents propose configs and fixes only; humans approve installs, downloads, reloads, restarts, and credential changes.
+- **MCP catalog:** Added promptfoo, LiteLLM Proxy, mcp-scan, MCP Inspector, and the Home Assistant MCP Server integration; renamed the Ollama entry to English. **114 → 119** entries.
+- **Sources:** `research/SOURCES.md` gained 35 URLs (promptfoo, LiteLLM, Agent Skills, Ollama, MCP security, systemd timers, Home Assistant). Unique HTTP sources 284 → 319.
+- **Counts:** README templates 303 → 310, MCP entries 114 → 119; `mcp/README.md` 114 → 119.
+- **Validator:** `python3 scripts/validate_and_index.py` and `--check` — 0 errors, no warnings for the new templates; regenerated `INDEX.md` and root `catalog.json`. The 146 warnings from the existing quality backlog are unchanged.
+- **Template total:** **310** templates, **27** domains, **199** categories. Quality backlog unchanged at **84** entries.
+
 ## Completed (2026-11-29) — Batch 14
 
 - **Hand rewrites (12 content-marketing templates):** Paid ads performance and creative review; branding design routing with Figma and Canva MCP; content strategy and editorial calendar; influencer research and creator briefs; newsletter drafting and compliance; SEO audits and on-page optimization; Facebook Page posts and Meta ads drafts; Instagram Reels and carousel drafts; LinkedIn organic posts; Reddit community posts; X posts and threads; YouTube metadata and thumbnail briefs. Each now has English frontmatter with real install URLs (no star counts), a platform-specific full-sentence system prompt, a numbered workflow, tool stack, definition of done, security notes, platform pitfalls, a sources list, and two self-written examples. Agents draft only and never publish, post, send, or change budgets without explicit approval.
