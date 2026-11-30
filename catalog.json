@@ -39,7 +39,7 @@
     {
       "slug": "ai-ops",
       "category_count": 9,
-      "template_count": 18,
+      "template_count": 19,
       "categories": [
         {
           "slug": "agent-orchestration",
@@ -63,7 +63,7 @@
         },
         {
           "slug": "mcp-server-build",
-          "template_count": 2
+          "template_count": 3
         },
         {
           "slug": "model-routing",
@@ -254,7 +254,7 @@
     {
       "slug": "data-analytics",
       "category_count": 8,
-      "template_count": 11,
+      "template_count": 12,
       "categories": [
         {
           "slug": "bi-dashboards",
@@ -262,7 +262,7 @@
         },
         {
           "slug": "data-cleaning",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "data-viz",
@@ -506,7 +506,7 @@
     {
       "slug": "it-operations-support",
       "category_count": 10,
-      "template_count": 13,
+      "template_count": 14,
       "categories": [
         {
           "slug": "active-directory-entra",
@@ -518,7 +518,7 @@
         },
         {
           "slug": "endpoint-mdm",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "google-workspace-admin",
@@ -627,11 +627,11 @@
     {
       "slug": "office-documents",
       "category_count": 11,
-      "template_count": 16,
+      "template_count": 17,
       "categories": [
         {
           "slug": "diagrams-whiteboard",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "e-signature",
@@ -751,7 +751,7 @@
     {
       "slug": "research-knowledge",
       "category_count": 8,
-      "template_count": 14,
+      "template_count": 15,
       "categories": [
         {
           "slug": "academic",
@@ -759,7 +759,7 @@
         },
         {
           "slug": "grounded-citations",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "library-zotero",
@@ -868,7 +868,7 @@
     {
       "slug": "security",
       "category_count": 9,
-      "template_count": 16,
+      "template_count": 17,
       "categories": [
         {
           "slug": "appsec-sast",
@@ -880,7 +880,7 @@
         },
         {
           "slug": "forensics",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "osint",
@@ -911,7 +911,7 @@
     {
       "slug": "software-development",
       "category_count": 12,
-      "template_count": 23,
+      "template_count": 25,
       "categories": [
         {
           "slug": "backend-apis",
@@ -947,11 +947,11 @@
         },
         {
           "slug": "mobile-apps",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "refactoring",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "tech-docs",
@@ -1585,6 +1585,33 @@
       "version": "1.0.0",
       "updated": "2026-11-29",
       "path": "domains/ai-ops/local-models-ollama/ollama-local-model-smoke-test-v1.md"
+    },
+    {
+      "id": "mcp-inspector-server-contract-test-v1",
+      "title": "MCP server contract testing with the MCP Inspector CLI",
+      "domain": "ai-ops",
+      "category": "mcp-server-build",
+      "tags": [
+        "mcp",
+        "mcp-inspector",
+        "contract-testing",
+        "ci",
+        "tools-list",
+        "json-schema"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/ai-ops/mcp-server-build/mcp-inspector-server-contract-test-v1.md"
     },
     {
       "id": "mcp-server-build-mcp-focus",
@@ -2958,6 +2985,32 @@
       "version": "1.2.0",
       "updated": "2026-11-29",
       "path": "domains/data-analytics/data-cleaning/data-cleaning-workflow.md"
+    },
+    {
+      "id": "pandera-dataframe-validation-cleaning-v1",
+      "title": "Messy CSV validation and cleaning with pandera",
+      "domain": "data-analytics",
+      "category": "data-cleaning",
+      "tags": [
+        "pandera",
+        "pandas",
+        "dataframe-validation",
+        "data-cleaning",
+        "csv",
+        "lazy-validation"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/data-analytics/data-cleaning/pandera-dataframe-validation-cleaning-v1.md"
     },
     {
       "id": "data-viz-workflow",
@@ -5045,6 +5098,32 @@
       "path": "domains/it-operations-support/endpoint-mdm/endpoint-mdm-workflow.md"
     },
     {
+      "id": "osquery-endpoint-compliance-inventory-v1",
+      "title": "Read-only endpoint compliance inventory with osquery SQL",
+      "domain": "it-operations-support",
+      "category": "endpoint-mdm",
+      "tags": [
+        "osquery",
+        "endpoint-compliance",
+        "inventory",
+        "sql",
+        "fleet",
+        "mdm"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/it-operations-support/endpoint-mdm/osquery-endpoint-compliance-inventory-v1.md"
+    },
+    {
       "id": "google-workspace-admin-workflow",
       "title": "Google Workspace admin",
       "domain": "it-operations-support",
@@ -5811,6 +5890,32 @@
       "version": "1.1.0",
       "updated": "2026-11-23",
       "path": "domains/office-documents/diagrams-whiteboard/diagrams-whiteboard-workflow.md"
+    },
+    {
+      "id": "mermaid-diagram-from-codebase-validation-v1",
+      "title": "Codebase-derived Mermaid diagrams with CLI validation",
+      "domain": "office-documents",
+      "category": "diagrams-whiteboard",
+      "tags": [
+        "mermaid",
+        "architecture-diagram",
+        "codebase",
+        "mmdc",
+        "documentation",
+        "sequence-diagram"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "risk_level": "low",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/office-documents/diagrams-whiteboard/mermaid-diagram-from-codebase-validation-v1.md"
     },
     {
       "id": "e-signature-workflow",
@@ -6647,6 +6752,33 @@
       "version": "1.1.0",
       "updated": "2026-11-23",
       "path": "domains/research-knowledge/academic/academic-workflow.md"
+    },
+    {
+      "id": "crossref-doi-reference-verification-v1",
+      "title": "Reference list verification against Crossref before submission",
+      "domain": "research-knowledge",
+      "category": "grounded-citations",
+      "tags": [
+        "crossref",
+        "doi",
+        "citations",
+        "reference-check",
+        "retraction",
+        "academic-writing"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "low",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/research-knowledge/grounded-citations/crossref-doi-reference-verification-v1.md"
     },
     {
       "id": "grounded-citations-workflow",
@@ -7507,6 +7639,32 @@
       "path": "domains/security/forensics/forensics-workflow.md"
     },
     {
+      "id": "volatility3-memory-image-triage-v1",
+      "title": "Authorized memory image triage with Volatility 3",
+      "domain": "security",
+      "category": "forensics",
+      "tags": [
+        "volatility3",
+        "memory-forensics",
+        "incident-response",
+        "windows",
+        "linux",
+        "chain-of-custody"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "risk_level": "high",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/security/forensics/volatility3-memory-image-triage-v1.md"
+    },
+    {
       "id": "osint-mcp-focus",
       "title": "OSINT (open sources): MCP/Skill Focus",
       "domain": "security",
@@ -8120,6 +8278,32 @@
       "path": "domains/software-development/git-github/git-github-workflow.md"
     },
     {
+      "id": "fastlane-ios-testflight-release-preflight-v1",
+      "title": "iOS TestFlight release preflight with fastlane",
+      "domain": "software-development",
+      "category": "mobile-apps",
+      "tags": [
+        "fastlane",
+        "ios",
+        "testflight",
+        "code-signing",
+        "release-preflight",
+        "app-store-connect"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "risk_level": "high",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/software-development/mobile-apps/fastlane-ios-testflight-release-preflight-v1.md"
+    },
+    {
       "id": "mobile-apps-workflow",
       "title": "Mobile Apps",
       "domain": "software-development",
@@ -8140,6 +8324,33 @@
       "version": "1.2.0",
       "updated": "2026-11-24",
       "path": "domains/software-development/mobile-apps/mobile-apps-workflow.md"
+    },
+    {
+      "id": "ast-grep-structural-codemod-v1",
+      "title": "Structural codemod planning and rollout with ast-grep",
+      "domain": "software-development",
+      "category": "refactoring",
+      "tags": [
+        "ast-grep",
+        "codemod",
+        "ast",
+        "refactoring",
+        "yaml-rule",
+        "git"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/software-development/refactoring/ast-grep-structural-codemod-v1.md"
     },
     {
       "id": "refactoring-workflow",

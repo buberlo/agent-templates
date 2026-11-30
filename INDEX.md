@@ -1,6 +1,6 @@
 # Template index
 
-Auto-generated. **27** domains, **199** categories, **326** templates.
+Auto-generated. **27** domains, **199** categories, **334** templates.
 
 ## Domain: `agent-platforms` (17 templates)
 
@@ -56,7 +56,7 @@ Auto-generated. **27** domains, **199** categories, **326** templates.
 | `openclaw-mcp-focus` | OpenClaw: MCP and skill focus | openclaw, generic-mcp-agents | high | 2 |
 | `openclaw-workflow` | OpenClaw | openclaw, generic-mcp-agents | high | 2 |
 
-## Domain: `ai-ops` (18 templates)
+## Domain: `ai-ops` (19 templates)
 
 ### `ai-ops/agent-orchestration` (2)
 
@@ -93,10 +93,11 @@ Auto-generated. **27** domains, **199** categories, **326** templates.
 | `local-models-ollama-workflow` | Local models (Ollama) | hermes, cursor, grokbot… | low | 2 |
 | `ollama-local-model-smoke-test-v1` | Ollama local model fit check and smoke test on given hardware | hermes, grokbot, claude-code… | low | 2 |
 
-### `ai-ops/mcp-server-build` (2)
+### `ai-ops/mcp-server-build` (3)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `mcp-inspector-server-contract-test-v1` | MCP server contract testing with the MCP Inspector CLI | hermes, grokbot, claude-code… | medium | 2 |
 | `mcp-server-build-mcp-focus` | Building MCP servers: MCP/skill focus | hermes, grokbot, generic-mcp-agents… | low | 2 |
 | `mcp-server-build-workflow` | Build an MCP server | hermes, cursor, claude-code… | medium | 3 |
 
@@ -358,7 +359,7 @@ Auto-generated. **27** domains, **199** categories, **326** templates.
 |----|-------|--------|------|----------|
 | `qos-csat-workflow` | CSAT and support quality review | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 
-## Domain: `data-analytics` (11 templates)
+## Domain: `data-analytics` (12 templates)
 
 ### `data-analytics/bi-dashboards` (1)
 
@@ -366,11 +367,12 @@ Auto-generated. **27** domains, **199** categories, **326** templates.
 |----|-------|--------|------|----------|
 | `bi-dashboards-workflow` | BI dashboard specification and metric definitions | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-### `data-analytics/data-cleaning` (1)
+### `data-analytics/data-cleaning` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `data-cleaning-workflow` | Data cleaning with an auditable rulebook | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `pandera-dataframe-validation-cleaning-v1` | Messy CSV validation and cleaning with pandera | hermes, grokbot, claude-code… | medium | 2 |
 
 ### `data-analytics/data-viz` (1)
 
@@ -705,7 +707,7 @@ Auto-generated. **27** domains, **199** categories, **326** templates.
 | `employee-onboarding-provisioning-v1` | New hire onboarding checklist and provisioning tracker | hermes, grokbot, cursor… | medium | 2 |
 | `onboarding-workflow` | Onboarding | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-## Domain: `it-operations-support` (13 templates)
+## Domain: `it-operations-support` (14 templates)
 
 ### `it-operations-support/active-directory-entra` (1)
 
@@ -720,11 +722,12 @@ Auto-generated. **27** domains, **199** categories, **326** templates.
 | `backup-restore-workflow` | Backup and restore | hermes, claude-code, cursor… | high | 2 |
 | `restic-restore-drill-v1` | Restic backup restore drill and verification report | hermes, grokbot, openclaw… | medium | 2 |
 
-### `it-operations-support/endpoint-mdm` (1)
+### `it-operations-support/endpoint-mdm` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `endpoint-mdm-workflow` | Endpoint and MDM | hermes, claude-code, cursor… | high | 2 |
+| `osquery-endpoint-compliance-inventory-v1` | Read-only endpoint compliance inventory with osquery SQL | hermes, grokbot, claude-code… | medium | 2 |
 
 ### `it-operations-support/google-workspace-admin` (1)
 
@@ -873,13 +876,14 @@ Auto-generated. **27** domains, **199** categories, **326** templates.
 |----|-------|--------|------|----------|
 | `youtube-content-workflow` | YouTube Transcript to Chapters and Content | hermes, openclaw, generic | low | 2 |
 
-## Domain: `office-documents` (16 templates)
+## Domain: `office-documents` (17 templates)
 
-### `office-documents/diagrams-whiteboard` (1)
+### `office-documents/diagrams-whiteboard` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `diagrams-whiteboard-workflow` | Diagramme and Whiteboards document | cursor, claude-code, generic | low | 2 |
+| `mermaid-diagram-from-codebase-validation-v1` | Codebase-derived Mermaid diagrams with CLI validation | hermes, grokbot, claude-code… | low | 2 |
 
 ### `office-documents/e-signature` (1)
 
@@ -1039,7 +1043,7 @@ Auto-generated. **27** domains, **199** categories, **326** templates.
 | `property-search-workflow` | Immobiliensuche | hermes, grokbot, generic-mcp-agents… | low | 2 |
 | `rental-application-checklist-v1` | Rental application document checklist and packet assembly | hermes, grokbot, openclaw… | medium | 2 |
 
-## Domain: `research-knowledge` (14 templates)
+## Domain: `research-knowledge` (15 templates)
 
 ### `research-knowledge/academic` (1)
 
@@ -1047,10 +1051,11 @@ Auto-generated. **27** domains, **199** categories, **326** templates.
 |----|-------|--------|------|----------|
 | `academic-workflow` | Academic Literature Search | hermes, generic | low | 2 |
 
-### `research-knowledge/grounded-citations` (1)
+### `research-knowledge/grounded-citations` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `crossref-doi-reference-verification-v1` | Reference list verification against Crossref before submission | hermes, grokbot, claude-code… | low | 2 |
 | `grounded-citations-workflow` | Requirement and source quotations | hermes, grokbot, generic | low | 2 |
 
 ### `research-knowledge/library-zotero` (3)
@@ -1200,7 +1205,7 @@ Auto-generated. **27** domains, **199** categories, **326** templates.
 |----|-------|--------|------|----------|
 | `tech-standards-workflow` | Technical Standards | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-## Domain: `security` (16 templates)
+## Domain: `security` (17 templates)
 
 ### `security/appsec-sast` (2)
 
@@ -1216,11 +1221,12 @@ Auto-generated. **27** domains, **199** categories, **326** templates.
 | `compliance-nis2-gdpr-mcp-focus` | Compliance, NIS2 and GDPR: MCP/skill focus | hermes, generic-mcp-agents | medium | 2 |
 | `email-postfix-dmarc-parse` | DMARC aggregate report analysis | hermes, grokbot, generic-mcp-agents | low | 2 |
 
-### `security/forensics` (1)
+### `security/forensics` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `forensics-workflow` | Forensics (Authorized Only) | hermes, generic-mcp-agents | high | 2 |
+| `volatility3-memory-image-triage-v1` | Authorized memory image triage with Volatility 3 | hermes, grokbot, claude-code… | high | 2 |
 
 ### `security/osint` (2)
 
@@ -1263,7 +1269,7 @@ Auto-generated. **27** domains, **199** categories, **326** templates.
 | `vuln-management-mcp-focus` | Vulnerability Management: MCP/Skill-Fokus | hermes, generic-mcp-agents | medium | 2 |
 | `vuln-management-workflow` | Vulnerability Management | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 
-## Domain: `software-development` (23 templates)
+## Domain: `software-development` (25 templates)
 
 ### `software-development/backend-apis` (2)
 
@@ -1321,16 +1327,18 @@ Auto-generated. **27** domains, **199** categories, **326** templates.
 | `dependabot-pr-triage-v1` | Dependabot pull request triage and merge plan | claude-code, codex, cursor… | medium | 2 |
 | `git-github-workflow` | Git and GitHub | hermes, grokbot, claude-code… | medium | 3 |
 
-### `software-development/mobile-apps` (1)
+### `software-development/mobile-apps` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `fastlane-ios-testflight-release-preflight-v1` | iOS TestFlight release preflight with fastlane | hermes, grokbot, claude-code… | high | 2 |
 | `mobile-apps-workflow` | Mobile Apps | hermes, claude-code, cursor… | medium | 2 |
 
-### `software-development/refactoring` (1)
+### `software-development/refactoring` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `ast-grep-structural-codemod-v1` | Structural codemod planning and rollout with ast-grep | hermes, grokbot, claude-code… | medium | 2 |
 | `refactoring-workflow` | Refactoring | hermes, claude-code, cursor… | low | 2 |
 
 ### `software-development/tech-docs` (2)

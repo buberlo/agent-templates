@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-11-29T00:00:00Z",
-  "count": 130,
+  "count": 137,
   "servers": [
     {
       "name": "Agent Skills progressive disclosure",
@@ -1598,7 +1598,8 @@
       "url": "https://github.com/modelcontextprotocol/inspector",
       "type": "Developer tool / Inspector",
       "categories": [
-        "security/appsec-sast"
+        "security/appsec-sast",
+        "ai-ops/mcp-server-build"
       ],
       "auth": "none",
       "risk_notes": "The inspector can call any exposed tool; use a sandbox and a test server, and call read-only tools before any write action."
@@ -1722,6 +1723,76 @@
       ],
       "auth": "Proxmox VE host access or API token",
       "risk_notes": "Backup and restore commands can overwrite data; restore to a new unused VMID and require approval before deleting backups or pruning."
+    },
+    {
+      "name": "ast-grep-mcp (ast-grep)",
+      "url": "https://github.com/ast-grep/ast-grep-mcp",
+      "type": "MCP",
+      "categories": [
+        "software-development/refactoring"
+      ],
+      "auth": "local code and rule files",
+      "risk_notes": "Exposes structural search and rule testing over a repository; keep it read-only during exploration and require approval before any codemod apply."
+    },
+    {
+      "name": "fastlane (CLI)",
+      "url": "https://github.com/fastlane/fastlane",
+      "type": "CLI",
+      "categories": [
+        "software-development/mobile-apps"
+      ],
+      "auth": "App Store Connect API key and code-signing assets",
+      "risk_notes": "Uploads builds and can change tester distribution; keep the API key out of git, run match in readonly mode, and require approval for external distribution."
+    },
+    {
+      "name": "osquery (osqueryi and osqueryd)",
+      "url": "https://github.com/osquery/osquery",
+      "type": "CLI",
+      "categories": [
+        "it-operations-support/endpoint-mdm"
+      ],
+      "auth": "local endpoint access; fleet deployment through endpoint management",
+      "risk_notes": "Queries expose usernames, software, and open ports; keep the inventory read-only, limit the tables, and propose remediation for human approval."
+    },
+    {
+      "name": "pandera (Python library)",
+      "url": "https://github.com/unionai-oss/pandera",
+      "type": "Library",
+      "categories": [
+        "data-analytics/data-cleaning"
+      ],
+      "auth": "none; local Python environment",
+      "risk_notes": "Validates and transforms DataFrames; write cleaned data to a new file, keep the raw input unchanged, and require approval before relaxing a schema."
+    },
+    {
+      "name": "Crossref REST API",
+      "url": "https://github.com/CrossRef/rest-api-doc",
+      "type": "API",
+      "categories": [
+        "research-knowledge/grounded-citations"
+      ],
+      "auth": "none; use a mailto contact for the polite pool",
+      "risk_notes": "Read-only metadata lookups; throttle requests, avoid sending manuscript text, and never invent a DOI or claim a citation is real without a matching record."
+    },
+    {
+      "name": "Mermaid CLI (mmdc)",
+      "url": "https://github.com/mermaid-js/mermaid-cli",
+      "type": "CLI",
+      "categories": [
+        "office-documents/diagrams-whiteboard"
+      ],
+      "auth": "local files",
+      "risk_notes": "Renders diagram source to SVG or PNG; keep secrets and internal addresses out of the source, and review the diff before committing the rendered file."
+    },
+    {
+      "name": "Volatility 3 (CLI)",
+      "url": "https://github.com/volatilityfoundation/volatility3",
+      "type": "CLI",
+      "categories": [
+        "security/forensics"
+      ],
+      "auth": "authorized access to memory evidence",
+      "risk_notes": "Memory triage is sensitive and high impact; work only on an authorized verified copy, never execute recovered code, and never contact hosts found in the image."
     }
   ]
 }
