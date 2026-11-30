@@ -3304,46 +3304,58 @@
     },
     {
       "id": "cloud-azure-workflow",
-      "title": "Cloud: Azure",
+      "title": "Azure resource operations with Azure CLI and Azure MCP",
       "domain": "devops-cloud",
       "category": "cloud-azure",
       "tags": [
         "azure",
-        "cloud",
-        "az-cli"
+        "azure-cli",
+        "azure-mcp",
+        "rbac",
+        "resource-inventory",
+        "what-if"
       ],
       "target_agents": [
         "hermes",
+        "grokbot",
         "claude-code",
+        "codex",
         "cursor",
+        "openclaw",
         "generic-mcp-agents"
       ],
       "risk_level": "high",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-11-30",
       "path": "domains/devops-cloud/cloud-azure/cloud-azure-workflow.md"
     },
     {
       "id": "cloud-costs-workflow",
-      "title": "Cloud costs",
+      "title": "Monthly multi-cloud cost review with top movers and savings proposals",
       "domain": "devops-cloud",
       "category": "cloud-costs",
       "tags": [
         "finops",
-        "cost",
-        "cloud"
+        "cloud-cost",
+        "cost-explorer",
+        "tagging",
+        "budgets",
+        "infracost"
       ],
       "target_agents": [
         "hermes",
+        "grokbot",
         "claude-code",
+        "codex",
         "cursor",
+        "openclaw",
         "generic-mcp-agents"
       ],
       "risk_level": "medium",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-11-30",
       "path": "domains/devops-cloud/cloud-costs/cloud-costs-workflow.md"
     },
     {
@@ -3376,24 +3388,30 @@
     },
     {
       "id": "cloud-gcp-workflow",
-      "title": "Cloud: GCP",
+      "title": "Google Cloud project operations with gcloud and IAM review",
       "domain": "devops-cloud",
       "category": "cloud-gcp",
       "tags": [
         "gcp",
-        "cloud",
-        "gcloud"
+        "gcloud",
+        "iam",
+        "cloud-logging",
+        "gke",
+        "project-configuration"
       ],
       "target_agents": [
         "hermes",
+        "grokbot",
         "claude-code",
+        "codex",
         "cursor",
+        "openclaw",
         "generic-mcp-agents"
       ],
       "risk_level": "high",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-11-30",
       "path": "domains/devops-cloud/cloud-gcp/cloud-gcp-workflow.md"
     },
     {
@@ -3426,24 +3444,31 @@
     },
     {
       "id": "docker-container-workflow",
-      "title": "Docker Container Workflow",
+      "title": "Dockerfile and image slimming review with multi-stage builds",
       "domain": "devops-cloud",
       "category": "docker-container",
       "tags": [
         "docker",
-        "container",
-        "buildkit"
+        "dockerfile",
+        "multi-stage",
+        "hadolint",
+        "dive",
+        "image-size",
+        "container-security"
       ],
       "target_agents": [
         "hermes",
+        "grokbot",
         "claude-code",
+        "codex",
         "cursor",
+        "openclaw",
         "generic-mcp-agents"
       ],
       "risk_level": "medium",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-11-30",
       "path": "domains/devops-cloud/docker-container/docker-container-workflow.md"
     },
     {
@@ -3477,24 +3502,30 @@
     },
     {
       "id": "coding-terraform-aws-baseline",
-      "title": "AWS Baseline with Terraform",
+      "title": "AWS account baseline in Terraform with remote state and guardrails",
       "domain": "devops-cloud",
       "category": "iac-terraform",
       "tags": [
         "terraform",
         "aws",
-        "iac"
+        "remote-state",
+        "cloudtrail",
+        "s3-block-public-access",
+        "plan-review"
       ],
       "target_agents": [
         "hermes",
+        "grokbot",
         "claude-code",
+        "codex",
         "cursor",
+        "openclaw",
         "generic-mcp-agents"
       ],
       "risk_level": "high",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-30",
       "path": "domains/devops-cloud/iac-terraform/coding-terraform-aws-baseline.md"
     },
     {
@@ -3617,24 +3648,30 @@
     },
     {
       "id": "k8s-kubectl-rollout-debug",
-      "title": "Deployment Rollout and Debug with kubectl",
+      "title": "Kubernetes deployment rollout and pod debugging with kubectl",
       "domain": "devops-cloud",
       "category": "kubernetes",
       "tags": [
         "kubectl",
+        "deployment",
         "rollout",
-        "debug"
+        "pods",
+        "probes",
+        "kubernetes-mcp-server"
       ],
       "target_agents": [
         "hermes",
         "grokbot",
-        "generic-mcp-agents",
-        "generic"
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
       ],
       "risk_level": "high",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-30",
       "path": "domains/devops-cloud/kubernetes/k8s-kubectl-rollout-debug.md"
     },
     {
@@ -3662,24 +3699,30 @@
     },
     {
       "id": "logging-workflow",
-      "title": "Logging",
+      "title": "Logging hygiene and query design review across services",
       "domain": "devops-cloud",
       "category": "logging",
       "tags": [
         "logging",
+        "structured-logs",
+        "opentelemetry",
         "loki",
-        "cloudwatch"
+        "journalctl",
+        "retention"
       ],
       "target_agents": [
         "hermes",
+        "grokbot",
         "claude-code",
+        "codex",
         "cursor",
+        "openclaw",
         "generic-mcp-agents"
       ],
       "risk_level": "medium",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-11-30",
       "path": "domains/devops-cloud/logging/logging-workflow.md"
     },
     {
@@ -3849,24 +3892,30 @@
     },
     {
       "id": "course-creation-mcp-focus",
-      "title": "Course Creation: MCP/Skill Focus",
+      "title": "Course creation tool routing for MCP servers and skills",
       "domain": "education",
       "category": "course-creation",
       "tags": [
-        "kurse",
-        "education",
-        "skill"
+        "course-authoring",
+        "mcp-routing",
+        "agent-skills",
+        "markitdown",
+        "accessibility",
+        "document-export"
       ],
       "target_agents": [
         "hermes",
         "grokbot",
-        "generic-mcp-agents",
-        "generic"
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-30",
       "path": "domains/education/course-creation/course-creation-mcp-focus.md"
     },
     {
@@ -3914,68 +3963,86 @@
     },
     {
       "id": "flashcards-workflow",
-      "title": "Lernkarten",
+      "title": "Anki flashcard creation with atomic cards and cloze imports",
       "domain": "education",
       "category": "flashcards",
       "tags": [
-        "lernkarten",
-        "education",
-        "skillcli"
+        "anki",
+        "flashcards",
+        "spaced-repetition",
+        "cloze",
+        "fsrs",
+        "anki-connect"
       ],
       "target_agents": [
         "hermes",
         "grokbot",
-        "generic-mcp-agents",
-        "generic"
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-30",
       "path": "domains/education/flashcards/flashcards-workflow.md"
     },
     {
       "id": "languages-workflow",
-      "title": "Languages",
+      "title": "CEFR-aware language coaching with sentence mining and review",
       "domain": "education",
       "category": "languages",
       "tags": [
-        "languages",
-        "education",
-        "skillcli"
+        "language-learning",
+        "cefr",
+        "sentence-mining",
+        "pronunciation",
+        "anki",
+        "elevenlabs"
       ],
       "target_agents": [
         "hermes",
         "grokbot",
-        "generic-mcp-agents",
-        "generic"
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-30",
       "path": "domains/education/languages/languages-workflow.md"
     },
     {
       "id": "study-research-workflow",
-      "title": "Study and Research",
+      "title": "Student literature research with OpenAlex, arXiv, and Zotero",
       "domain": "education",
       "category": "study-research",
       "tags": [
-        "studium",
-        "education",
-        "skillcli"
+        "literature-search",
+        "openalex",
+        "arxiv",
+        "crossref",
+        "zotero",
+        "citations"
       ],
       "target_agents": [
         "hermes",
         "grokbot",
-        "generic-mcp-agents",
-        "generic"
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-30",
       "path": "domains/education/study-research/study-research-workflow.md"
     },
     {
@@ -4002,24 +4069,30 @@
     },
     {
       "id": "tutoring-workflow",
-      "title": "Training and Tutoring",
+      "title": "Socratic tutoring sessions with hint ladders and integrity rules",
       "domain": "education",
       "category": "tutoring",
       "tags": [
         "tutoring",
-        "education",
-        "skillcli"
+        "socratic-method",
+        "hint-ladder",
+        "formative-assessment",
+        "memory-mcp",
+        "accessibility"
       ],
       "target_agents": [
         "hermes",
         "grokbot",
-        "generic-mcp-agents",
-        "generic"
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-11-30",
       "path": "domains/education/tutoring/tutoring-workflow.md"
     },
     {
