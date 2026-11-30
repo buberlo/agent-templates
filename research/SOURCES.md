@@ -2,7 +2,7 @@
 
 As of: 2026-11-30 (Europe/Vienna). Each URL below was cited in at least one category file.
 
-Unique HTTP sources: **468**
+Unique HTTP sources: **515**
 
 Raw research dumps are not versioned (see `.gitignore`).
 
@@ -511,3 +511,53 @@ Important primary sources (short)
 - https://www.freedesktop.org/software/systemd/man/latest/journalctl.html
 - https://www.w3.org/WAI/WCAG22/quickref/
 
+
+## Batch 20
+
+- https://api.crossref.org/swagger-ui/index.html
+- https://ast-grep.github.io/
+- https://ast-grep.github.io/guide/rewrite-code.html
+- https://ast-grep.github.io/guide/rule-config.html
+- https://ast-grep.github.io/guide/test-rule.html
+- https://ast-grep.github.io/reference/cli.html
+- https://ast-grep.github.io/reference/yaml.html
+- https://csrc.nist.gov/pubs/sp/800/86/final
+- https://developer.apple.com/help/app-store-connect/test-a-beta-version/testflight-overview
+- https://docs.fastlane.tools/
+- https://docs.fastlane.tools/actions/build_app/
+- https://docs.fastlane.tools/actions/increment_build_number/
+- https://docs.fastlane.tools/actions/match/
+- https://docs.fastlane.tools/actions/upload_to_testflight/
+- https://docs.fastlane.tools/app-store-connect-api/
+- https://github.com/ast-grep/ast-grep
+- https://github.com/ast-grep/ast-grep-mcp
+- https://github.com/CrossRef/rest-api-doc
+- https://github.com/fastlane/fastlane
+- https://github.com/mermaid-js/mermaid
+- https://github.com/mermaid-js/mermaid-cli
+- https://github.com/osquery/osquery
+- https://github.com/unionai-oss/pandera
+- https://github.com/volatilityfoundation/volatility3
+- https://mermaid.js.org/intro/
+- https://mermaid.js.org/syntax/classDiagram.html
+- https://mermaid.js.org/syntax/flowchart.html
+- https://mermaid.js.org/syntax/sequenceDiagram.html
+- https://modelcontextprotocol.io/docs/develop/build-server
+- https://modelcontextprotocol.io/docs/tools/inspector/cli
+- https://modelcontextprotocol.io/specification/2026-07-28/basic/security_best_practices
+- https://modelcontextprotocol.io/specification/2026-07-28/server/tools
+- https://osquery.readthedocs.io/en/stable/
+- https://osquery.readthedocs.io/en/stable/deployment/configuration/
+- https://osquery.readthedocs.io/en/stable/introduction/sql/
+- https://osquery.readthedocs.io/en/stable/introduction/using-osqueryi/
+- https://pandera.readthedocs.io/en/stable/
+- https://pandera.readthedocs.io/en/stable/checks.html
+- https://pandera.readthedocs.io/en/stable/dataframe_models.html
+- https://pandera.readthedocs.io/en/stable/lazy_validation.html
+- https://volatility3.readthedocs.io/en/latest/
+- https://volatility3.readthedocs.io/en/latest/basics.html
+- https://volatility3.readthedocs.io/en/latest/getting-started-linux-tutorial.html
+- https://volatility3.readthedocs.io/en/latest/getting-started-windows-tutorial.html
+- https://www.crossref.org/documentation/retrieve-metadata/rest-api/tips-for-using-the-crossref-rest-api/
+- https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/
+- https://www.doi.org/the-identifier/resources/handbook
