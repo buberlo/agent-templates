@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-11-29T00:00:00Z",
-  "count": 126,
+  "count": 130,
   "servers": [
     {
       "name": "Agent Skills progressive disclosure",
@@ -1682,6 +1682,46 @@
       ],
       "auth": "Hugging Face token when the model or dataset is gated",
       "risk_notes": "Training consumes GPU time and data; keep tokens in the environment, remove personal data before training, and require approval for GPU spend."
+    },
+    {
+      "name": "Azure MCP Server (microsoft/mcp)",
+      "url": "https://github.com/microsoft/mcp",
+      "type": "MCP",
+      "categories": [
+        "devops-cloud/cloud-azure"
+      ],
+      "auth": "Azure credentials via Azure CLI or environment; use read-only access for reviews",
+      "risk_notes": "Some tools can call Azure APIs; keep write tools disabled and use a read-only identity for what-if and resource inspection."
+    },
+    {
+      "name": "Postgres MCP Pro (crystaldba)",
+      "url": "https://github.com/crystaldba/postgres-mcp",
+      "type": "MCP",
+      "categories": [
+        "data-analytics/sql-queries"
+      ],
+      "auth": "PostgreSQL connection string; use a read-only or restricted role",
+      "risk_notes": "Run in restricted mode for plan review; keep credentials out of prompts and require human approval for schema or data changes."
+    },
+    {
+      "name": "ExifTool (CLI)",
+      "url": "https://github.com/exiftool/exiftool",
+      "type": "CLI",
+      "categories": [
+        "media/photo-imaging"
+      ],
+      "auth": "local files",
+      "risk_notes": "Reads and writes file metadata; write cleaned copies with -o instead of overwriting originals, and keep unpublished photos local."
+    },
+    {
+      "name": "Proxmox VE vzdump and qmrestore (CLI)",
+      "url": "https://pve.proxmox.com/pve-docs/vzdump.1.html",
+      "type": "CLI",
+      "categories": [
+        "it-operations-support/homelab"
+      ],
+      "auth": "Proxmox VE host access or API token",
+      "risk_notes": "Backup and restore commands can overwrite data; restore to a new unused VMID and require approval before deleting backups or pruning."
     }
   ]
 }

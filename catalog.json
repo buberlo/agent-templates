@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:00:00Z",
+  "generated_at": "2026-11-30T00:00:00Z",
   "domains": [
     {
       "slug": "agent-platforms",
@@ -39,7 +39,7 @@
     {
       "slug": "ai-ops",
       "category_count": 9,
-      "template_count": 17,
+      "template_count": 18,
       "categories": [
         {
           "slug": "agent-orchestration",
@@ -71,7 +71,7 @@
         },
         {
           "slug": "prompt-engineering",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "skills-authoring",
@@ -254,7 +254,7 @@
     {
       "slug": "data-analytics",
       "category_count": 8,
-      "template_count": 10,
+      "template_count": 11,
       "categories": [
         {
           "slug": "bi-dashboards",
@@ -282,7 +282,7 @@
         },
         {
           "slug": "sql-queries",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "web-scraping",
@@ -293,7 +293,7 @@
     {
       "slug": "devops-cloud",
       "category_count": 12,
-      "template_count": 26,
+      "template_count": 28,
       "categories": [
         {
           "slug": "cicd",
@@ -305,7 +305,7 @@
         },
         {
           "slug": "cloud-azure",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "cloud-costs",
@@ -313,7 +313,7 @@
         },
         {
           "slug": "cloud-gcp",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "docker-container",
@@ -506,7 +506,7 @@
     {
       "slug": "it-operations-support",
       "category_count": 10,
-      "template_count": 11,
+      "template_count": 13,
       "categories": [
         {
           "slug": "active-directory-entra",
@@ -530,7 +530,7 @@
         },
         {
           "slug": "homelab",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "identity-sso",
@@ -542,7 +542,7 @@
         },
         {
           "slug": "network",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "remote-support",
@@ -572,7 +572,7 @@
     {
       "slug": "media",
       "category_count": 12,
-      "template_count": 16,
+      "template_count": 18,
       "categories": [
         {
           "slug": "3d-modeling",
@@ -584,7 +584,7 @@
         },
         {
           "slug": "audio-editing",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "image-generation",
@@ -596,7 +596,7 @@
         },
         {
           "slug": "photo-imaging",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "podcast",
@@ -1706,6 +1706,34 @@
       "version": "1.2.0",
       "updated": "2026-11-25",
       "path": "domains/ai-ops/prompt-engineering/prompt-engineering-workflow.md"
+    },
+    {
+      "id": "structured-output-json-schema-prompt-design-v1",
+      "title": "Structured output prompt and JSON Schema design across providers",
+      "domain": "ai-ops",
+      "category": "prompt-engineering",
+      "tags": [
+        "structured-output",
+        "json-schema",
+        "pydantic",
+        "prompt-design",
+        "validation",
+        "provider-portability"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "low",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/ai-ops/prompt-engineering/structured-output-json-schema-prompt-design-v1.md"
     },
     {
       "id": "agent-skill-md-spec-review-v1",
@@ -3076,6 +3104,34 @@
       "path": "domains/data-analytics/sql-queries/data-duckdb-sql-report.md"
     },
     {
+      "id": "postgres-explain-analyze-slow-query-review-v1",
+      "title": "PostgreSQL slow-query review with EXPLAIN ANALYZE and an index plan",
+      "domain": "data-analytics",
+      "category": "sql-queries",
+      "tags": [
+        "postgresql",
+        "explain-analyze",
+        "pg-stat-statements",
+        "query-tuning",
+        "indexing",
+        "performance"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/data-analytics/sql-queries/postgres-explain-analyze-slow-query-review-v1.md"
+    },
+    {
       "id": "web-playwright-research-scrape",
       "title": "Structured scraping with Playwright",
       "domain": "data-analytics",
@@ -3219,6 +3275,34 @@
       "path": "domains/devops-cloud/cloud-aws/cloud-aws-workflow.md"
     },
     {
+      "id": "azure-bicep-what-if-deployment-review-v1",
+      "title": "Azure Bicep what-if deployment review with a change risk table",
+      "domain": "devops-cloud",
+      "category": "cloud-azure",
+      "tags": [
+        "azure",
+        "bicep",
+        "what-if",
+        "deployment-review",
+        "arm",
+        "change-safety"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "high",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/devops-cloud/cloud-azure/azure-bicep-what-if-deployment-review-v1.md"
+    },
+    {
       "id": "cloud-azure-workflow",
       "title": "Cloud: Azure",
       "domain": "devops-cloud",
@@ -3311,6 +3395,34 @@
       "version": "1.0.0",
       "updated": "2026-11-23",
       "path": "domains/devops-cloud/cloud-gcp/cloud-gcp-workflow.md"
+    },
+    {
+      "id": "gcp-iam-basic-role-audit-v1",
+      "title": "Google Cloud IAM basic-role audit with predefined replacements",
+      "domain": "devops-cloud",
+      "category": "cloud-gcp",
+      "tags": [
+        "gcp",
+        "iam",
+        "least-privilege",
+        "basic-roles",
+        "role-recommender",
+        "access-review"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/devops-cloud/cloud-gcp/gcp-iam-basic-role-audit-v1.md"
     },
     {
       "id": "docker-container-workflow",
@@ -4925,6 +5037,34 @@
       "path": "domains/it-operations-support/homelab/homelab-workflow.md"
     },
     {
+      "id": "proxmox-vzdump-backup-restore-test-v1",
+      "title": "Proxmox VE vzdump backup review and isolated restore test",
+      "domain": "it-operations-support",
+      "category": "homelab",
+      "tags": [
+        "proxmox",
+        "vzdump",
+        "qmrestore",
+        "backup",
+        "restore-test",
+        "disaster-recovery"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/it-operations-support/homelab/proxmox-vzdump-backup-restore-test-v1.md"
+    },
+    {
       "id": "identity-sso-workflow",
       "title": "Identity and SSO",
       "domain": "it-operations-support",
@@ -4967,6 +5107,34 @@
       "version": "1.1.0",
       "updated": "2026-11-23",
       "path": "domains/it-operations-support/m365-admin/m365-admin-workflow.md"
+    },
+    {
+      "id": "email-dns-spf-dkim-dmarc-audit-v1",
+      "title": "Email authentication DNS audit for SPF, DKIM, and DMARC",
+      "domain": "it-operations-support",
+      "category": "network",
+      "tags": [
+        "dns",
+        "email-security",
+        "spf",
+        "dkim",
+        "dmarc",
+        "deliverability"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/it-operations-support/network/email-dns-spf-dkim-dmarc-audit-v1.md"
     },
     {
       "id": "network-workflow",
@@ -5211,6 +5379,34 @@
       "path": "domains/media/audio-editing/audio-editing-workflow.md"
     },
     {
+      "id": "podcast-loudness-normalization-ffmpeg-v1",
+      "title": "Podcast loudness normalization with FFmpeg loudnorm two-pass",
+      "domain": "media",
+      "category": "audio-editing",
+      "tags": [
+        "ffmpeg",
+        "loudnorm",
+        "ebu-r128",
+        "podcast",
+        "audio-normalization",
+        "true-peak"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "low",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/media/audio-editing/podcast-loudness-normalization-ffmpeg-v1.md"
+    },
+    {
       "id": "image-comfyui-sdxl-workflow",
       "title": "SDXL-Bilder over ComfyUI-Workflow",
       "domain": "media",
@@ -5273,6 +5469,34 @@
       "version": "1.1.0",
       "updated": "2026-11-23",
       "path": "domains/media/music/music-workflow.md"
+    },
+    {
+      "id": "exiftool-photo-metadata-privacy-audit-v1",
+      "title": "Photo metadata privacy audit and safe stripping with ExifTool",
+      "domain": "media",
+      "category": "photo-imaging",
+      "tags": [
+        "exiftool",
+        "photo-metadata",
+        "privacy",
+        "gps",
+        "exif",
+        "publishing"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/media/photo-imaging/exiftool-photo-metadata-privacy-audit-v1.md"
     },
     {
       "id": "image-imagemagick-batch-resize",

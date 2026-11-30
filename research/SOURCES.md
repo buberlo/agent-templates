@@ -1,8 +1,8 @@
 # Sources
 
-As of: 2026-11-29 (Europe/Vienna). Each URL below was cited in at least one category file.
+As of: 2026-11-30 (Europe/Vienna). Each URL below was cited in at least one category file.
 
-Unique HTTP sources: **390**
+Unique HTTP sources: **429**
 
 Raw research dumps are not versioned (see `.gitignore`).
 
@@ -427,3 +427,45 @@ Important primary sources (short)
 - https://www.zotero.org/support/dev/web_api/v3/start
 - https://retorque.re/zotero-better-bibtex/
 - https://github.com/54yyyu/zotero-mcp
+## Batch 18
+
+- https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview
+- https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/deploy-what-if
+- https://learn.microsoft.com/en-us/cli/azure/deployment/group
+- https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/
+- https://github.com/microsoft/mcp
+- https://docs.cloud.google.com/iam/docs/roles-overview
+- https://docs.cloud.google.com/policy-intelligence/docs/role-recommendations-overview
+- https://docs.cloud.google.com/sdk/gcloud/reference/projects/get-iam-policy
+- https://docs.cloud.google.com/iam/docs/using-iam-securely
+- https://www.postgresql.org/docs/current/sql-explain.html
+- https://www.postgresql.org/docs/current/using-explain.html
+- https://www.postgresql.org/docs/current/pgstatstatements.html
+- https://www.postgresql.org/docs/current/indexes.html
+- https://www.postgresql.org/docs/current/sql-createindex.html
+- https://github.com/crystaldba/postgres-mcp
+- https://datatracker.ietf.org/doc/html/rfc7208
+- https://datatracker.ietf.org/doc/html/rfc6376
+- https://datatracker.ietf.org/doc/html/rfc7489
+- https://dmarc.org/overview/
+- https://ffmpeg.org/ffmpeg-filters.html
+- https://ffmpeg.org/ffprobe.html
+- https://trac.ffmpeg.org/wiki/AudioVolume
+- https://tech.ebu.ch/docs/r/r128.pdf
+- https://www.itu.int/rec/R-REC-BS.1770
+- https://podcasters.apple.com/support/893-audio-requirements
+- https://pve.proxmox.com/wiki/Backup_and_Restore
+- https://pve.proxmox.com/pve-docs/vzdump.1.html
+- https://pve.proxmox.com/pve-docs/qmrestore.1.html
+- https://pbs.proxmox.com/docs/
+- https://exiftool.org/
+- https://exiftool.org/exiftool_pod.html
+- https://exiftool.org/TagNames/GPS.html
+- https://github.com/exiftool/exiftool
+- https://developers.openai.com/api/docs/guides/structured-outputs
+- https://platform.claude.com/docs/en/build-with-claude/structured-outputs
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- https://ai.google.dev/gemini-api/docs/structured-output
+- https://json-schema.org/understanding-json-schema/reference
+- https://pydantic.dev/docs/validation/latest/concepts/json_schema/
+
