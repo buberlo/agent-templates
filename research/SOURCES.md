@@ -2,7 +2,7 @@
 
 As of: 2026-11-30 (Europe/Vienna). Each URL below was cited in at least one category file.
 
-Unique HTTP sources: **429**
+Unique HTTP sources: **468**
 
 Raw research dumps are not versioned (see `.gitignore`).
 
@@ -468,4 +468,46 @@ Important primary sources (short)
 - https://ai.google.dev/gemini-api/docs/structured-output
 - https://json-schema.org/understanding-json-schema/reference
 - https://pydantic.dev/docs/validation/latest/concepts/json_schema/
+
+## Batch 19
+
+- https://ankiweb.net/shared/info/2055492159
+- https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html
+- https://cloud.google.com/billing/docs/how-to/budgets
+- https://cloud.google.com/iam/docs/overview
+- https://cloud.google.com/logging/docs
+- https://cloud.google.com/resource-manager/docs/creating-managing-projects
+- https://cloud.google.com/sdk/gcloud
+- https://developer.hashicorp.com/terraform/language/backend/s3
+- https://docs.ankiweb.net/
+- https://docs.ankiweb.net/importing/text-files.html
+- https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html
+- https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html
+- https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html
+- https://docs.docker.com/engine/security/
+- https://docs.openalex.org/
+- https://faqs.ankiweb.net/what-spaced-repetition-algorithm.html
+- https://github.com/Azure/kubelogin
+- https://github.com/FooSoft/anki-connect
+- https://github.com/modelcontextprotocol/servers/tree/main/src/memory
+- https://github.com/open-spaced-repetition/fsrs4anki
+- https://github.com/wagoodman/dive
+- https://info.arxiv.org/help/api/index.html
+- https://kubernetes.io/docs/concepts/workloads/controllers/deployment/
+- https://kubernetes.io/docs/reference/kubectl/generated/kubectl_rollout/
+- https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/
+- https://kubernetes.io/docs/tasks/debug/debug-application/debug-pods/
+- https://learn.microsoft.com/cli/azure/install-azure-cli
+- https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/overview-cost-management
+- https://learn.microsoft.com/en-us/azure/role-based-access-control/overview
+- https://learn.microsoft.com/en-us/cli/azure/group
+- https://openstax.org/subjects
+- https://opentelemetry.io/docs/concepts/signals/logs/
+- https://registry.terraform.io/providers/hashicorp/aws/latest/docs
+- https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4
+- https://tatoeba.org/en/downloads
+- https://www.crossref.org/documentation/retrieve-metadata/rest-api/
+- https://www.finops.org/framework/
+- https://www.freedesktop.org/software/systemd/man/latest/journalctl.html
+- https://www.w3.org/WAI/WCAG22/quickref/
 

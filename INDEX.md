@@ -432,34 +432,34 @@ Auto-generated. **27** domains, **199** categories, **326** templates.
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `azure-bicep-what-if-deployment-review-v1` | Azure Bicep what-if deployment review with a change risk table | hermes, grokbot, claude-code… | high | 2 |
-| `cloud-azure-workflow` | Cloud: Azure | hermes, claude-code, cursor… | high | 2 |
+| `cloud-azure-workflow` | Azure resource operations with Azure CLI and Azure MCP | hermes, grokbot, claude-code… | high | 2 |
 
 ### `devops-cloud/cloud-costs` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `cloud-costs-workflow` | Cloud costs | hermes, claude-code, cursor… | medium | 2 |
+| `cloud-costs-workflow` | Monthly multi-cloud cost review with top movers and savings proposals | hermes, grokbot, claude-code… | medium | 2 |
 | `infracost-terraform-cost-diff-review-v1` | Terraform pull request monthly cost diff review with Infracost | hermes, grokbot, claude-code… | medium | 2 |
 
 ### `devops-cloud/cloud-gcp` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `cloud-gcp-workflow` | Cloud: GCP | hermes, claude-code, cursor… | high | 2 |
+| `cloud-gcp-workflow` | Google Cloud project operations with gcloud and IAM review | hermes, grokbot, claude-code… | high | 2 |
 | `gcp-iam-basic-role-audit-v1` | Google Cloud IAM basic-role audit with predefined replacements | hermes, grokbot, claude-code… | medium | 2 |
 
 ### `devops-cloud/docker-container` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `docker-container-workflow` | Docker Container Workflow | hermes, claude-code, cursor… | medium | 2 |
+| `docker-container-workflow` | Dockerfile and image slimming review with multi-stage builds | hermes, grokbot, claude-code… | medium | 2 |
 | `dockerfile-hadolint-hardening-review-v1` | Dockerfile lint and hardening review with hadolint | claude-code, codex, cursor… | low | 2 |
 
 ### `devops-cloud/iac-terraform` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `coding-terraform-aws-baseline` | AWS Baseline with Terraform | hermes, claude-code, cursor… | high | 2 |
+| `coding-terraform-aws-baseline` | AWS account baseline in Terraform with remote state and guardrails | hermes, grokbot, claude-code… | high | 2 |
 | `terraform-plan-change-review-v1` | Terraform plan change review before apply with a risk table | hermes, grokbot, claude-code… | high | 2 |
 
 ### `devops-cloud/incident-response` (3)
@@ -475,14 +475,14 @@ Auto-generated. **27** domains, **199** categories, **326** templates.
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `k8s-helm-chart-release` | Install and upgrade helmet chart | hermes, grokbot, generic-mcp-agents | high | 2 |
-| `k8s-kubectl-rollout-debug` | Deployment Rollout and Debug with kubectl | hermes, grokbot, generic-mcp-agents… | high | 2 |
+| `k8s-kubectl-rollout-debug` | Kubernetes deployment rollout and pod debugging with kubectl | hermes, grokbot, claude-code… | high | 2 |
 | `kubernetes-mcp-focus` | Kubernetes: MCP focus | hermes, cursor, claude-code… | high | 2 |
 
 ### `devops-cloud/logging` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `logging-workflow` | Logging | hermes, claude-code, cursor… | medium | 2 |
+| `logging-workflow` | Logging hygiene and query design review across services | hermes, grokbot, claude-code… | medium | 2 |
 | `loki-logql-incident-log-query-v1` | Loki LogQL incident investigation with bounded queries and exact evidence | hermes, grokbot, claude-code… | medium | 2 |
 
 ### `devops-cloud/monitoring-observability` (3)
@@ -507,7 +507,7 @@ Auto-generated. **27** domains, **199** categories, **326** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `course-creation-mcp-focus` | Course Creation: MCP/Skill Focus | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `course-creation-mcp-focus` | Course creation tool routing for MCP servers and skills | hermes, grokbot, claude-code… | low | 2 |
 | `course-creation-workflow` | Course creation | hermes, grokbot, generic-mcp-agents… | low | 3 |
 
 ### `education/flashcards` (2)
@@ -515,26 +515,26 @@ Auto-generated. **27** domains, **199** categories, **326** templates.
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `course-material-anki-quiz-generator-v1` | Course material to flashcards and quiz generator | hermes, grokbot, generic-mcp-agents | low | 2 |
-| `flashcards-workflow` | Lernkarten | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `flashcards-workflow` | Anki flashcard creation with atomic cards and cloze imports | hermes, grokbot, claude-code… | low | 2 |
 
 ### `education/languages` (1)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `languages-workflow` | Languages | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `languages-workflow` | CEFR-aware language coaching with sentence mining and review | hermes, grokbot, claude-code… | low | 2 |
 
 ### `education/study-research` (1)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `study-research-workflow` | Study and Research | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `study-research-workflow` | Student literature research with OpenAlex, arXiv, and Zotero | hermes, grokbot, claude-code… | low | 2 |
 
 ### `education/tutoring` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `rubric-assignment-feedback-drafter-v1` | Rubric-based assignment feedback drafter for teachers | hermes, cursor, claude-code… | medium | 2 |
-| `tutoring-workflow` | Training and Tutoring | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `tutoring-workflow` | Socratic tutoring sessions with hint ladders and integrity rules | hermes, grokbot, claude-code… | low | 2 |
 
 ## Domain: `finance` (12 templates)
 
