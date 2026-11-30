@@ -410,11 +410,11 @@
     {
       "slug": "gaming-modding",
       "category_count": 4,
-      "template_count": 6,
+      "template_count": 8,
       "categories": [
         {
           "slug": "game-libraries",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "game-modding",
@@ -426,18 +426,18 @@
         },
         {
           "slug": "streaming-gaming",
-          "template_count": 1
+          "template_count": 2
         }
       ]
     },
     {
       "slug": "hardware-embedded",
       "category_count": 4,
-      "template_count": 7,
+      "template_count": 9,
       "categories": [
         {
           "slug": "3d-printing",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "arduino-esp32",
@@ -449,7 +449,7 @@
         },
         {
           "slug": "electronics-diagnostics",
-          "template_count": 1
+          "template_count": 2
         }
       ]
     },
@@ -678,11 +678,11 @@
     {
       "slug": "personal-lifestyle",
       "category_count": 5,
-      "template_count": 7,
+      "template_count": 8,
       "categories": [
         {
           "slug": "food-recipes",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "household",
@@ -841,7 +841,7 @@
     {
       "slug": "science-engineering",
       "category_count": 5,
-      "template_count": 7,
+      "template_count": 10,
       "categories": [
         {
           "slug": "data-experiments",
@@ -849,7 +849,7 @@
         },
         {
           "slug": "lab-notes",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "paper-writing",
@@ -857,11 +857,11 @@
         },
         {
           "slug": "simulation-numerics",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "tech-standards",
-          "template_count": 1
+          "template_count": 2
         }
       ]
     },
@@ -4424,6 +4424,34 @@
       "path": "domains/gaming-modding/game-libraries/game-libraries-workflow.md"
     },
     {
+      "id": "steam-backlog-triage-web-api-v1",
+      "title": "Steam library backlog triage with the Steam Web API",
+      "domain": "gaming-modding",
+      "category": "game-libraries",
+      "tags": [
+        "steam",
+        "steam-web-api",
+        "backlog",
+        "game-library",
+        "playtime",
+        "read-only",
+        "mcp"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "low",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/gaming-modding/game-libraries/steam-backlog-triage-web-api-v1.md"
+    },
+    {
       "id": "game-modding-workflow",
       "title": "Game Modding",
       "domain": "gaming-modding",
@@ -4512,6 +4540,33 @@
       "path": "domains/gaming-modding/game-servers/game-servers-workflow.md"
     },
     {
+      "id": "obs-stream-preflight-websocket-v1",
+      "title": "OBS Studio stream preflight over obs-websocket",
+      "domain": "gaming-modding",
+      "category": "streaming-gaming",
+      "tags": [
+        "obs-studio",
+        "obs-websocket",
+        "streaming",
+        "preflight",
+        "read-only",
+        "gaming"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/gaming-modding/streaming-gaming/obs-stream-preflight-websocket-v1.md"
+    },
+    {
       "id": "streaming-gaming-workflow",
       "title": "Gaming streaming",
       "domain": "gaming-modding",
@@ -4553,6 +4608,33 @@
       "version": "1.0.0",
       "updated": "2026-11-23",
       "path": "domains/hardware-embedded/3d-printing/3d-printing-workflow.md"
+    },
+    {
+      "id": "klipper-moonraker-print-preflight-v1",
+      "title": "Klipper print preflight through the Moonraker API",
+      "domain": "hardware-embedded",
+      "category": "3d-printing",
+      "tags": [
+        "klipper",
+        "moonraker",
+        "3d-printing",
+        "print-preflight",
+        "gcode-metadata",
+        "api-authorization",
+        "human-in-the-loop"
+      ],
+      "target_agents": [
+        "hermes",
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "high",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/hardware-embedded/3d-printing/klipper-moonraker-print-preflight-v1.md"
     },
     {
       "id": "arduino-esp32-workflow",
@@ -4692,6 +4774,34 @@
       "version": "1.0.0",
       "updated": "2026-11-23",
       "path": "domains/hardware-embedded/electronics-diagnostics/electronics-diagnostics-workflow.md"
+    },
+    {
+      "id": "sigrok-cli-protocol-decode-v1",
+      "title": "Logic analyzer capture and protocol decode with sigrok-cli",
+      "domain": "hardware-embedded",
+      "category": "electronics-diagnostics",
+      "tags": [
+        "sigrok-cli",
+        "logic-analyzer",
+        "uart",
+        "i2c",
+        "protocol-decode",
+        "electronics-diagnostics",
+        "hardware-debug",
+        "capture-session"
+      ],
+      "target_agents": [
+        "hermes",
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/hardware-embedded/electronics-diagnostics/sigrok-cli-protocol-decode-v1.md"
     },
     {
       "id": "fitness-training-workflow",
@@ -6260,6 +6370,35 @@
       "path": "domains/personal-lifestyle/food-recipes/food-recipes-workflow.md"
     },
     {
+      "id": "mealie-recipe-import-scaling-v1",
+      "title": "Recipe import, cleanup and scaling in a self-hosted Mealie",
+      "domain": "personal-lifestyle",
+      "category": "food-recipes",
+      "tags": [
+        "mealie",
+        "recipe-import",
+        "ingredient-parsing",
+        "serving-scaling",
+        "meal-planning",
+        "shopping-list",
+        "self-hosted",
+        "mcp"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "low",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/personal-lifestyle/food-recipes/mealie-recipe-import-scaling-v1.md"
+    },
+    {
       "id": "gmail-personal-daily-digest-v1",
       "title": "Personal Gmail daily digest with labels and draft replies",
       "domain": "personal-lifestyle",
@@ -7415,6 +7554,33 @@
       "path": "domains/science-engineering/data-experiments/jupyter-reproducibility-audit-v1.md"
     },
     {
+      "id": "elabftw-experiment-entry-drafter-v1",
+      "title": "Electronic lab notebook experiment entry drafting in eLabFTW",
+      "domain": "science-engineering",
+      "category": "lab-notes",
+      "tags": [
+        "elabftw",
+        "electronic-lab-notebook",
+        "experiment-drafting",
+        "api-v2",
+        "elabmcp",
+        "lab-documentation"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/science-engineering/lab-notes/elabftw-experiment-entry-drafter-v1.md"
+    },
+    {
       "id": "lab-notes-workflow",
       "title": "Lab Notes",
       "domain": "science-engineering",
@@ -7481,6 +7647,35 @@
       "path": "domains/science-engineering/paper-writing/paper-writing-workflow.md"
     },
     {
+      "id": "scipy-ode-tolerance-convergence-study-v1",
+      "title": "ODE solver choice and tolerance convergence study with SciPy solve_ivp",
+      "domain": "science-engineering",
+      "category": "simulation-numerics",
+      "tags": [
+        "scipy",
+        "solve-ivp",
+        "ode",
+        "stiffness",
+        "tolerance",
+        "convergence",
+        "numerical-analysis",
+        "python"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic"
+      ],
+      "risk_level": "low",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/science-engineering/simulation-numerics/scipy-ode-tolerance-convergence-study-v1.md"
+    },
+    {
       "id": "simulation-numerics-workflow",
       "title": "Simulation and Numerics",
       "domain": "science-engineering",
@@ -7501,6 +7696,34 @@
       "version": "1.0.0",
       "updated": "2026-11-23",
       "path": "domains/science-engineering/simulation-numerics/simulation-numerics-workflow.md"
+    },
+    {
+      "id": "ietf-rfc-requirements-status-errata-check-v1",
+      "title": "RFC requirement extraction with status and errata check",
+      "domain": "science-engineering",
+      "category": "tech-standards",
+      "tags": [
+        "ietf",
+        "rfc-editor",
+        "datatracker",
+        "bcp14",
+        "requirements-matrix",
+        "errata",
+        "standards-tracking"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "low",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-11-30",
+      "path": "domains/science-engineering/tech-standards/ietf-rfc-requirements-status-errata-check-v1.md"
     },
     {
       "id": "tech-standards-workflow",
