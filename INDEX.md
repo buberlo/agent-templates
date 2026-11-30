@@ -1,6 +1,6 @@
 # Template index
 
-Auto-generated. **27** domains, **199** categories, **318** templates.
+Auto-generated. **27** domains, **199** categories, **326** templates.
 
 ## Domain: `agent-platforms` (17 templates)
 
@@ -56,7 +56,7 @@ Auto-generated. **27** domains, **199** categories, **318** templates.
 | `openclaw-mcp-focus` | OpenClaw: MCP and skill focus | openclaw, generic-mcp-agents | high | 2 |
 | `openclaw-workflow` | OpenClaw | openclaw, generic-mcp-agents | high | 2 |
 
-## Domain: `ai-ops` (17 templates)
+## Domain: `ai-ops` (18 templates)
 
 ### `ai-ops/agent-orchestration` (2)
 
@@ -107,11 +107,12 @@ Auto-generated. **27** domains, **199** categories, **318** templates.
 | `litellm-router-fallback-config-review-v1` | LiteLLM proxy routing, fallback, and budget config review | hermes, grokbot, claude-code… | medium | 2 |
 | `model-routing-workflow` | Model routing | hermes, grokbot, cursor… | low | 2 |
 
-### `ai-ops/prompt-engineering` (1)
+### `ai-ops/prompt-engineering` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `prompt-engineering-workflow` | Prompt engineering | hermes, grokbot, cursor… | low | 2 |
+| `structured-output-json-schema-prompt-design-v1` | Structured output prompt and JSON Schema design across providers | hermes, grokbot, claude-code… | low | 2 |
 
 ### `ai-ops/skills-authoring` (2)
 
@@ -357,7 +358,7 @@ Auto-generated. **27** domains, **199** categories, **318** templates.
 |----|-------|--------|------|----------|
 | `qos-csat-workflow` | CSAT and support quality review | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 
-## Domain: `data-analytics` (10 templates)
+## Domain: `data-analytics` (11 templates)
 
 ### `data-analytics/bi-dashboards` (1)
 
@@ -396,11 +397,12 @@ Auto-generated. **27** domains, **199** categories, **318** templates.
 |----|-------|--------|------|----------|
 | `data-python-pandas-eda` | Exploratory data analysis with pandas | hermes, generic | low | 2 |
 
-### `data-analytics/sql-queries` (1)
+### `data-analytics/sql-queries` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `data-duckdb-sql-report` | Ad-hoc reporting with DuckDB | hermes, grokbot, generic | low | 2 |
+| `postgres-explain-analyze-slow-query-review-v1` | PostgreSQL slow-query review with EXPLAIN ANALYZE and an index plan | hermes, grokbot, claude-code… | medium | 2 |
 
 ### `data-analytics/web-scraping` (2)
 
@@ -409,7 +411,7 @@ Auto-generated. **27** domains, **199** categories, **318** templates.
 | `web-playwright-research-scrape` | Structured scraping with Playwright | hermes, grokbot, generic | medium | 2 |
 | `web-scraping-mcp-focus` | Scraping tool routing: Firecrawl, Playwright, and fetch | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-## Domain: `devops-cloud` (26 templates)
+## Domain: `devops-cloud` (28 templates)
 
 ### `devops-cloud/cicd` (2)
 
@@ -425,10 +427,11 @@ Auto-generated. **27** domains, **199** categories, **318** templates.
 | `aws-iam-least-privilege-policy-review-v1` | AWS IAM least-privilege policy review with Access Analyzer validation | hermes, grokbot, claude-code… | high | 2 |
 | `cloud-aws-workflow` | Cloud: AWS | hermes, cursor, claude-code… | high | 2 |
 
-### `devops-cloud/cloud-azure` (1)
+### `devops-cloud/cloud-azure` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `azure-bicep-what-if-deployment-review-v1` | Azure Bicep what-if deployment review with a change risk table | hermes, grokbot, claude-code… | high | 2 |
 | `cloud-azure-workflow` | Cloud: Azure | hermes, claude-code, cursor… | high | 2 |
 
 ### `devops-cloud/cloud-costs` (2)
@@ -438,11 +441,12 @@ Auto-generated. **27** domains, **199** categories, **318** templates.
 | `cloud-costs-workflow` | Cloud costs | hermes, claude-code, cursor… | medium | 2 |
 | `infracost-terraform-cost-diff-review-v1` | Terraform pull request monthly cost diff review with Infracost | hermes, grokbot, claude-code… | medium | 2 |
 
-### `devops-cloud/cloud-gcp` (1)
+### `devops-cloud/cloud-gcp` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `cloud-gcp-workflow` | Cloud: GCP | hermes, claude-code, cursor… | high | 2 |
+| `gcp-iam-basic-role-audit-v1` | Google Cloud IAM basic-role audit with predefined replacements | hermes, grokbot, claude-code… | medium | 2 |
 
 ### `devops-cloud/docker-container` (2)
 
@@ -701,7 +705,7 @@ Auto-generated. **27** domains, **199** categories, **318** templates.
 | `employee-onboarding-provisioning-v1` | New hire onboarding checklist and provisioning tracker | hermes, grokbot, cursor… | medium | 2 |
 | `onboarding-workflow` | Onboarding | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-## Domain: `it-operations-support` (11 templates)
+## Domain: `it-operations-support` (13 templates)
 
 ### `it-operations-support/active-directory-entra` (1)
 
@@ -734,11 +738,12 @@ Auto-generated. **27** domains, **199** categories, **318** templates.
 |----|-------|--------|------|----------|
 | `it-ansible-patch-baseline` | Patch baseline with Ansible | hermes, generic | high | 2 |
 
-### `it-operations-support/homelab` (1)
+### `it-operations-support/homelab` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `homelab-workflow` | Homelab | hermes, claude-code, cursor… | medium | 2 |
+| `proxmox-vzdump-backup-restore-test-v1` | Proxmox VE vzdump backup review and isolated restore test | hermes, grokbot, claude-code… | medium | 2 |
 
 ### `it-operations-support/identity-sso` (1)
 
@@ -752,10 +757,11 @@ Auto-generated. **27** domains, **199** categories, **318** templates.
 |----|-------|--------|------|----------|
 | `m365-admin-workflow` | Microsoft 365 Admin | hermes, claude-code, cursor… | high | 2 |
 
-### `it-operations-support/network` (1)
+### `it-operations-support/network` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `email-dns-spf-dkim-dmarc-audit-v1` | Email authentication DNS audit for SPF, DKIM, and DMARC | hermes, grokbot, claude-code… | medium | 2 |
 | `network-workflow` | Network | hermes, claude-code, cursor… | medium | 2 |
 
 ### `it-operations-support/remote-support` (1)
@@ -787,7 +793,7 @@ Auto-generated. **27** domains, **199** categories, **318** templates.
 | `gdpr-dsar-intake-response-v1` | GDPR DSAR intake and response workflow | hermes, grokbot, cursor… | high | 2 |
 | `privacy-compliance-workflow` | Privacy and compliance | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-## Domain: `media` (16 templates)
+## Domain: `media` (18 templates)
 
 ### `media/3d-modeling` (1)
 
@@ -801,11 +807,12 @@ Auto-generated. **27** domains, **199** categories, **318** templates.
 |----|-------|--------|------|----------|
 | `animation-motion-workflow` | Motion Graphics with Remotion and Hermes-Creative | hermes, claude-code, cursor | medium | 2 |
 
-### `media/audio-editing` (1)
+### `media/audio-editing` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `audio-editing-workflow` | Cut, normalize, and convert audio | hermes, generic, cursor | low | 2 |
+| `podcast-loudness-normalization-ffmpeg-v1` | Podcast loudness normalization with FFmpeg loudnorm two-pass | hermes, grokbot, claude-code… | low | 2 |
 
 ### `media/image-generation` (2)
 
@@ -820,10 +827,11 @@ Auto-generated. **27** domains, **199** categories, **318** templates.
 |----|-------|--------|------|----------|
 | `music-workflow` | Songwriting and AI-Musik-Prompts | hermes, openclaw, generic | medium | 2 |
 
-### `media/photo-imaging` (1)
+### `media/photo-imaging` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `exiftool-photo-metadata-privacy-audit-v1` | Photo metadata privacy audit and safe stripping with ExifTool | hermes, grokbot, claude-code… | medium | 2 |
 | `image-imagemagick-batch-resize` | Fotos batchweise scale and exportieren | cursor, claude-code, generic | low | 2 |
 
 ### `media/podcast` (2)
