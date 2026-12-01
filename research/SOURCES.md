@@ -2,7 +2,7 @@
 
 As of: 2026-12-01 (Europe/Vienna). Each URL below was cited in at least one category file.
 
-Unique HTTP sources: **590**
+Unique HTTP sources: **638**
 
 Raw research dumps are not versioned (see `.gitignore`).
 
@@ -642,3 +642,54 @@ Important primary sources (short)
 - https://www.zotero.org/support/collections_and_tags
 - https://www.zotero.org/support/creating_bibliographies
 - https://www.zotero.org/support/kb/exporting
+
+## Batch 23
+
+- https://altair-viz.github.io/
+- https://csrc.nist.gov/pubs/sp/800/115/final
+- https://docs.blender.org/api/current/
+- https://docs.blender.org/manual/en/latest/advanced/command_line/arguments.html
+- https://docs.blender.org/manual/en/latest/advanced/command_line/render.html
+- https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html
+- https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_dedicated_servers.html
+- https://docs.godotengine.org/en/stable/tutorials/export/exporting_projects.html
+- https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/warning_system.html
+- https://docs.oasis-open.org/mqtt/mqtt/v5.0/mqtt-v5.0.html
+- https://docs.pyhanko.eu/en/latest/
+- https://docs.pyhanko.eu/en/latest/cli-guide/signing.html
+- https://docs.pyhanko.eu/en/latest/cli-guide/validation.html
+- https://github.com/Coding-Solo/godot-mcp
+- https://github.com/KhronosGroup/glTF-Validator
+- https://github.com/LaurieWired/GhidraMCP
+- https://github.com/MatthiasValvekens/pyHanko
+- https://github.com/NationalSecurityAgency/ghidra
+- https://github.com/NationalSecurityAgency/ghidra/blob/master/Ghidra/RuntimeScripts/support/analyzeHeadlessREADME.md
+- https://github.com/NationalSecurityAgency/ghidra/blob/master/GhidraDocs/GettingStarted.md
+- https://github.com/ahujasid/blender-mcp
+- https://github.com/bitwes/Gut
+- https://github.com/eclipse-mosquitto/mosquitto
+- https://github.com/godotengine/godot
+- https://github.com/keycloak/keycloak
+- https://github.com/nmap/nmap
+- https://github.com/vega/vega-lite
+- https://github.com/vega/vl-convert
+- https://gut.readthedocs.io/en/latest/Command-Line.html
+- https://mosquitto.org/documentation/authentication-methods/
+- https://mosquitto.org/man/mosquitto-conf-5.html
+- https://mosquitto.org/man/mosquitto_pub-1.html
+- https://nmap.org/book/legal-issues.html
+- https://nmap.org/book/man-briefoptions.html
+- https://nmap.org/book/man-host-discovery.html
+- https://nmap.org/book/man-output.html
+- https://nmap.org/book/man-port-scanning-techniques.html
+- https://nmap.org/book/man-version-detection.html
+- https://nmap.org/book/man.html
+- https://nmap.org/book/nse-usage.html
+- https://vega.github.io/vega-lite/docs/aggregate.html
+- https://vega.github.io/vega-lite/docs/encoding.html
+- https://vega.github.io/vega-lite/docs/scale.html
+- https://www.keycloak.org/docs-api/latest/rest-api/index.html
+- https://www.keycloak.org/docs/latest/server_admin/index.html
+- https://www.keycloak.org/securing-apps/oidc-layers
+- https://www.keycloak.org/server/configuration-production
+- https://www.rfc-editor.org/rfc/rfc9700

@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-11-30T00:00:00Z",
-  "count": 145,
+  "count": 154,
   "servers": [
     {
       "name": "Agent Skills progressive disclosure",
@@ -1873,6 +1873,105 @@
       ],
       "auth": "Mealie user API token in MEALIE_API_KEY and MEALIE_BASE_URL",
       "risk_notes": "Exposes write and delete tools for recipes, meal plans, and shopping lists; confirm every write with the user and keep the recipe source URL for attribution."
+    },
+    {
+      "name": "godot-mcp (Coding-Solo)",
+      "url": "https://github.com/Coding-Solo/godot-mcp",
+      "type": "MCP",
+      "stars": null,
+      "categories": [
+        "software-development/game-dev"
+      ],
+      "auth": "local Godot binary path and project directory",
+      "risk_notes": "Launches the editor, runs a project, captures debug output, and analyzes a project; ask before an export, keep signing credentials out of the prompt, and never upload a build to a store."
+    },
+    {
+      "name": "GUT (Godot Unit Test)",
+      "url": "https://github.com/bitwes/Gut",
+      "type": "CLI",
+      "stars": null,
+      "categories": [
+        "software-development/game-dev"
+      ],
+      "auth": "local Godot project and GUT addon",
+      "risk_notes": "Runs the test suite headlessly through the GUT command line runner; use the exit status and the JUnit report, and do not treat a passing unit test as proof that an export artifact is valid."
+    },
+    {
+      "name": "blender-mcp (ahujasid)",
+      "url": "https://github.com/ahujasid/blender-mcp",
+      "type": "MCP",
+      "stars": null,
+      "categories": [
+        "media/3d-modeling"
+      ],
+      "auth": "local Blender session with the add-on bridge enabled",
+      "risk_notes": "The execute_blender_code tool runs arbitrary Python in a live Blender; treat every call as code execution, ask before it runs, and never use it to open an untrusted file with auto-execution enabled."
+    },
+    {
+      "name": "glTF-Validator (CLI)",
+      "url": "https://github.com/KhronosGroup/glTF-Validator",
+      "type": "CLI",
+      "stars": null,
+      "categories": [
+        "media/3d-modeling"
+      ],
+      "auth": "local files",
+      "risk_notes": "Reads a .glb or .gltf asset and reports specification errors and warnings; a clean validator result does not prove the material or animation still looks correct, so also inspect the render."
+    },
+    {
+      "name": "GhidraMCP (LaurieWired)",
+      "url": "https://github.com/LaurieWired/GhidraMCP",
+      "type": "MCP",
+      "stars": null,
+      "categories": [
+        "security/reverse-engineering"
+      ],
+      "auth": "local Ghidra session or a headless PyGhidra bridge",
+      "risk_notes": "Exposes read tools and rename or comment tools on an analyzed project; work only on authorized samples, never execute the sample or contact a host found in it, and treat renames as proposals for human review."
+    },
+    {
+      "name": "pyHanko (CLI)",
+      "url": "https://github.com/MatthiasValvekens/pyHanko",
+      "type": "CLI",
+      "stars": null,
+      "categories": [
+        "office-documents/e-signature"
+      ],
+      "auth": "local PDF and a configured set of trust anchors",
+      "risk_notes": "Validates PDF signatures and can add long-term validation data; never call a signature trusted without a chain to an approved anchor, and keep signing and ltvfix changes behind human approval."
+    },
+    {
+      "name": "Eclipse Mosquitto (CLI)",
+      "url": "https://github.com/eclipse-mosquitto/mosquitto",
+      "type": "CLI",
+      "stars": null,
+      "categories": [
+        "automation/iot"
+      ],
+      "auth": "broker configuration files and client credentials on a test broker",
+      "risk_notes": "Audits and operates an MQTT broker; editing mosquitto.conf and restarting the service are human actions, and passwords, private keys, and retained device state must stay redacted."
+    },
+    {
+      "name": "vl-convert (CLI)",
+      "url": "https://github.com/vega/vl-convert",
+      "type": "CLI",
+      "stars": null,
+      "categories": [
+        "data-analytics/data-viz"
+      ],
+      "auth": "local files",
+      "risk_notes": "Compiles a Vega-Lite specification to SVG or PNG; keep the data and spec local, regenerate the artifact when the spec changes, and get approval before committing a generated image."
+    },
+    {
+      "name": "Nmap (CLI)",
+      "url": "https://github.com/nmap/nmap",
+      "type": "CLI",
+      "stars": null,
+      "categories": [
+        "security/pentest-recon"
+      ],
+      "auth": "written authorization and a confirmed target scope",
+      "risk_notes": "Network scanning is sensitive and can be unlawful without permission; scan only authorized hosts, keep timing low, never run intrusive NSE scripts without approval, and treat the output as sensitive."
     }
   ]
 }

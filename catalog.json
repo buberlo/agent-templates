@@ -82,7 +82,7 @@
     {
       "slug": "automation",
       "category_count": 8,
-      "template_count": 13,
+      "template_count": 14,
       "categories": [
         {
           "slug": "browser-automation",
@@ -98,7 +98,7 @@
         },
         {
           "slug": "iot",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "mobile-phone-control",
@@ -254,7 +254,7 @@
     {
       "slug": "data-analytics",
       "category_count": 8,
-      "template_count": 12,
+      "template_count": 13,
       "categories": [
         {
           "slug": "bi-dashboards",
@@ -266,7 +266,7 @@
         },
         {
           "slug": "data-viz",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "etl-pipelines",
@@ -506,7 +506,7 @@
     {
       "slug": "it-operations-support",
       "category_count": 10,
-      "template_count": 14,
+      "template_count": 15,
       "categories": [
         {
           "slug": "active-directory-entra",
@@ -534,7 +534,7 @@
         },
         {
           "slug": "identity-sso",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "m365-admin",
@@ -572,11 +572,11 @@
     {
       "slug": "media",
       "category_count": 12,
-      "template_count": 18,
+      "template_count": 19,
       "categories": [
         {
           "slug": "3d-modeling",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "animation-motion",
@@ -627,7 +627,7 @@
     {
       "slug": "office-documents",
       "category_count": 11,
-      "template_count": 17,
+      "template_count": 18,
       "categories": [
         {
           "slug": "diagrams-whiteboard",
@@ -635,7 +635,7 @@
         },
         {
           "slug": "e-signature",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "excel-xlsx",
@@ -868,7 +868,7 @@
     {
       "slug": "security",
       "category_count": 9,
-      "template_count": 17,
+      "template_count": 19,
       "categories": [
         {
           "slug": "appsec-sast",
@@ -888,11 +888,11 @@
         },
         {
           "slug": "pentest-recon",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "reverse-engineering",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "secrets-management",
@@ -911,7 +911,7 @@
     {
       "slug": "software-development",
       "category_count": 12,
-      "template_count": 25,
+      "template_count": 26,
       "categories": [
         {
           "slug": "backend-apis",
@@ -939,7 +939,7 @@
         },
         {
           "slug": "game-dev",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "git-github",
@@ -1952,6 +1952,33 @@
       "version": "1.2.0",
       "updated": "2026-11-26",
       "path": "domains/automation/iot/iot-workflow.md"
+    },
+    {
+      "id": "mosquitto-mqtt-broker-hardening-audit-v1",
+      "title": "Mosquitto MQTT broker hardening audit and client verification",
+      "domain": "automation",
+      "category": "iot",
+      "tags": [
+        "mqtt",
+        "mosquitto",
+        "broker",
+        "tls",
+        "acl",
+        "hardening"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "openclaw",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "risk_level": "high",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-01",
+      "path": "domains/automation/iot/mosquitto-mqtt-broker-hardening-audit-v1.md"
     },
     {
       "id": "mobile-phone-control-mcp-focus",
@@ -3035,6 +3062,33 @@
       "version": "1.2.0",
       "updated": "2026-11-29",
       "path": "domains/data-analytics/data-viz/data-viz-workflow.md"
+    },
+    {
+      "id": "vega-lite-chart-spec-render-v1",
+      "title": "Honest Vega-Lite chart specification and reproducible render",
+      "domain": "data-analytics",
+      "category": "data-viz",
+      "tags": [
+        "vega-lite",
+        "chart",
+        "data-visualization",
+        "vl-convert",
+        "altair",
+        "reproducibility"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "openclaw",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-01",
+      "path": "domains/data-analytics/data-viz/vega-lite-chart-spec-render-v1.md"
     },
     {
       "id": "dbt-test-failure-triage-v1",
@@ -5349,6 +5403,33 @@
       "path": "domains/it-operations-support/identity-sso/identity-sso-workflow.md"
     },
     {
+      "id": "keycloak-realm-client-hardening-review-v1",
+      "title": "Keycloak realm and OIDC client hardening review",
+      "domain": "it-operations-support",
+      "category": "identity-sso",
+      "tags": [
+        "keycloak",
+        "oidc",
+        "sso",
+        "hardening",
+        "authentication",
+        "admin-cli"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "openclaw",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "risk_level": "high",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-01",
+      "path": "domains/it-operations-support/identity-sso/keycloak-realm-client-hardening-review-v1.md"
+    },
+    {
       "id": "m365-admin-workflow",
       "title": "Microsoft 365 Admin",
       "domain": "it-operations-support",
@@ -5597,6 +5678,34 @@
       "version": "1.1.0",
       "updated": "2026-11-23",
       "path": "domains/media/3d-modeling/3d-modeling-workflow.md"
+    },
+    {
+      "id": "blender-headless-render-gltf-export-v1",
+      "title": "Reproducible Blender headless render and glTF export job",
+      "domain": "media",
+      "category": "3d-modeling",
+      "tags": [
+        "blender",
+        "headless",
+        "render",
+        "gltf",
+        "glb",
+        "asset-export"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "openclaw",
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-01",
+      "path": "domains/media/3d-modeling/blender-headless-render-gltf-export-v1.md"
     },
     {
       "id": "animation-motion-workflow",
@@ -6046,6 +6155,33 @@
       "version": "1.1.0",
       "updated": "2026-11-23",
       "path": "domains/office-documents/e-signature/e-signature-workflow.md"
+    },
+    {
+      "id": "pyhanko-pdf-signature-validation-v1",
+      "title": "Validate received PDF signatures and trust with pyHanko",
+      "domain": "office-documents",
+      "category": "e-signature",
+      "tags": [
+        "pdf",
+        "e-signature",
+        "pyhanko",
+        "timestamp",
+        "trust",
+        "validation"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "openclaw",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-01",
+      "path": "domains/office-documents/e-signature/pyhanko-pdf-signature-validation-v1.md"
     },
     {
       "id": "excel-xlsx-mcp-focus",
@@ -7973,6 +8109,33 @@
       "path": "domains/security/osint/osint-workflow.md"
     },
     {
+      "id": "nmap-authorized-host-discovery-service-scan-v1",
+      "title": "Authorized Nmap host discovery and service scan record",
+      "domain": "security",
+      "category": "pentest-recon",
+      "tags": [
+        "nmap",
+        "reconnaissance",
+        "host-discovery",
+        "service-scan",
+        "authorization",
+        "nse"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "openclaw",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "risk_level": "high",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-01",
+      "path": "domains/security/pentest-recon/nmap-authorized-host-discovery-service-scan-v1.md"
+    },
+    {
       "id": "pentest-recon-workflow",
       "title": "Pentest and Recon (authorized only)",
       "domain": "security",
@@ -7992,6 +8155,34 @@
       "version": "1.0.0",
       "updated": "2026-11-23",
       "path": "domains/security/pentest-recon/pentest-recon-workflow.md"
+    },
+    {
+      "id": "ghidra-headless-triage-decompile-v1",
+      "title": "Authorized Ghidra headless triage and decompilation notes",
+      "domain": "security",
+      "category": "reverse-engineering",
+      "tags": [
+        "ghidra",
+        "headless",
+        "reverse-engineering",
+        "decompilation",
+        "triage",
+        "chain-of-custody"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "openclaw",
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "high",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-01",
+      "path": "domains/security/reverse-engineering/ghidra-headless-triage-decompile-v1.md"
     },
     {
       "id": "reverse-engineering-workflow",
@@ -8493,6 +8684,34 @@
       "version": "1.1.0",
       "updated": "2026-11-28",
       "path": "domains/software-development/game-dev/game-dev-workflow.md"
+    },
+    {
+      "id": "godot-headless-export-test-preflight-v1",
+      "title": "Godot 4 headless export and test preflight for release",
+      "domain": "software-development",
+      "category": "game-dev",
+      "tags": [
+        "godot",
+        "headless",
+        "export",
+        "gut",
+        "gdscript",
+        "ci"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "openclaw",
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-01",
+      "path": "domains/software-development/game-dev/godot-headless-export-test-preflight-v1.md"
     },
     {
       "id": "dependabot-pr-triage-v1",
