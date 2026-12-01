@@ -2,7 +2,7 @@
 
 As of: 2026-11-30 (Europe/Vienna). Each URL below was cited in at least one category file.
 
-Unique HTTP sources: **515**
+Unique HTTP sources: **563**
 
 Raw research dumps are not versioned (see `.gitignore`).
 
@@ -561,3 +561,54 @@ Important primary sources (short)
 - https://www.crossref.org/documentation/retrieve-metadata/rest-api/tips-for-using-the-crossref-rest-api/
 - https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/
 - https://www.doi.org/the-identifier/resources/handbook
+
+## Batch 21
+
+- https://datatracker.ietf.org/api/
+- https://datatracker.ietf.org/doc/rfc9110/
+- https://doc.elabftw.net/api.html
+- https://doc.elabftw.net/api/v2/
+- https://docs.mealie.io/
+- https://docs.mealie.io/documentation/getting-started/api-usage/
+- https://docs.mealie.io/documentation/getting-started/features/
+- https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_ivp.html
+- https://docs.scipy.org/doc/scipy/reference/integrate.html
+- https://github.com/elabftw/elabapi-python
+- https://github.com/elabftw/elabftw
+- https://github.com/kascode-com/moonraker-mcp
+- https://github.com/mealie-recipes/mealie
+- https://github.com/obsproject/obs-websocket
+- https://github.com/obsproject/obs-websocket/blob/master/docs/generated/protocol.md
+- https://github.com/royshil/obs-mcp
+- https://github.com/sharkusmanch/steam-mcp-server
+- https://github.com/sigrokproject/sigrok-cli
+- https://github.com/timo-reymann/mealie-mcp-server
+- https://github.com/tum-research-data-hub/elabmcp
+- https://moonraker.readthedocs.io/en/latest/
+- https://moonraker.readthedocs.io/en/latest/external_api/authorization/
+- https://moonraker.readthedocs.io/en/latest/external_api/file_manager/
+- https://moonraker.readthedocs.io/en/latest/external_api/printer/
+- https://obsproject.com/kb/Remote-Control-Guide
+- https://partner.steamgames.com/doc/webapi/IPlayerService
+- https://partner.steamgames.com/doc/webapi_overview
+- https://sigrok.org/wiki/Protocol_decoder:I2c
+- https://sigrok.org/wiki/Protocol_decoder:Uart
+- https://sigrok.org/wiki/Protocol_decoders
+- https://sigrok.org/wiki/Sigrok-cli
+- https://sigrok.org/wiki/Supported_hardware
+- https://steamcommunity.com/dev
+- https://steamcommunity.com/dev/apiterms
+- https://www.klipper3d.org/Config_checks.html
+- https://www.klipper3d.org/G-Codes.html
+- https://www.rfc-editor.org/errata/rfc9110
+- https://www.rfc-editor.org/errata/rfc9112
+- https://www.rfc-editor.org/info/rfc9110
+- https://www.rfc-editor.org/rfc/rfc2119
+- https://www.rfc-editor.org/rfc/rfc2616.json
+- https://www.rfc-editor.org/rfc/rfc7230.json
+- https://www.rfc-editor.org/rfc/rfc8174
+- https://www.rfc-editor.org/rfc/rfc9110
+- https://www.rfc-editor.org/rfc/rfc9110.json
+- https://www.rfc-editor.org/rfc/rfc9112
+- https://www.rfc-editor.org/rfc/rfc9112.json
+- https://www.rfc-editor.org/rfc/rfc9931.json

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T00:00:00Z",
-  "count": 137,
+  "generated_at": "2026-11-30T00:00:00Z",
+  "count": 145,
   "servers": [
     {
       "name": "Agent Skills progressive disclosure",
@@ -1793,6 +1793,86 @@
       ],
       "auth": "authorized access to memory evidence",
       "risk_notes": "Memory triage is sensitive and high impact; work only on an authorized verified copy, never execute recovered code, and never contact hosts found in the image."
+    },
+    {
+      "name": "obs-mcp (royshil)",
+      "url": "https://github.com/royshil/obs-mcp",
+      "type": "MCP",
+      "categories": [
+        "gaming-modding/streaming-gaming"
+      ],
+      "auth": "obs-websocket password via OBS_WEBSOCKET_PASSWORD; OBS_WEBSOCKET_URL defaults to ws://localhost:4455",
+      "risk_notes": "Exposes stream, record, scene, and mute controls as well as reads; allow only the read-only tools for preflight and leave starting or stopping a stream to the human operator."
+    },
+    {
+      "name": "steam-mcp-server (sharkusmanch)",
+      "url": "https://github.com/sharkusmanch/steam-mcp-server",
+      "type": "MCP",
+      "categories": [
+        "gaming-modding/game-libraries"
+      ],
+      "auth": "the user's own Steam Web API key in STEAM_API_KEY, optional STEAM_ID",
+      "risk_notes": "Read-only library data is still personal data; keep the key out of logs, read only the user's own account, and respect the Steam Web API terms limit of 100,000 calls per day."
+    },
+    {
+      "name": "moonraker-mcp (kascode-com)",
+      "url": "https://github.com/kascode-com/moonraker-mcp",
+      "type": "MCP",
+      "categories": [
+        "hardware-embedded/3d-printing"
+      ],
+      "auth": "Moonraker trusted client, API key, or token as configured on the printer host",
+      "risk_notes": "Controls a physical machine with heaters and motion; use the read tools for preflight and keep its confirmation gates on start_print, run_gcode, emergency_stop, firmware_restart, and restart_host for a supervising human."
+    },
+    {
+      "name": "sigrok-cli (CLI)",
+      "url": "https://github.com/sigrokproject/sigrok-cli",
+      "type": "CLI",
+      "categories": [
+        "hardware-embedded/electronics-diagnostics"
+      ],
+      "auth": "local USB access to a supported logic analyzer",
+      "risk_notes": "Passive capture and decode only; a human connects probes and power, and captures of proprietary bus traffic stay in the project workspace."
+    },
+    {
+      "name": "SciPy solve_ivp (Python library)",
+      "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_ivp.html",
+      "type": "Library",
+      "categories": [
+        "science-engineering/simulation-numerics"
+      ],
+      "auth": "none; local Python environment",
+      "risk_notes": "Runs user model code locally; never change the model equations without approval and report solver counters and status instead of claiming runtimes."
+    },
+    {
+      "name": "RFC Editor metadata and IETF Datatracker API",
+      "url": "https://datatracker.ietf.org/api/",
+      "type": "API",
+      "categories": [
+        "science-engineering/tech-standards"
+      ],
+      "auth": "none for the read-only endpoints",
+      "risk_notes": "Read-only public metadata; record the retrieval date, follow obsoleted_by chains, and never present a reported or rejected erratum as verified."
+    },
+    {
+      "name": "elabmcp (tum-research-data-hub)",
+      "url": "https://github.com/tum-research-data-hub/elabmcp",
+      "type": "MCP",
+      "categories": [
+        "science-engineering/lab-notes"
+      ],
+      "auth": "eLabFTW API v2 key with a scoped access level",
+      "risk_notes": "Can create and change electronic lab notebook records; prefer a read-only key for review, never delete, lock, timestamp, or sign entries, and never invent measurements."
+    },
+    {
+      "name": "mealie-mcp-server (timo-reymann)",
+      "url": "https://github.com/timo-reymann/mealie-mcp-server",
+      "type": "MCP",
+      "categories": [
+        "personal-lifestyle/food-recipes"
+      ],
+      "auth": "Mealie user API token in MEALIE_API_KEY and MEALIE_BASE_URL",
+      "risk_notes": "Exposes write and delete tools for recipes, meal plans, and shopping lists; confirm every write with the user and keep the recipe source URL for attribution."
     }
   ]
 }

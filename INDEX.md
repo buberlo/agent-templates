@@ -1,6 +1,6 @@
 # Template index
 
-Auto-generated. **27** domains, **199** categories, **334** templates.
+Auto-generated. **27** domains, **199** categories, **342** templates.
 
 ## Domain: `agent-platforms` (17 templates)
 
@@ -587,13 +587,14 @@ Auto-generated. **27** domains, **199** categories, **334** templates.
 | `trading-krypto-mcp-focus` | Trading/crypto: tool focus | generic-mcp-agents | high | 2 |
 | `trading-krypto-workflow` | Trading and crypto read-only | hermes, generic | high | 2 |
 
-## Domain: `gaming-modding` (6 templates)
+## Domain: `gaming-modding` (8 templates)
 
-### `gaming-modding/game-libraries` (1)
+### `gaming-modding/game-libraries` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `game-libraries-workflow` | Game libraries | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `steam-backlog-triage-web-api-v1` | Steam library backlog triage with the Steam Web API | hermes, grokbot, claude-code… | low | 2 |
 
 ### `gaming-modding/game-modding` (2)
 
@@ -609,19 +610,21 @@ Auto-generated. **27** domains, **199** categories, **334** templates.
 | `dedicated-server-admin-rcon-v1` | Dedicated game server admin (RCON and CLI) | hermes, grokbot, cursor… | high | 2 |
 | `game-servers-workflow` | Game Server | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-### `gaming-modding/streaming-gaming` (1)
+### `gaming-modding/streaming-gaming` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `obs-stream-preflight-websocket-v1` | OBS Studio stream preflight over obs-websocket | hermes, grokbot, claude-code… | medium | 2 |
 | `streaming-gaming-workflow` | Gaming streaming | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-## Domain: `hardware-embedded` (7 templates)
+## Domain: `hardware-embedded` (9 templates)
 
-### `hardware-embedded/3d-printing` (1)
+### `hardware-embedded/3d-printing` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `3d-printing-workflow` | 3D printing | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `klipper-moonraker-print-preflight-v1` | Klipper print preflight through the Moonraker API | hermes, claude-code, codex… | high | 2 |
 
 ### `hardware-embedded/arduino-esp32` (3)
 
@@ -638,11 +641,12 @@ Auto-generated. **27** domains, **199** categories, **334** templates.
 | `cad-workflow` | CAD | hermes, grokbot, generic-mcp-agents… | low | 2 |
 | `kicad-bom-erc-drc-review-v1` | KiCad BOM, ERC, and DRC pre-fab review | hermes, grokbot, claude-code… | medium | 2 |
 
-### `hardware-embedded/electronics-diagnostics` (1)
+### `hardware-embedded/electronics-diagnostics` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `electronics-diagnostics-workflow` | Electronics diagnostics | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `sigrok-cli-protocol-decode-v1` | Logic analyzer capture and protocol decode with sigrok-cli | hermes, claude-code, codex… | medium | 2 |
 
 ## Domain: `health-fitness` (7 templates)
 
@@ -950,13 +954,14 @@ Auto-generated. **27** domains, **199** categories, **334** templates.
 | `documents-libreoffice-mail-merge` | Mail Merge with LibreOffice and CSV | hermes, cursor, generic | medium | 2 |
 | `word-docx-mcp-focus` | Word DOCX: MCP- and Skill-Fokus | hermes, claude-code, openclaw… | low | 2 |
 
-## Domain: `personal-lifestyle` (7 templates)
+## Domain: `personal-lifestyle` (8 templates)
 
-### `personal-lifestyle/food-recipes` (1)
+### `personal-lifestyle/food-recipes` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `food-recipes-workflow` | Food and recipes | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `mealie-recipe-import-scaling-v1` | Recipe import, cleanup and scaling in a self-hosted Mealie | hermes, grokbot, claude-code… | low | 2 |
 
 ### `personal-lifestyle/household` (3)
 
@@ -1171,7 +1176,7 @@ Auto-generated. **27** domains, **199** categories, **334** templates.
 |----|-------|--------|------|----------|
 | `shopify-workflow` | Shopify Store Ops & catalog | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 
-## Domain: `science-engineering` (7 templates)
+## Domain: `science-engineering` (10 templates)
 
 ### `science-engineering/data-experiments` (2)
 
@@ -1180,10 +1185,11 @@ Auto-generated. **27** domains, **199** categories, **334** templates.
 | `data-experiments-workflow` | Experimentdaten | hermes, grokbot, generic-mcp-agents… | low | 2 |
 | `jupyter-reproducibility-audit-v1` | Jupyter notebook reproducibility audit with papermill | cursor, claude-code, hermes… | medium | 2 |
 
-### `science-engineering/lab-notes` (1)
+### `science-engineering/lab-notes` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `elabftw-experiment-entry-drafter-v1` | Electronic lab notebook experiment entry drafting in eLabFTW | hermes, grokbot, claude-code… | medium | 2 |
 | `lab-notes-workflow` | Lab Notes | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
 ### `science-engineering/paper-writing` (2)
@@ -1193,16 +1199,18 @@ Auto-generated. **27** domains, **199** categories, **334** templates.
 | `literature-search-paper-summary-v1` | Literature search and paper summary pipeline | hermes, grokbot, cursor… | low | 2 |
 | `paper-writing-workflow` | Paper Writing | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-### `science-engineering/simulation-numerics` (1)
+### `science-engineering/simulation-numerics` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `scipy-ode-tolerance-convergence-study-v1` | ODE solver choice and tolerance convergence study with SciPy solve_ivp | hermes, grokbot, claude-code… | low | 2 |
 | `simulation-numerics-workflow` | Simulation and Numerics | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-### `science-engineering/tech-standards` (1)
+### `science-engineering/tech-standards` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `ietf-rfc-requirements-status-errata-check-v1` | RFC requirement extraction with status and errata check | hermes, grokbot, claude-code… | low | 2 |
 | `tech-standards-workflow` | Technical Standards | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
 ## Domain: `security` (17 templates)
