@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-11-30T00:00:00Z",
-  "count": 154,
+  "count": 165,
   "servers": [
     {
       "name": "Agent Skills progressive disclosure",
@@ -1972,6 +1972,127 @@
       ],
       "auth": "written authorization and a confirmed target scope",
       "risk_notes": "Network scanning is sensitive and can be unlawful without permission; scan only authorized hosts, keep timing low, never run intrusive NSE scripts without approval, and treat the output as sensitive."
+    },
+    {
+      "name": "Obsidian CLI",
+      "url": "https://obsidian.md/help/cli",
+      "type": "CLI",
+      "stars": null,
+      "categories": [
+        "office-documents/obsidian"
+      ],
+      "auth": "local Obsidian app running with the command line interface enabled",
+      "risk_notes": "Reads vault metadata and can move, rename, or delete notes; run the read-only audit commands first, back up the vault or commit before a write, and get approval for the exact property edits and moves."
+    },
+    {
+      "name": "Obsidian Local REST API MCP (coddingtonbear)",
+      "url": "https://github.com/coddingtonbear/obsidian-local-rest-api",
+      "type": "MCP",
+      "stars": null,
+      "categories": [
+        "office-documents/obsidian"
+      ],
+      "auth": "bearer API key in the client config, never in a note or the chat",
+      "risk_notes": "The bundled MCP server can patch, write, move, and delete notes; keep the API key out of the vault and the chat, enable read tools first, and require approval for every write or delete."
+    },
+    {
+      "name": "Shopify CLI theme commands",
+      "url": "https://github.com/Shopify/cli",
+      "type": "CLI",
+      "stars": null,
+      "categories": [
+        "sales-crm/shopify"
+      ],
+      "auth": "Theme Access app token or Admin API token in SHOPIFY_CLI_THEME_TOKEN",
+      "risk_notes": "Lints and pushes themes; never use --live, --allow-live, or --publish, push only unpublished or development themes, and keep the token out of the command line and the repository."
+    },
+    {
+      "name": "Shopify Dev MCP (@shopify/dev-mcp)",
+      "url": "https://shopify.dev/docs/api/ai-toolkit",
+      "type": "MCP",
+      "stars": null,
+      "categories": [
+        "sales-crm/shopify"
+      ],
+      "auth": "none; runs locally",
+      "risk_notes": "Provides docs, API schemas, and validation, and sends usage telemetry by default; opt out when required and do not paste store tokens or customer data into prompts."
+    },
+    {
+      "name": "CLI for Microsoft 365",
+      "url": "https://github.com/pnp/cli-microsoft365",
+      "type": "CLI",
+      "stars": null,
+      "categories": [
+        "it-operations-support/m365-admin"
+      ],
+      "auth": "m365 login session with least-privilege administrator roles",
+      "risk_notes": "Can read tenant, site, and guest data and can also run write commands; restrict it to the listed read commands, never change tenant settings, and redact guest addresses and tenant names."
+    },
+    {
+      "name": "CLI for Microsoft 365 MCP Server",
+      "url": "https://github.com/pnp/cli-microsoft365-mcp-server",
+      "type": "MCP",
+      "stars": null,
+      "categories": [
+        "it-operations-support/m365-admin"
+      ],
+      "auth": "existing m365 login context",
+      "risk_notes": "Runs any m365 command from natural language, including writes; allow only the read commands in the audit, require approval for anything else, and keep administrator credentials in the existing login context."
+    },
+    {
+      "name": "GAM7 (CLI)",
+      "url": "https://github.com/GAM-team/GAM",
+      "type": "CLI",
+      "stars": null,
+      "categories": [
+        "it-operations-support/google-workspace-admin"
+      ],
+      "auth": "GAM OAuth credentials or service account key in the GAM config directory",
+      "risk_notes": "Can print and change users, roles, and 2SV settings; use print commands only, never run update, create, or delete, and keep exports with personal data local."
+    },
+    {
+      "name": "Lighthouse and Lighthouse CI (CLI)",
+      "url": "https://github.com/GoogleChrome/lighthouse-ci",
+      "type": "CLI",
+      "stars": null,
+      "categories": [
+        "content-marketing/seo"
+      ],
+      "auth": "none for local runs; a local Chrome or Chromium",
+      "risk_notes": "Audits pages you own or are authorized to test, and a public upload target exposes the report; default to the filesystem target and require approval before a public upload."
+    },
+    {
+      "name": "MLflow Tracking and Model Registry (Python API and CLI)",
+      "url": "https://github.com/mlflow/mlflow",
+      "type": "CLI",
+      "stars": null,
+      "categories": [
+        "data-analytics/ml-training"
+      ],
+      "auth": "MLFLOW_TRACKING_URI and environment credentials",
+      "risk_notes": "Reads runs and registry metadata and can move aliases; compare runs read-only, never move an alias or delete runs, and keep tracking credentials in the environment."
+    },
+    {
+      "name": "KoSIT Validator (CLI)",
+      "url": "https://github.com/itplr-kosit/validator",
+      "type": "CLI",
+      "stars": null,
+      "categories": [
+        "finance/invoicing"
+      ],
+      "auth": "local Java runtime and validator configuration",
+      "risk_notes": "Validates XML e-invoices locally; never edit a received invoice to pass, never upload invoice data to an online validator without approval, and redact IBANs in reports."
+    },
+    {
+      "name": "Mustang CLI (ZUGFeRD / Factur-X)",
+      "url": "https://github.com/ZUGFeRD/mustangproject",
+      "type": "CLI",
+      "stars": null,
+      "categories": [
+        "finance/invoicing"
+      ],
+      "auth": "local Java runtime and PDF files",
+      "risk_notes": "Reads and extracts embedded invoice XML from PDFs; process personal and banking data locally, redact IBANs, and never send rejections or payment instructions."
     }
   ]
 }

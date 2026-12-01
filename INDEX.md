@@ -1,6 +1,6 @@
 # Template index
 
-Auto-generated. **27** domains, **199** categories, **350** templates.
+Auto-generated. **27** domains, **199** categories, **358** templates.
 
 ## Domain: `agent-platforms` (17 templates)
 
@@ -220,7 +220,7 @@ Auto-generated. **27** domains, **199** categories, **350** templates.
 |----|-------|--------|------|----------|
 | `phone-voice-agents-workflow` | Phone and voice agent call planning and review | hermes, grokbot, generic-mcp-agents… | high | 2 |
 
-## Domain: `content-marketing` (18 templates)
+## Domain: `content-marketing` (19 templates)
 
 ### `content-marketing/ads-performance` (1)
 
@@ -265,10 +265,11 @@ Auto-generated. **27** domains, **199** categories, **350** templates.
 |----|-------|--------|------|----------|
 | `newsletter-workflow` | Newsletter Drafting and Compliance | hermes, grokbot, claude-code… | medium | 2 |
 
-### `content-marketing/seo` (1)
+### `content-marketing/seo` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `lighthouse-ci-seo-regression-gate-v1` | Lighthouse CI SEO regression gate | hermes, grokbot, claude-code… | low | 2 |
 | `seo-workflow` | SEO Audits and On-Page Optimization | hermes, grokbot, claude-code… | low | 2 |
 
 ### `content-marketing/social-facebook-meta` (1)
@@ -360,7 +361,7 @@ Auto-generated. **27** domains, **199** categories, **350** templates.
 |----|-------|--------|------|----------|
 | `qos-csat-workflow` | CSAT and support quality review | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 
-## Domain: `data-analytics` (13 templates)
+## Domain: `data-analytics` (14 templates)
 
 ### `data-analytics/bi-dashboards` (1)
 
@@ -389,11 +390,12 @@ Auto-generated. **27** domains, **199** categories, **350** templates.
 | `dbt-test-failure-triage-v1` | dbt data test failure triage with the dbt MCP server | hermes, grokbot, claude-code… | medium | 2 |
 | `etl-pipelines-workflow` | ETL pipeline design and review | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 
-### `data-analytics/ml-training` (1)
+### `data-analytics/ml-training` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `ml-training-workflow` | Reproducible tabular model training | hermes, grokbot, generic-mcp-agents… | medium | 2 |
+| `mlflow-run-comparison-model-promotion-review-v1` | MLflow run comparison and model promotion review | hermes, grokbot, claude-code… | low | 2 |
 
 ### `data-analytics/spreadsheets-analysis` (1)
 
@@ -540,7 +542,7 @@ Auto-generated. **27** domains, **199** categories, **350** templates.
 | `rubric-assignment-feedback-drafter-v1` | Rubric-based assignment feedback drafter for teachers | hermes, cursor, claude-code… | medium | 2 |
 | `tutoring-workflow` | Socratic tutoring sessions with hint ladders and integrity rules | hermes, grokbot, claude-code… | low | 2 |
 
-## Domain: `finance` (12 templates)
+## Domain: `finance` (13 templates)
 
 ### `finance/accounting` (2)
 
@@ -562,10 +564,11 @@ Auto-generated. **27** domains, **199** categories, **350** templates.
 | `budget-workflow` | Budget planning and variances | hermes, generic | low | 2 |
 | `personal-monthly-budget-variance-v1` | Personal monthly budget variance review | hermes, cursor, generic-mcp-agents | low | 2 |
 
-### `finance/invoicing` (1)
+### `finance/invoicing` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `en16931-einvoice-validation-xrechnung-zugferd-v1` | EN 16931 e-invoice validation for XRechnung and ZUGFeRD | hermes, grokbot, claude-code… | medium | 2 |
 | `invoicing-workflow` | Invoices and payment status | hermes, generic | medium | 2 |
 
 ### `finance/payments-stripe` (3)
@@ -713,7 +716,7 @@ Auto-generated. **27** domains, **199** categories, **350** templates.
 | `employee-onboarding-provisioning-v1` | New hire onboarding checklist and provisioning tracker | hermes, grokbot, cursor… | medium | 2 |
 | `onboarding-workflow` | Onboarding | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-## Domain: `it-operations-support` (15 templates)
+## Domain: `it-operations-support` (17 templates)
 
 ### `it-operations-support/active-directory-entra` (1)
 
@@ -735,10 +738,11 @@ Auto-generated. **27** domains, **199** categories, **350** templates.
 | `endpoint-mdm-workflow` | Endpoint and MDM | hermes, claude-code, cursor… | high | 2 |
 | `osquery-endpoint-compliance-inventory-v1` | Read-only endpoint compliance inventory with osquery SQL | hermes, grokbot, claude-code… | medium | 2 |
 
-### `it-operations-support/google-workspace-admin` (1)
+### `it-operations-support/google-workspace-admin` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `gam-workspace-admin-roles-2sv-audit-v1` | Google Workspace admin roles and 2SV audit | hermes, grokbot, claude-code… | medium | 2 |
 | `google-workspace-admin-workflow` | Google Workspace admin | hermes, claude-code, cursor… | high | 2 |
 
 ### `it-operations-support/helpdesk-it` (1)
@@ -761,11 +765,12 @@ Auto-generated. **27** domains, **199** categories, **350** templates.
 | `identity-sso-workflow` | Identity and SSO | hermes, claude-code, cursor… | high | 2 |
 | `keycloak-realm-client-hardening-review-v1` | Keycloak realm and OIDC client hardening review | hermes, grokbot, openclaw… | high | 2 |
 
-### `it-operations-support/m365-admin` (1)
+### `it-operations-support/m365-admin` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `m365-admin-workflow` | Microsoft 365 Admin | hermes, claude-code, cursor… | high | 2 |
+| `m365-sharepoint-external-sharing-guest-audit-v1` | SharePoint and OneDrive external sharing and guest audit | hermes, grokbot, claude-code… | medium | 2 |
 
 ### `it-operations-support/network` (2)
 
@@ -884,7 +889,7 @@ Auto-generated. **27** domains, **199** categories, **350** templates.
 |----|-------|--------|------|----------|
 | `youtube-content-workflow` | YouTube Transcript to Chapters and Content | hermes, openclaw, generic | low | 2 |
 
-## Domain: `office-documents` (18 templates)
+## Domain: `office-documents` (20 templates)
 
 ### `office-documents/diagrams-whiteboard` (2)
 
@@ -919,16 +924,18 @@ Auto-generated. **27** domains, **199** categories, **350** templates.
 |----|-------|--------|------|----------|
 | `google-workspace-docs-workflow` | Google Docs and Sheets bearbeiten | grokbot, generic-mcp-agents, generic | medium | 2 |
 
-### `office-documents/notion` (1)
+### `office-documents/notion` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `notion-meeting-notes-action-items-to-task-database-v1` | Notion meeting notes to reviewed action items | hermes, grokbot, openclaw… | medium | 2 |
 | `notion-workflow` | Notion-pages and databases pflegen | grokbot, generic-mcp-agents, hermes | medium | 2 |
 
-### `office-documents/obsidian` (1)
+### `office-documents/obsidian` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `obsidian-vault-link-property-hygiene-audit-v1` | Obsidian vault link and property hygiene audit | hermes, grokbot, claude-code… | medium | 2 |
 | `obsidian-workflow` | Obsidian-Vault Wissen pflegen | cursor, claude-code, generic | low | 2 |
 
 ### `office-documents/ocr` (2)
@@ -1110,7 +1117,7 @@ Auto-generated. **27** domains, **199** categories, **350** templates.
 | `wikis-documentation-mcp-focus` | Wiki-Docs: MCP for Research | generic-mcp-agents, grokbot | low | 2 |
 | `wikis-documentation-workflow` | Structure wiki documentation | cursor, claude-code, generic | low | 2 |
 
-## Domain: `sales-crm` (14 templates)
+## Domain: `sales-crm` (15 templates)
 
 ### `sales-crm/amazon` (1)
 
@@ -1175,10 +1182,11 @@ Auto-generated. **27** domains, **199** categories, **350** templates.
 |----|-------|--------|------|----------|
 | `price-monitoring-workflow` | Preis- & Wettbewerbsmonitoring | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-### `sales-crm/shopify` (1)
+### `sales-crm/shopify` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `shopify-theme-check-preview-release-review-v1` | Shopify theme check and preview release review | hermes, grokbot, claude-code… | medium | 2 |
 | `shopify-workflow` | Shopify Store Ops & catalog | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 
 ## Domain: `science-engineering` (10 templates)
