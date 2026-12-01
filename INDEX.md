@@ -995,14 +995,14 @@ Auto-generated. **27** domains, **199** categories, **342** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `agile-kanban-workflow` | Agile and Kanban | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `agile-kanban-workflow` | Kanban board flow health review with WIP limits and cycle time | hermes, grokbot, claude-code… | low | 2 |
 | `linear-backlog-grooming-sprint-prep-v1` | Linear MCP backlog grooming and sprint prep | cursor, claude-code, grokbot… | medium | 2 |
 
 ### `project-management/jira-linear` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `jira-linear-workflow` | Jira, Linear and tickets | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `jira-linear-workflow` | Incoming bug report triage into Jira or Linear | hermes, grokbot, claude-code… | medium | 2 |
 | `jira-sprint-carryover-review-v1` | Jira sprint carry-over review with the Atlassian Rovo MCP server | grokbot, claude-code, cursor… | medium | 2 |
 
 ### `project-management/planning` (2)
@@ -1010,20 +1010,20 @@ Auto-generated. **27** domains, **199** categories, **342** templates.
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `meeting-transcript-notion-actions-v1` | Meeting transcript to action items and decisions in Notion | hermes, grokbot, cursor… | medium | 2 |
-| `planning-workflow` | Planning | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `planning-workflow` | Project plan from a goal with dependencies and a Gantt chart | hermes, grokbot, claude-code… | low | 2 |
 
 ### `project-management/reporting` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `reporting-workflow` | Reporting | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `reporting-workflow` | Monthly portfolio report with milestone status and decisions | hermes, grokbot, claude-code… | low | 2 |
 | `weekly-status-github-linear-jira-v1` | Weekly status report from GitHub Linear and Jira | hermes, grokbot, cursor… | low | 2 |
 
 ### `project-management/tasks` (1)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `tasks-workflow` | Tasks | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `tasks-workflow` | Personal task inbox triage and weekly review with Todoist | hermes, grokbot, claude-code… | low | 2 |
 
 ## Domain: `real-estate` (6 templates)
 
@@ -1054,7 +1054,7 @@ Auto-generated. **27** domains, **199** categories, **342** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `academic-workflow` | Academic Literature Search | hermes, generic | low | 2 |
+| `academic-workflow` | Structured literature search protocol with PRISMA-style screening | hermes, claude-code, codex… | low | 2 |
 
 ### `research-knowledge/grounded-citations` (2)
 
@@ -1067,8 +1067,8 @@ Auto-generated. **27** domains, **199** categories, **342** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `library-zotero-mcp-focus` | Library: Search MCP with Zotero | generic-mcp-agents, hermes | low | 2 |
-| `library-zotero-workflow` | Literature Management with Zotero | hermes, cursor, generic | low | 2 |
+| `library-zotero-mcp-focus` | Zotero tool routing for local, web, and Better BibTeX work | hermes, grokbot, claude-code… | low | 2 |
+| `library-zotero-workflow` | Build a Zotero collection from a reading list | hermes, claude-code, cursor… | low | 2 |
 | `zotero-duplicate-merge-citekey-cleanup-v1` | Zotero duplicate merge plan and Better BibTeX citation key cleanup | hermes, grokbot, claude-code… | high | 2 |
 
 ### `research-knowledge/news-monitoring` (1)
@@ -1081,7 +1081,7 @@ Auto-generated. **27** domains, **199** categories, **342** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `patents-mcp-focus` | Patente: MCP-Routing | generic-mcp-agents | medium | 2 |
+| `patents-mcp-focus` | Patent search tool routing across Google Patents, EPO OPS, and USPTO | hermes, grokbot, claude-code… | medium | 2 |
 | `patents-workflow` | Patent Research Overview | hermes, generic | medium | 2 |
 
 ### `research-knowledge/rag-memory` (2)
@@ -1089,14 +1089,14 @@ Auto-generated. **27** domains, **199** categories, **342** templates.
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `rag-memory-mcp-focus` | RAG/Memory: Tool-Fokus | openclaw, generic-mcp-agents | medium | 2 |
-| `rag-memory-workflow` | Keep RAG and Agent Memory | hermes, openclaw, generic | medium | 2 |
+| `rag-memory-workflow` | Build and evaluate a small RAG index in Qdrant or Chroma | hermes, openclaw, claude-code… | medium | 2 |
 
 ### `research-knowledge/web-research` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `web-exa-perplexity-briefing` | Research briefing with exa and quotes | grokbot, generic-mcp-agents, hermes | low | 2 |
-| `web-research-mcp-focus` | Web research: MCP-Fokus | grokbot, generic-mcp-agents, hermes | low | 2 |
+| `web-exa-perplexity-briefing` | Research briefing with Exa search and Perplexity Sonar | grokbot, hermes, claude-code… | low | 2 |
+| `web-research-mcp-focus` | Web research tool routing for fetch, search, and browser MCPs | grokbot, hermes, claude-code… | low | 2 |
 
 ### `research-knowledge/wikis-documentation` (2)
 
