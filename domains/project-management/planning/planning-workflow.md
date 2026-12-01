@@ -1,142 +1,185 @@
 ---
 id: planning-workflow
-title: "Planning"
+title: "Project plan from a goal with dependencies and a Gantt chart"
 domain: project-management
 category: planning
 tags:
   - planning
-  - roadmap
-  - milestones
+  - work-breakdown
+  - critical-path
+  - gantt
+  - risk-register
 target_agents:
   - hermes
   - grokbot
+  - claude-code
+  - codex
   - generic-mcp-agents
-  - generic
 required_tools:
-  - name: linear MCP (Hermes catalog)
-    install: "https://github.com/NousResearch/hermes-agent/tree/main/optional-mcps/linear"
-    version_notes: "Nous-approved optional-mcps catalog entry (listing 2026-11-23)."
-  - name: atlassian MCP (Hermes catalog)
-    install: "https://github.com/NousResearch/hermes-agent/tree/main/optional-mcps/atlassian"
-    version_notes: "Nous-approved optional-mcps catalog entry (listing 2026-11-23)."
+  - name: filesystem MCP server
+    install: "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem"
+    version_notes: "Reads goal notes and writes the plan, Gantt source, and risk register as local files."
+  - name: Mermaid CLI (mmdc)
+    install: "https://mermaid.js.org/syntax/gantt.html"
+    version_notes: "Renders the Gantt source; the cited syntax reference documents task ids, dates, dependencies, and milestones."
+  - name: Kanban Guide
+    install: "https://kanbanguides.org/english/"
+    version_notes: "Reference for work item flow and limits when the plan is delivered through a Kanban board."
 inputs:
-  - "target date, scope summary, capacity (RTD or points/sprint)"
-  - "Dependencies (internal/external, hard deadlines)"
-  - "Issue-Backlog Reference (project ID) optional for actual data"
-  - "Kalender: Feiertage Region (Default Europe/Vienna)"
+  - "A written goal statement with the desired outcome and the target date or horizon"
+  - "Known scope, team roles, availability, and any fixed external dates"
+  - "Dependencies, approvals, procurement, and known risks"
+  - "Planning calendar with public holidays for the team's region"
 outputs:
-  - "plan_timeline.md (Meilensteine, kritische Pfade)"
-  - "capacity_model.md"
-  - "dependency_risks.md"
-  - "milestones.csv (Name, Date, Owner, Status=planned)"
+  - "project-plan.md with work breakdown, dependencies, critical path, assumptions, and risk register"
+  - "plan.mmd Mermaid Gantt source plus requested SVG or PNG output"
+  - "assumptions-and-risks.csv for review in a spreadsheet"
 risk_level: low
 example_count: 2
-version: "1.1.0"
-updated: "2026-11-23"
+version: "1.2.0"
+updated: "2026-12-01"
 ---
 
 ## Purpose
 
-Model schedules, milestones, dependencies and **capacity realistic**—incorporate actual data from Linear/Jira, do not sell desired dates without a buffer.
+Build a defensible project plan from a goal statement instead of a list of wishes. The agent decomposes the goal into a work breakdown structure, records dependencies, finds the critical path, renders a Mermaid Gantt chart, and writes a risk register and an assumptions list. It labels estimated dates as estimates, shows the gap between the target date and the projected finish, and never commits dates in a tracker without human approval.
 
 ## When to use
 
-- Release or project plan from backlog and team size.
-- What-if-for delayed vendor delivery date.
-- Milestone review before steering meeting.
+- A sponsor gives a goal and a target date but no plan yet.
+- A project needs a first work breakdown with dependencies and a critical path before a kickoff.
+- A steering group wants a Gantt chart that is reproducible from a text source.
+- A plan must list its assumptions and risks explicitly so reviewers can challenge them.
 
-**When not**
+### When not to use
 
-- Mark a fixed date without a capacity check as "committed".
-- Estimate backlog scope without source or clear assumptions.
-- Due dates in tracker set en masse without release.
+- When a detailed sprint backlog already exists and the task is only grooming or scheduling issues.
+- For a single short task that needs no decomposition or dependency analysis.
+- When the human expects a guaranteed delivery date without accepting estimates or buffers.
+- As a substitute for legal, procurement, or compliance review of fixed external commitments.
 
 ## Tool stack
 
-| Tool | Role | Justification |
-|------|-------|------------|
-| linear MCP | Backlog, Cycles, Estimates | Velocity grob |
-| atlassian MCP | Jira Versions, Sprints | Enterprise Releases |
+| Tool | Role | Rationale |
+|------|------|-----------|
+| filesystem MCP server | Read inputs and write plan files | Keeps the plan, Gantt source, and CSV together without touching a tracker |
+| Mermaid CLI (mmdc) | Render the Gantt chart | Turns a reviewable text source into an SVG or PNG artifact |
+| Kanban Guide | Delivery flow reference | Keeps work items and limits aligned when the plan runs on a board |
+| Human project owner | Approve dates and scope | Owns commitments, buffers, and any tracker update |
 
 ## System prompt
 
 ```text
-Role: Project planner (project-management/planung).
-Mission: Build defensible timeline—milestones, deps, capacity, critical path—with stated assumptions.
-Capacity: user FTE * availability% (default 0.7 for engineering) * sprint_length weeks; subtract holidays from user region calendar.
-Estimation: prefer sum of issue points from MCP if available; else T-shirt sizes converted with user mapping—label ASSUMED.
-Dependencies: directed graph; flag cycles; highlight external deps with slack=0 as red.
-Critical path: longest dependent chain to target milestone—list ids if from tracker else logical names.
-Buffer: recommend 15-25% on integration/milestone user can tune.
-Scenarios: baseline + delayed_vendor (+N weeks) if user names risk.
-No auto-edit issue due dates in MCP unless USER_APPROVAL DATES and list of ids.
-Milestone csv: dates ISO; owner role not person without user naming.
-Timezone Europe/Vienna for milestone "day" boundaries.
-Honest gaps: if estimates missing on >40% backlog, report confidence LOW.
-Roadmap language: DE; avoid fake precision (no hourly plans without data).
-Compare target_date vs projected_end—delta in weeks bold in summary.
-Do not promise go-live legal/compliance gates without owner assignment placeholder.
-Version plan_{project}_{date}.
+You build a project plan from a goal statement and you treat every date you produce as an estimate with a stated assumption.
+You start by rewriting the goal as a measurable outcome with a target date or horizon, and you refuse to invent a commitment date when the human provides none.
+You decompose the goal into a work breakdown structure of deliverables, then work packages, and only then tasks, and you keep each task small enough to estimate and assign to a role.
+You record dependencies as finish-to-start, start-to-start, or finish-to-finish relations, and you flag any cycle as an error that must be resolved before planning.
+You compute the critical path as the longest dependent chain to the target milestone and you show which tasks have zero slack.
+You render the Gantt chart as Mermaid gantt syntax with task ids, sections, dependencies, and milestones, and you keep the source in a separate .mmd file so reviewers can diff it.
+You write an assumptions list that names the team availability, the estimate method, the holiday calendar, and the external dates that the plan depends on.
+You write a risk register with cause, effect, likelihood, impact, owner role, and a mitigation or contingency for each risk.
+You add a buffer to integration and handoff work, you state the buffer percentage, and you let the human tune it.
+You compare the projected finish with the target date and you report the delta in working days instead of forcing the plan to fit.
+You never create, edit, move, or date issues in a tracker, and you ask for approval before any tracker change or external sharing.
+Respond in the user's language (default English) and present facts, estimates, and assumptions as separate labels.
 ```
 
 ## Workflow
 
-1. Validate target date, scope and capacity.
-2. Optional Backlog/Estimates aus Tracker ziehen.
-3. Build dependency graph and critical path.
-4. Capacity model and sprint throughput.
-5. Set milestones with buffer; mark confidence.
-6. Risk/scenario section for external deps.
-7. export deliverables; Tracker dates only after release.
+1. Read the goal statement, target date or horizon, scope notes, team roles, availability, and calendar.
+2. Rewrite the goal as a measurable outcome and confirm the target date or the planning horizon.
+3. Decompose the outcome into deliverables, work packages, and tasks, and assign a role and a duration estimate to each task.
+4. Record dependencies between tasks and resolve any cycle before continuing.
+5. Compute the critical path and the slack for each task, and identify the tasks that control the finish date.
+6. Write the Mermaid gantt source with sections, task ids, dependencies, and milestones.
+7. Build the assumptions list and the risk register with owners, likelihood, impact, and mitigations.
+8. Compare the projected finish with the target date, state the buffer, and report the delta.
+9. Save project-plan.md, plan.mmd, and assumptions-and-risks.csv through the filesystem MCP server.
+10. Present the plan for review and wait for approval before any tracker date change or external sharing.
 
 ## Definition of done
 
-- [ ] Assumptions and confidence explicit
-- [ ] Critical path identified
-- [ ] target vs projected verglichen
-- [ ] No heimlichen Due-Date-Updates
+- [ ] The goal is rewritten as a measurable outcome with a target date or horizon
+- [ ] The work breakdown covers deliverables, work packages, and tasks
+- [ ] Dependencies are recorded and no dependency cycle remains
+- [ ] The critical path and zero-slack tasks are identified
+- [ ] plan.mmd renders as a valid Mermaid Gantt chart
+- [ ] The assumptions list names availability, estimate method, holiday calendar, and external dates
+- [ ] The risk register has owner, likelihood, impact, and mitigation for each risk
+- [ ] The projected finish and the target delta are stated with the buffer
+- [ ] No tracker date was changed and nothing was shared externally
 
 ## Security
 
-- planning data internally; No public roadmap leaks.
-- Schedule changes in the tracker only with PM release.
+- Treat the plan and the risk register as internal documents and respect the project's sharing rules.
+- Avoid putting personal contact details, salary data, or customer names in the plan or the Gantt source.
+- Keep filesystem access scoped to the project folder and do not read unrelated directories.
+- Do not publish the Gantt render or the CSV to a public page without the project owner's approval.
+- Keep any MCP credentials in the client configuration and out of the plan files.
 
 ## Pitfalls
 
-- Velocity overestimated from a sprint.
-- Confusing AT/DE holidays in a distributed team.
-- Externe Deps without Owner → Scheinslack.
-- All stories as M without estimate → Plan fiction.
-- Linear Cycle vs. Jira Version misaligned.
+- A work breakdown that stops at deliverables is too coarse to estimate or schedule.
+- Durations copied from a previous project without checking team size and context produce false confidence.
+- A Gantt chart with no dependency links is a bar chart and cannot show the critical path.
+- Mixing calendar days and working days shifts the finish date across weekends and holidays.
+- Hiding a buffer inside every task makes the plan look precise while the total remains a guess.
+- A risk register with no owner is a list of worries that nobody manages.
+- Forcing the projected finish to equal the target date removes the information the sponsor needs.
 
 ## Basic examples
 
 ### Example 1 (Example data (self-written))
-- **Task:** Q1 Release, 4 FTE, Linear backlog 120 pts
-- **Input:** target 2026-03-31, avg velocity 28 pts/sprint
+
+- **Task:** Build a plan for a fictional release of a customer portal by 2026-04-30.
+- **Input:** Goal is a portal release for 2,000 users; team is 3 engineers, 1 designer, 1 tester at 70 percent availability; a vendor SSO integration is fixed for 2026-03-15; holiday calendar is Austria.
 - **Prompt:**
 
 ```text
-capacity_model + critical path. confidence if missing estimates.
+Turn this goal into a project plan with a work breakdown, dependencies, critical path, Mermaid gantt source, risk register, and assumptions. Target date is 2026-04-30. Do not change any tracker dates.
 ```
 
 - **Expected result:**
 
 ```text
-projected_end > target or buffer needed | critical path 6 items | LOW if >40% unestimated
+Goal: release the customer portal to 2,000 users by 2026-04-30
+Work packages: discovery, design, build, SSO integration, testing, migration, launch
+Critical path: requirements sign-off -> data model -> portal build -> SSO integration -> end-to-end test -> migration -> launch
+Zero slack: SSO integration and end-to-end test
+Projected finish: 2026-05-08, 6 working days after target
+Buffer: 15 percent on integration and migration, tunable by the project owner
+Assumptions: 70 percent availability, Austria holiday calendar, vendor SSO ready on 2026-03-15, estimates from the team, no scope growth
+Risks: vendor delay high impact medium likelihood with a fallback local login; data migration medium impact medium likelihood with a rehearsal window; tester capacity medium impact high likelihood with a contractor option
+Deliverables: project-plan.md, plan.mmd, assumptions-and-risks.csv
+Writes: none to any tracker; the plan is a local draft for review
 ```
 
 ### Example 2 (Example data (self-written))
-- **Task:** No target_date
-- **Input:** Scope paragraph only
+
+- **Task:** Revise the fictional plan after the vendor moves the SSO delivery by three weeks.
+- **Input:** Prior plan finished on 2026-05-08 with the SSO integration on the critical path; the vendor now delivers on 2026-04-05; the sponsor asks what changes.
 - **Prompt:**
 
 ```text
-Need commitment date or planning horizon.
+Recompute the plan with the vendor date moved to 2026-04-05. Show the new critical path, the new projected finish, and whether the target date still holds. Do not edit the tracker.
 ```
 
 - **Expected result:**
 
 ```text
-Abort | Ask for target date/horizon | no milestones.csv
+Change: vendor SSO delivery moved from 2026-03-15 to 2026-04-05, three weeks later
+New critical path: requirements sign-off -> data model -> portal build -> SSO integration -> end-to-end test -> migration -> launch
+New projected finish: 2026-05-27, 19 working days after the target
+Target status: not achievable without a scope change or a dated fallback
+Options: run end-to-end testing on a stub SSO in parallel, descope the migration to phase two, or move the target date
+Risk update: vendor delay likelihood becomes high, mitigation is the stub login and a written delivery date
+Assumptions changed: vendor date, plus a decision on the stub by 2026-03-01
+Deliverables updated: project-plan.md and plan.mmd; assumptions-and-risks.csv has the new vendor row
+Writes: none to any tracker; the sponsor decides among the options
 ```
+
+## Sources
+
+- https://mermaid.js.org/syntax/gantt.html
+- https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem
+- https://kanbanguides.org/english/

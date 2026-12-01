@@ -1,8 +1,8 @@
 # Sources
 
-As of: 2026-11-30 (Europe/Vienna). Each URL below was cited in at least one category file.
+As of: 2026-12-01 (Europe/Vienna). Each URL below was cited in at least one category file.
 
-Unique HTTP sources: **563**
+Unique HTTP sources: **590**
 
 Raw research dumps are not versioned (see `.gitignore`).
 
@@ -612,3 +612,33 @@ Important primary sources (short)
 - https://www.rfc-editor.org/rfc/rfc9112
 - https://www.rfc-editor.org/rfc/rfc9112.json
 - https://www.rfc-editor.org/rfc/rfc9931.json
+
+## Batch 22
+
+- https://data.uspto.gov/
+- https://developer.todoist.com/api/v1/
+- https://developers.notion.com/docs/mcp
+- https://docs.exa.ai/
+- https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects
+- https://docs.github.com/en/issues/planning-and-tracking-with-projects/viewing-insights-from-your-project/about-insights-for-projects
+- https://docs.perplexity.ai/
+- https://docs.trychroma.com/
+- https://github.com/Doist/todoist-ai
+- https://github.com/chroma-core/chroma-mcp
+- https://github.com/perplexityai/modelcontextprotocol
+- https://github.com/qdrant/mcp-server-qdrant
+- https://kanbanguides.org/english/
+- https://linear.app/docs/initiative-and-project-updates
+- https://linear.app/docs/triage
+- https://mermaid.js.org/syntax/gantt.html
+- https://patents.google.com/
+- https://qdrant.tech/documentation/
+- https://scrumguides.org/scrum-guide.html
+- https://support.atlassian.com/jira-software-cloud/docs/use-advanced-search-with-jira-query-language-jql/
+- https://www.epo.org/en/searching-for-patents/data/web-services/ops
+- https://www.prisma-statement.org/
+- https://www.semanticscholar.org/product/api
+- https://www.wipo.int/classifications/ipc/en/
+- https://www.zotero.org/support/collections_and_tags
+- https://www.zotero.org/support/creating_bibliographies
+- https://www.zotero.org/support/kb/exporting

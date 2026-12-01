@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:00:00Z",
+  "generated_at": "2026-12-01T00:00:00Z",
   "domains": [
     {
       "slug": "agent-platforms",
@@ -6536,24 +6536,27 @@
     },
     {
       "id": "agile-kanban-workflow",
-      "title": "Agile and Kanban",
+      "title": "Kanban board flow health review with WIP limits and cycle time",
       "domain": "project-management",
       "category": "agile-kanban",
       "tags": [
         "kanban",
-        "agile",
-        "board"
+        "wip-limits",
+        "cycle-time",
+        "github-projects",
+        "flow-metrics"
       ],
       "target_agents": [
         "hermes",
         "grokbot",
-        "generic-mcp-agents",
-        "generic"
+        "claude-code",
+        "cursor",
+        "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-12-01",
       "path": "domains/project-management/agile-kanban/agile-kanban-workflow.md"
     },
     {
@@ -6582,24 +6585,27 @@
     },
     {
       "id": "jira-linear-workflow",
-      "title": "Jira, Linear and tickets",
+      "title": "Incoming bug report triage into Jira or Linear",
       "domain": "project-management",
       "category": "jira-linear",
       "tags": [
         "jira",
         "linear",
-        "issues"
+        "bug-triage",
+        "jql",
+        "duplicates"
       ],
       "target_agents": [
         "hermes",
         "grokbot",
-        "generic-mcp-agents",
-        "generic"
+        "claude-code",
+        "cursor",
+        "generic-mcp-agents"
       ],
-      "risk_level": "low",
+      "risk_level": "medium",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-12-01",
       "path": "domains/project-management/jira-linear/jira-linear-workflow.md"
     },
     {
@@ -6654,46 +6660,52 @@
     },
     {
       "id": "planning-workflow",
-      "title": "Planning",
+      "title": "Project plan from a goal with dependencies and a Gantt chart",
       "domain": "project-management",
       "category": "planning",
       "tags": [
         "planning",
-        "roadmap",
-        "milestones"
+        "work-breakdown",
+        "critical-path",
+        "gantt",
+        "risk-register"
       ],
       "target_agents": [
         "hermes",
         "grokbot",
-        "generic-mcp-agents",
-        "generic"
+        "claude-code",
+        "codex",
+        "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-12-01",
       "path": "domains/project-management/planning/planning-workflow.md"
     },
     {
       "id": "reporting-workflow",
-      "title": "Reporting",
+      "title": "Monthly portfolio report with milestone status and decisions",
       "domain": "project-management",
       "category": "reporting",
       "tags": [
-        "reporting",
-        "status",
-        "stakeholder"
+        "portfolio-reporting",
+        "milestones",
+        "insights",
+        "stakeholders",
+        "rag-status"
       ],
       "target_agents": [
         "hermes",
         "grokbot",
-        "generic-mcp-agents",
-        "generic"
+        "claude-code",
+        "cursor",
+        "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-12-01",
       "path": "domains/project-management/reporting/reporting-workflow.md"
     },
     {
@@ -6720,24 +6732,27 @@
     },
     {
       "id": "tasks-workflow",
-      "title": "Tasks",
+      "title": "Personal task inbox triage and weekly review with Todoist",
       "domain": "project-management",
       "category": "tasks",
       "tags": [
-        "tasks",
         "todoist",
-        "productivity"
+        "inbox",
+        "weekly-review",
+        "next-actions",
+        "gtd"
       ],
       "target_agents": [
         "hermes",
         "grokbot",
-        "generic-mcp-agents",
-        "generic"
+        "claude-code",
+        "cursor",
+        "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-12-01",
       "path": "domains/project-management/tasks/tasks-workflow.md"
     },
     {
@@ -6874,22 +6889,26 @@
     },
     {
       "id": "academic-workflow",
-      "title": "Academic Literature Search",
+      "title": "Structured literature search protocol with PRISMA-style screening",
       "domain": "research-knowledge",
       "category": "academic",
       "tags": [
+        "literature-review",
+        "openalex",
+        "semantic-scholar",
         "arxiv",
-        "papers",
-        "citations"
+        "prisma"
       ],
       "target_agents": [
         "hermes",
-        "generic"
+        "claude-code",
+        "codex",
+        "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-12-01",
       "path": "domains/research-knowledge/academic/academic-workflow.md"
     },
     {
@@ -6942,43 +6961,52 @@
     },
     {
       "id": "library-zotero-mcp-focus",
-      "title": "Library: Search MCP with Zotero",
+      "title": "Zotero tool routing for local, web, and Better BibTeX work",
       "domain": "research-knowledge",
       "category": "library-zotero",
       "tags": [
         "zotero",
         "mcp",
-        "search"
+        "web-api",
+        "better-bibtex",
+        "tool-routing"
       ],
       "target_agents": [
-        "generic-mcp-agents",
-        "hermes"
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-12-01",
       "path": "domains/research-knowledge/library-zotero/library-zotero-mcp-focus.md"
     },
     {
       "id": "library-zotero-workflow",
-      "title": "Literature Management with Zotero",
+      "title": "Build a Zotero collection from a reading list",
       "domain": "research-knowledge",
       "category": "library-zotero",
       "tags": [
         "zotero",
-        "citations",
-        "bibtex"
+        "reading-list",
+        "collections",
+        "bibliography",
+        "doi"
       ],
       "target_agents": [
         "hermes",
+        "claude-code",
         "cursor",
-        "generic"
+        "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-12-01",
       "path": "domains/research-knowledge/library-zotero/library-zotero-workflow.md"
     },
     {
@@ -7032,20 +7060,28 @@
     },
     {
       "id": "patents-mcp-focus",
-      "title": "Patente: MCP-Routing",
+      "title": "Patent search tool routing across Google Patents, EPO OPS, and USPTO",
       "domain": "research-knowledge",
       "category": "patents",
       "tags": [
         "patents",
-        "mcp"
+        "prior-art",
+        "google-patents",
+        "epo-ops",
+        "uspto",
+        "ipc"
       ],
       "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "cursor",
         "generic-mcp-agents"
       ],
       "risk_level": "medium",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-12-01",
       "path": "domains/research-knowledge/patents/patents-mcp-focus.md"
     },
     {
@@ -7090,66 +7126,76 @@
     },
     {
       "id": "rag-memory-workflow",
-      "title": "Keep RAG and Agent Memory",
+      "title": "Build and evaluate a small RAG index in Qdrant or Chroma",
       "domain": "research-knowledge",
       "category": "rag-memory",
       "tags": [
         "rag",
-        "memory",
-        "mem0"
+        "qdrant",
+        "chroma",
+        "embeddings",
+        "retrieval-evaluation"
       ],
       "target_agents": [
         "hermes",
         "openclaw",
-        "generic"
+        "claude-code",
+        "cursor",
+        "generic-mcp-agents"
       ],
       "risk_level": "medium",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-12-01",
       "path": "domains/research-knowledge/rag-memory/rag-memory-workflow.md"
     },
     {
       "id": "web-exa-perplexity-briefing",
-      "title": "Research briefing with exa and quotes",
+      "title": "Research briefing with Exa search and Perplexity Sonar",
       "domain": "research-knowledge",
       "category": "web-research",
       "tags": [
         "exa",
-        "briefing",
-        "citations"
+        "perplexity",
+        "research-briefing",
+        "citations",
+        "source-conflicts"
       ],
       "target_agents": [
         "grokbot",
-        "generic-mcp-agents",
-        "hermes"
+        "hermes",
+        "claude-code",
+        "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-12-01",
       "path": "domains/research-knowledge/web-research/web-exa-perplexity-briefing.md"
     },
     {
       "id": "web-research-mcp-focus",
-      "title": "Web research: MCP-Fokus",
+      "title": "Web research tool routing for fetch, search, and browser MCPs",
       "domain": "research-knowledge",
       "category": "web-research",
       "tags": [
-        "brave",
-        "exa",
-        "firecrawl",
-        "search"
+        "web-research",
+        "mcp",
+        "tool-routing",
+        "robots",
+        "prompt-injection"
       ],
       "target_agents": [
         "grokbot",
-        "generic-mcp-agents",
-        "hermes"
+        "hermes",
+        "claude-code",
+        "cursor",
+        "generic-mcp-agents"
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-12-01",
       "path": "domains/research-knowledge/web-research/web-research-mcp-focus.md"
     },
     {
