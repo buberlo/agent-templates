@@ -2,7 +2,7 @@
 
 As of: 2026-12-01 (Europe/Vienna). Each URL below was cited in at least one category file.
 
-Unique HTTP sources: **638**
+Unique HTTP sources: **689**
 
 Raw research dumps are not versioned (see `.gitignore`).
 
@@ -693,3 +693,57 @@ Important primary sources (short)
 - https://www.keycloak.org/securing-apps/oidc-layers
 - https://www.keycloak.org/server/configuration-production
 - https://www.rfc-editor.org/rfc/rfc9700
+
+## Batch 24
+
+- https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data
+- https://developers.google.com/workspace/admin/directory/v1/guides/search-users
+- https://developers.notion.com/guides/mcp/get-started-with-mcp
+- https://developers.notion.com/guides/mcp/mcp-security-best-practices
+- https://developers.notion.com/guides/mcp/mcp-supported-tools
+- https://developers.notion.com/guides/mcp/rate-limits
+- https://developers.notion.com/guides/mcp/tools-databases-reference
+- https://developers.notion.com/guides/mcp/tools-pages-reference
+- https://docs.peppol.eu/poacc/billing/3.0/
+- https://github.com/ConnectingEurope/eInvoicing-EN16931
+- https://github.com/GAM-team/GAM
+- https://github.com/GAM-team/GAM/wiki/Administrators
+- https://github.com/GAM-team/GAM/wiki/Users
+- https://github.com/GoogleChrome/lighthouse
+- https://github.com/GoogleChrome/lighthouse-ci
+- https://github.com/GoogleChrome/lighthouse-ci/blob/main/docs/configuration.md
+- https://github.com/GoogleChrome/lighthouse/blob/main/core/config/default-config.js
+- https://github.com/MarkusPfundstein/mcp-obsidian
+- https://github.com/Shopify/cli
+- https://github.com/Shopify/theme-tools
+- https://github.com/ZUGFeRD/mustangproject
+- https://github.com/ZUGFeRD/mustangproject/blob/master/Mustang-CLI/src/main/java/org/mustangproject/commandline/Main.java
+- https://github.com/coddingtonbear/obsidian-local-rest-api
+- https://github.com/itplr-kosit/validator
+- https://github.com/itplr-kosit/validator-configuration-xrechnung
+- https://github.com/itplr-kosit/validator-configuration-xrechnung/blob/master/docs/usage.md
+- https://github.com/itplr-kosit/validator/blob/main/docs/cli.md
+- https://github.com/mlflow/mlflow
+- https://github.com/pnp/cli-microsoft365
+- https://github.com/pnp/cli-microsoft365-mcp-server
+- https://learn.microsoft.com/en-us/powershell/module/microsoft.online.sharepoint.powershell/set-spotenant
+- https://learn.microsoft.com/en-us/sharepoint/change-external-sharing-site
+- https://learn.microsoft.com/en-us/sharepoint/turn-external-sharing-on-or-off
+- https://mlflow.org/docs/latest/api_reference/cli.html
+- https://mlflow.org/docs/latest/api_reference/python_api/mlflow.client.html
+- https://mlflow.org/docs/latest/ml/model-registry/
+- https://mlflow.org/docs/latest/ml/search/search-runs/
+- https://obsidian.md/help/cli
+- https://obsidian.md/help/properties
+- https://pnp.github.io/cli-microsoft365/
+- https://pnp.github.io/cli-microsoft365/cmd/entra/user/user-list/
+- https://pnp.github.io/cli-microsoft365/cmd/login/
+- https://pnp.github.io/cli-microsoft365/cmd/spo/site/site-list/
+- https://pnp.github.io/cli-microsoft365/cmd/spo/tenant/tenant-settings-list/
+- https://pnp.github.io/cli-microsoft365/user-guide/using-cli-mcp-server/
+- https://shopify.dev/docs/api/ai-toolkit
+- https://shopify.dev/docs/api/shopify-cli/theme/theme-check
+- https://shopify.dev/docs/api/shopify-cli/theme/theme-push
+- https://shopify.dev/docs/storefronts/themes/tools/theme-check
+- https://support.google.com/a/answer/175197
+- https://support.google.com/a/answer/9176657

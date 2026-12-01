@@ -152,7 +152,7 @@
     {
       "slug": "content-marketing",
       "category_count": 17,
-      "template_count": 18,
+      "template_count": 19,
       "categories": [
         {
           "slug": "ads-performance",
@@ -184,7 +184,7 @@
         },
         {
           "slug": "seo",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "social-facebook-meta",
@@ -254,7 +254,7 @@
     {
       "slug": "data-analytics",
       "category_count": 8,
-      "template_count": 13,
+      "template_count": 14,
       "categories": [
         {
           "slug": "bi-dashboards",
@@ -274,7 +274,7 @@
         },
         {
           "slug": "ml-training",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "spreadsheets-analysis",
@@ -375,7 +375,7 @@
     {
       "slug": "finance",
       "category_count": 7,
-      "template_count": 12,
+      "template_count": 13,
       "categories": [
         {
           "slug": "accounting",
@@ -391,7 +391,7 @@
         },
         {
           "slug": "invoicing",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "payments-stripe",
@@ -506,7 +506,7 @@
     {
       "slug": "it-operations-support",
       "category_count": 10,
-      "template_count": 15,
+      "template_count": 17,
       "categories": [
         {
           "slug": "active-directory-entra",
@@ -522,7 +522,7 @@
         },
         {
           "slug": "google-workspace-admin",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "helpdesk-it",
@@ -538,7 +538,7 @@
         },
         {
           "slug": "m365-admin",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "network",
@@ -627,7 +627,7 @@
     {
       "slug": "office-documents",
       "category_count": 11,
-      "template_count": 18,
+      "template_count": 20,
       "categories": [
         {
           "slug": "diagrams-whiteboard",
@@ -651,11 +651,11 @@
         },
         {
           "slug": "notion",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "obsidian",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "ocr",
@@ -790,7 +790,7 @@
     {
       "slug": "sales-crm",
       "category_count": 11,
-      "template_count": 14,
+      "template_count": 15,
       "categories": [
         {
           "slug": "amazon",
@@ -834,7 +834,7 @@
         },
         {
           "slug": "shopify",
-          "template_count": 1
+          "template_count": 2
         }
       ]
     },
@@ -2547,6 +2547,32 @@
       "path": "domains/content-marketing/newsletter/newsletter-workflow.md"
     },
     {
+      "id": "lighthouse-ci-seo-regression-gate-v1",
+      "title": "Lighthouse CI SEO regression gate",
+      "domain": "content-marketing",
+      "category": "seo",
+      "tags": [
+        "lighthouse",
+        "lighthouse-ci",
+        "technical-seo",
+        "regression-gate",
+        "core-web-vitals"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw"
+      ],
+      "risk_level": "low",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-01",
+      "path": "domains/content-marketing/seo/lighthouse-ci-seo-regression-gate-v1.md"
+    },
+    {
       "id": "seo-workflow",
       "title": "SEO Audits and On-Page Optimization",
       "domain": "content-marketing",
@@ -3164,6 +3190,31 @@
       "version": "1.2.0",
       "updated": "2026-11-29",
       "path": "domains/data-analytics/ml-training/ml-training-workflow.md"
+    },
+    {
+      "id": "mlflow-run-comparison-model-promotion-review-v1",
+      "title": "MLflow run comparison and model promotion review",
+      "domain": "data-analytics",
+      "category": "ml-training",
+      "tags": [
+        "mlflow",
+        "experiment-tracking",
+        "model-registry",
+        "run-comparison",
+        "promotion-review"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "risk_level": "low",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-01",
+      "path": "domains/data-analytics/ml-training/mlflow-run-comparison-model-promotion-review-v1.md"
     },
     {
       "id": "data-python-pandas-eda",
@@ -4315,6 +4366,31 @@
       "path": "domains/finance/budget/personal-monthly-budget-variance-v1.md"
     },
     {
+      "id": "en16931-einvoice-validation-xrechnung-zugferd-v1",
+      "title": "EN 16931 e-invoice validation for XRechnung and ZUGFeRD",
+      "domain": "finance",
+      "category": "invoicing",
+      "tags": [
+        "e-invoicing",
+        "en16931",
+        "xrechnung",
+        "zugferd",
+        "invoice-validation"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-01",
+      "path": "domains/finance/invoicing/en16931-einvoice-validation-xrechnung-zugferd-v1.md"
+    },
+    {
       "id": "invoicing-workflow",
       "title": "Invoices and payment status",
       "domain": "finance",
@@ -5288,6 +5364,32 @@
       "path": "domains/it-operations-support/endpoint-mdm/osquery-endpoint-compliance-inventory-v1.md"
     },
     {
+      "id": "gam-workspace-admin-roles-2sv-audit-v1",
+      "title": "Google Workspace admin roles and 2SV audit",
+      "domain": "it-operations-support",
+      "category": "google-workspace-admin",
+      "tags": [
+        "google-workspace",
+        "gam",
+        "admin-roles",
+        "two-step-verification",
+        "access-review"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-01",
+      "path": "domains/it-operations-support/google-workspace-admin/gam-workspace-admin-roles-2sv-audit-v1.md"
+    },
+    {
       "id": "google-workspace-admin-workflow",
       "title": "Google Workspace admin",
       "domain": "it-operations-support",
@@ -5450,6 +5552,33 @@
       "version": "1.1.0",
       "updated": "2026-11-23",
       "path": "domains/it-operations-support/m365-admin/m365-admin-workflow.md"
+    },
+    {
+      "id": "m365-sharepoint-external-sharing-guest-audit-v1",
+      "title": "SharePoint and OneDrive external sharing and guest audit",
+      "domain": "it-operations-support",
+      "category": "m365-admin",
+      "tags": [
+        "microsoft-365",
+        "sharepoint",
+        "onedrive",
+        "external-sharing",
+        "guest-accounts"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-01",
+      "path": "domains/it-operations-support/m365-admin/m365-sharepoint-external-sharing-guest-audit-v1.md"
     },
     {
       "id": "email-dns-spf-dkim-dmarc-audit-v1",
@@ -6269,6 +6398,30 @@
       "path": "domains/office-documents/google-workspace-docs/google-workspace-docs-workflow.md"
     },
     {
+      "id": "notion-meeting-notes-action-items-to-task-database-v1",
+      "title": "Notion meeting notes to reviewed action items",
+      "domain": "office-documents",
+      "category": "notion",
+      "tags": [
+        "notion",
+        "meeting-notes",
+        "action-items",
+        "task-database",
+        "notion-mcp"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-01",
+      "path": "domains/office-documents/notion/notion-meeting-notes-action-items-to-task-database-v1.md"
+    },
+    {
       "id": "notion-workflow",
       "title": "Notion-pages and databases pflegen",
       "domain": "office-documents",
@@ -6288,6 +6441,33 @@
       "version": "1.1.0",
       "updated": "2026-11-23",
       "path": "domains/office-documents/notion/notion-workflow.md"
+    },
+    {
+      "id": "obsidian-vault-link-property-hygiene-audit-v1",
+      "title": "Obsidian vault link and property hygiene audit",
+      "domain": "office-documents",
+      "category": "obsidian",
+      "tags": [
+        "obsidian",
+        "vault-audit",
+        "broken-links",
+        "properties",
+        "knowledge-base"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "openclaw",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-01",
+      "path": "domains/office-documents/obsidian/obsidian-vault-link-property-hygiene-audit-v1.md"
     },
     {
       "id": "obsidian-workflow",
@@ -7668,6 +7848,32 @@
       "version": "1.1.0",
       "updated": "2026-11-23",
       "path": "domains/sales-crm/price-monitoring/price-monitoring-workflow.md"
+    },
+    {
+      "id": "shopify-theme-check-preview-release-review-v1",
+      "title": "Shopify theme check and preview release review",
+      "domain": "sales-crm",
+      "category": "shopify",
+      "tags": [
+        "shopify",
+        "theme-check",
+        "liquid",
+        "theme-push",
+        "release-review"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-01",
+      "path": "domains/sales-crm/shopify/shopify-theme-check-preview-release-review-v1.md"
     },
     {
       "id": "shopify-workflow",
