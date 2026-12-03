@@ -2,7 +2,7 @@
 
 As of: 2026-12-01 (Europe/Vienna). Each URL below was cited in at least one category file.
 
-Unique HTTP sources: **689**
+Unique HTTP sources: **742**
 
 Raw research dumps are not versioned (see `.gitignore`).
 
@@ -747,3 +747,59 @@ Important primary sources (short)
 - https://shopify.dev/docs/storefronts/themes/tools/theme-check
 - https://support.google.com/a/answer/175197
 - https://support.google.com/a/answer/9176657
+
+## Batch 25
+
+- https://api.playnite.link/docs/
+- https://arduino.github.io/arduino-cli/latest/
+- https://arduino.github.io/arduino-cli/latest/commands/arduino-cli_compile/
+- https://arduino.github.io/arduino-cli/latest/sketch-project-file/
+- https://dev.twitch.tv/docs/api/
+- https://dev.twitch.tv/docs/api/reference/
+- https://dev.twitch.tv/docs/authentication/scopes/
+- https://developer.valvesoftware.com/wiki/SteamCMD
+- https://docs.espressif.com/projects/arduino-esp32/en/latest/
+- https://docs.espressif.com/projects/arduino-esp32/en/latest/migration_guides/2.x_to_3.0.html
+- https://docs.fabricmc.net/
+- https://docs.linuxgsm.com/
+- https://docs.linuxgsm.com/commands
+- https://docs.modrinth.com/api/
+- https://docs.neoforged.net/
+- https://ellis3dp.com/Print-Tuning-Guide/
+- https://ffmpeg.org/ffmpeg.html
+- https://findahelpline.com/
+- https://github.com/GameServerManagers/LinuxGSM
+- https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher
+- https://github.com/JosefNemec/Playnite
+- https://github.com/SoftFever/OrcaSlicer
+- https://github.com/arduino/arduino-cli
+- https://github.com/derrod/legendary
+- https://github.com/neka-nat/freecad-mcp
+- https://github.com/openfoodfacts/openfoodfacts-server
+- https://github.com/packwiz/packwiz
+- https://github.com/paperless-ngx/paperless-ngx
+- https://github.com/prusa3d/PrusaSlicer
+- https://github.com/prusa3d/PrusaSlicer/wiki/Command-Line-Interface
+- https://github.com/pyvisa/pyvisa
+- https://github.com/wger-project/wger
+- https://help.prusa3d.com/
+- https://hl7.org/fhir/overview.html
+- https://linuxgsm.com/
+- https://medlineplus.gov/personalhealthrecords.html
+- https://obsidian.md/help/plugins/daily-notes
+- https://openfoodfacts.github.io/openfoodfacts-server/api/
+- https://packwiz.infra.link/
+- https://pyvisa.readthedocs.io/en/latest/
+- https://pyvisa.readthedocs.io/projects/pyvisa-py/en/latest/
+- https://trac.ffmpeg.org/wiki/Seeking
+- https://wger.de/api/v2/
+- https://wger.readthedocs.io/en/latest/
+- https://wiki.freecad.org/Expressions
+- https://wiki.freecad.org/Spreadsheet_Workbench
+- https://wiki.freecad.org/Std_Export
+- https://wiki.freecad.org/Topological_naming_problem
+- https://world.openfoodfacts.org/data
+- https://www.ivifoundation.org/specifications/
+- https://www.nimh.nih.gov/health/find-help
+- https://www.who.int/news-room/fact-sheets/detail/mental-disorders
+- https://www.who.int/news-room/fact-sheets/detail/physical-activity

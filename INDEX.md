@@ -598,14 +598,14 @@ Auto-generated. **27** domains, **199** categories, **358** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `game-libraries-workflow` | Game libraries | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `game-libraries-workflow` | Cross-store game library inventory and duplicate check | hermes, grokbot, generic-mcp-agents… | low | 2 |
 | `steam-backlog-triage-web-api-v1` | Steam library backlog triage with the Steam Web API | hermes, grokbot, claude-code… | low | 2 |
 
 ### `gaming-modding/game-modding` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `game-modding-workflow` | Game Modding | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `game-modding-workflow` | Minecraft modpack update review with packwiz and the Modrinth API | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 | `mod-packaging-compatibility-check-v1` | Game mod packaging and compatibility check | hermes, grokbot, cursor… | medium | 2 |
 
 ### `gaming-modding/game-servers` (2)
@@ -613,14 +613,14 @@ Auto-generated. **27** domains, **199** categories, **358** templates.
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `dedicated-server-admin-rcon-v1` | Dedicated game server admin (RCON and CLI) | hermes, grokbot, cursor… | high | 2 |
-| `game-servers-workflow` | Game Server | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `game-servers-workflow` | Game server update, backup, and rollback plan with LinuxGSM and SteamCMD | hermes, grokbot, generic-mcp-agents… | high | 2 |
 
 ### `gaming-modding/streaming-gaming` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `obs-stream-preflight-websocket-v1` | OBS Studio stream preflight over obs-websocket | hermes, grokbot, claude-code… | medium | 2 |
-| `streaming-gaming-workflow` | Gaming streaming | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `streaming-gaming-workflow` | Twitch VOD highlight list from stream markers with ffmpeg clip cuts | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 
 ## Domain: `hardware-embedded` (9 templates)
 
@@ -628,14 +628,14 @@ Auto-generated. **27** domains, **199** categories, **358** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `3d-printing-workflow` | 3D printing | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `3d-printing-workflow` | Filament calibration log and slicer profile change review | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 | `klipper-moonraker-print-preflight-v1` | Klipper print preflight through the Moonraker API | hermes, claude-code, codex… | high | 2 |
 
 ### `hardware-embedded/arduino-esp32` (3)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `arduino-esp32-workflow` | Arduino and ESP32 | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `arduino-esp32-workflow` | Reproducible Arduino and ESP32 sketch builds with arduino-cli build profiles | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 | `esphome-device-yaml-review-v1` | ESPHome device YAML review before flashing | hermes, grokbot, claude-code… | medium | 2 |
 | `firmware-build-flash-debug-v1` | Firmware build, flash, and serial debug loop | hermes, grokbot, cursor… | high | 2 |
 
@@ -643,14 +643,14 @@ Auto-generated. **27** domains, **199** categories, **358** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `cad-workflow` | CAD | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `cad-workflow` | FreeCAD parametric part revision with spreadsheet parameters and export check | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 | `kicad-bom-erc-drc-review-v1` | KiCad BOM, ERC, and DRC pre-fab review | hermes, grokbot, claude-code… | medium | 2 |
 
 ### `hardware-embedded/electronics-diagnostics` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `electronics-diagnostics-workflow` | Electronics diagnostics | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `electronics-diagnostics-workflow` | Bench instrument measurement log over SCPI with PyVISA | hermes, grokbot, generic-mcp-agents… | high | 2 |
 | `sigrok-cli-protocol-decode-v1` | Logic analyzer capture and protocol decode with sigrok-cli | hermes, claude-code, codex… | medium | 2 |
 
 ## Domain: `health-fitness` (7 templates)
@@ -659,27 +659,27 @@ Auto-generated. **27** domains, **199** categories, **358** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `fitness-training-workflow` | Fitness and training | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `fitness-training-workflow` | Strength training log and progression review with wger | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 | `wearable-training-plan-builder-v1` | Training plan builder from wearable exports | hermes, grokbot, generic-mcp-agents | medium | 2 |
 
 ### `health-fitness/health-data-organization` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `health-data-organization-workflow` | Organize health data | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `health-data-organization-workflow` | Personal health document archive and appointment preparation sheet | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 | `weekly-sleep-workout-review-v1` | Weekly sleep and workout review from wearable exports | hermes, grokbot, openclaw… | medium | 2 |
 
 ### `health-fitness/mental-health-organisation` (1)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `mental-health-organisation-workflow` | Mental health organization | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `mental-health-organisation-workflow` | Private mood and routine journal with a between-session summary | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 
 ### `health-fitness/nutrition` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `nutrition-workflow` | Nutrition | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `nutrition-workflow` | Food diary from barcodes with Open Food Facts lookups | hermes, grokbot, generic-mcp-agents… | low | 2 |
 | `pantry-weekly-meal-plan-usda-v1` | Pantry-based weekly meal plan with USDA nutrition lookup | hermes, grokbot, generic-mcp-agents | low | 2 |
 
 ## Domain: `hr-recruiting` (7 templates)

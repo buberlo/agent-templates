@@ -1,15 +1,3 @@
-domains/gaming-modding/game-libraries/game-libraries-workflow.md
-domains/gaming-modding/game-modding/game-modding-workflow.md
-domains/gaming-modding/game-servers/game-servers-workflow.md
-domains/gaming-modding/streaming-gaming/streaming-gaming-workflow.md
-domains/hardware-embedded/3d-printing/3d-printing-workflow.md
-domains/hardware-embedded/arduino-esp32/arduino-esp32-workflow.md
-domains/hardware-embedded/cad/cad-workflow.md
-domains/hardware-embedded/electronics-diagnostics/electronics-diagnostics-workflow.md
-domains/health-fitness/fitness-training/fitness-training-workflow.md
-domains/health-fitness/health-data-organization/health-data-organization-workflow.md
-domains/health-fitness/mental-health-organisation/mental-health-organisation-workflow.md
-domains/health-fitness/nutrition/nutrition-workflow.md
 domains/hr-recruiting/cv-screening/cv-screening-workflow.md
 domains/hr-recruiting/job-applications/job-applications-workflow.md
 domains/hr-recruiting/job-postings/job-postings-workflow.md
