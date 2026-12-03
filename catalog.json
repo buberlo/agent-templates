@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:00:00Z",
+  "generated_at": "2026-12-03T00:00:00Z",
   "domains": [
     {
       "slug": "agent-platforms",
@@ -4533,13 +4533,18 @@
     },
     {
       "id": "game-libraries-workflow",
-      "title": "Game libraries",
+      "title": "Cross-store game library inventory and duplicate check",
       "domain": "gaming-modding",
       "category": "game-libraries",
       "tags": [
-        "spielbibliotheken",
-        "gaming-modding",
-        "mcp"
+        "game-library",
+        "inventory",
+        "duplicates",
+        "epic-games",
+        "playnite",
+        "heroic-games",
+        "legendary",
+        "title-normalization"
       ],
       "target_agents": [
         "hermes",
@@ -4549,8 +4554,8 @@
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-12-03",
       "path": "domains/gaming-modding/game-libraries/game-libraries-workflow.md"
     },
     {
@@ -4583,13 +4588,17 @@
     },
     {
       "id": "game-modding-workflow",
-      "title": "Game Modding",
+      "title": "Minecraft modpack update review with packwiz and the Modrinth API",
       "domain": "gaming-modding",
       "category": "game-modding",
       "tags": [
-        "game",
-        "gaming-modding",
-        "mcp"
+        "packwiz",
+        "minecraft",
+        "modrinth",
+        "fabric",
+        "neoforge",
+        "modpack",
+        "update-review"
       ],
       "target_agents": [
         "hermes",
@@ -4597,10 +4606,10 @@
         "generic-mcp-agents",
         "generic"
       ],
-      "risk_level": "low",
+      "risk_level": "medium",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-12-03",
       "path": "domains/gaming-modding/game-modding/game-modding-workflow.md"
     },
     {
@@ -4649,13 +4658,17 @@
     },
     {
       "id": "game-servers-workflow",
-      "title": "Game Server",
+      "title": "Game server update, backup, and rollback plan with LinuxGSM and SteamCMD",
       "domain": "gaming-modding",
       "category": "game-servers",
       "tags": [
-        "game",
-        "gaming-modding",
-        "mcp"
+        "linuxgsm",
+        "steamcmd",
+        "game-server",
+        "update",
+        "backup",
+        "rollback",
+        "maintenance"
       ],
       "target_agents": [
         "hermes",
@@ -4663,10 +4676,10 @@
         "generic-mcp-agents",
         "generic"
       ],
-      "risk_level": "low",
+      "risk_level": "high",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-12-03",
       "path": "domains/gaming-modding/game-servers/game-servers-workflow.md"
     },
     {
@@ -4698,13 +4711,17 @@
     },
     {
       "id": "streaming-gaming-workflow",
-      "title": "Gaming streaming",
+      "title": "Twitch VOD highlight list from stream markers with ffmpeg clip cuts",
       "domain": "gaming-modding",
       "category": "streaming-gaming",
       "tags": [
-        "streaming",
-        "gaming-modding",
-        "mcp"
+        "twitch",
+        "helix",
+        "vod",
+        "stream-markers",
+        "ffmpeg",
+        "highlights",
+        "clip-planning"
       ],
       "target_agents": [
         "hermes",
@@ -4712,20 +4729,24 @@
         "generic-mcp-agents",
         "generic"
       ],
-      "risk_level": "low",
+      "risk_level": "medium",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-12-03",
       "path": "domains/gaming-modding/streaming-gaming/streaming-gaming-workflow.md"
     },
     {
       "id": "3d-printing-workflow",
-      "title": "3D printing",
+      "title": "Filament calibration log and slicer profile change review",
       "domain": "hardware-embedded",
       "category": "3d-printing",
       "tags": [
-        "dreid",
-        "hardware-embedded"
+        "3d-printing",
+        "filament",
+        "calibration",
+        "prusaslicer",
+        "orcaslicer",
+        "slicer-profile"
       ],
       "target_agents": [
         "hermes",
@@ -4733,10 +4754,10 @@
         "generic-mcp-agents",
         "generic"
       ],
-      "risk_level": "low",
+      "risk_level": "medium",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-12-03",
       "path": "domains/hardware-embedded/3d-printing/3d-printing-workflow.md"
     },
     {
@@ -4768,12 +4789,16 @@
     },
     {
       "id": "arduino-esp32-workflow",
-      "title": "Arduino and ESP32",
+      "title": "Reproducible Arduino and ESP32 sketch builds with arduino-cli build profiles",
       "domain": "hardware-embedded",
       "category": "arduino-esp32",
       "tags": [
+        "arduino-cli",
+        "esp32",
         "arduino",
-        "hardware-embedded"
+        "sketch-yaml",
+        "build-profiles",
+        "reproducible-builds"
       ],
       "target_agents": [
         "hermes",
@@ -4781,10 +4806,10 @@
         "generic-mcp-agents",
         "generic"
       ],
-      "risk_level": "low",
+      "risk_level": "medium",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-12-03",
       "path": "domains/hardware-embedded/arduino-esp32/arduino-esp32-workflow.md"
     },
     {
@@ -4838,12 +4863,16 @@
     },
     {
       "id": "cad-workflow",
-      "title": "CAD",
+      "title": "FreeCAD parametric part revision with spreadsheet parameters and export check",
       "domain": "hardware-embedded",
       "category": "cad",
       "tags": [
-        "cad",
-        "hardware-embedded"
+        "freecad",
+        "parametric-cad",
+        "spreadsheet",
+        "expressions",
+        "step-export",
+        "revision-control"
       ],
       "target_agents": [
         "hermes",
@@ -4851,10 +4880,10 @@
         "generic-mcp-agents",
         "generic"
       ],
-      "risk_level": "low",
+      "risk_level": "medium",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-12-03",
       "path": "domains/hardware-embedded/cad/cad-workflow.md"
     },
     {
@@ -4886,12 +4915,17 @@
     },
     {
       "id": "electronics-diagnostics-workflow",
-      "title": "Electronics diagnostics",
+      "title": "Bench instrument measurement log over SCPI with PyVISA",
       "domain": "hardware-embedded",
       "category": "electronics-diagnostics",
       "tags": [
-        "elektronik",
-        "hardware-embedded"
+        "pyvisa",
+        "scpi",
+        "bench-instruments",
+        "measurement-log",
+        "fault-isolation",
+        "dmm",
+        "oscilloscope"
       ],
       "target_agents": [
         "hermes",
@@ -4899,10 +4933,10 @@
         "generic-mcp-agents",
         "generic"
       ],
-      "risk_level": "low",
+      "risk_level": "high",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-12-03",
       "path": "domains/hardware-embedded/electronics-diagnostics/electronics-diagnostics-workflow.md"
     },
     {
@@ -4935,13 +4969,16 @@
     },
     {
       "id": "fitness-training-workflow",
-      "title": "Fitness and training",
+      "title": "Strength training log and progression review with wger",
       "domain": "health-fitness",
       "category": "fitness-training",
       "tags": [
-        "fitness",
-        "health-fitness",
-        "mcp"
+        "wger",
+        "strength-training",
+        "training-log",
+        "progression",
+        "volume",
+        "workout-review"
       ],
       "target_agents": [
         "hermes",
@@ -4949,10 +4986,10 @@
         "generic-mcp-agents",
         "generic"
       ],
-      "risk_level": "low",
+      "risk_level": "medium",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-12-03",
       "path": "domains/health-fitness/fitness-training/fitness-training-workflow.md"
     },
     {
@@ -4978,13 +5015,15 @@
     },
     {
       "id": "health-data-organization-workflow",
-      "title": "Organize health data",
+      "title": "Personal health document archive and appointment preparation sheet",
       "domain": "health-fitness",
       "category": "health-data-organization",
       "tags": [
-        "health-data",
-        "health-fitness",
-        "mcp"
+        "health-records",
+        "document-organization",
+        "paperless-ngx",
+        "appointment-prep",
+        "personal-archive"
       ],
       "target_agents": [
         "hermes",
@@ -4992,10 +5031,10 @@
         "generic-mcp-agents",
         "generic"
       ],
-      "risk_level": "low",
+      "risk_level": "medium",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-12-03",
       "path": "domains/health-fitness/health-data-organization/health-data-organization-workflow.md"
     },
     {
@@ -5025,13 +5064,16 @@
     },
     {
       "id": "mental-health-organisation-workflow",
-      "title": "Mental health organization",
+      "title": "Private mood and routine journal with a between-session summary",
       "domain": "health-fitness",
       "category": "mental-health-organisation",
       "tags": [
-        "mental",
-        "health-fitness",
-        "mcp"
+        "journaling",
+        "mood-tracking",
+        "daily-notes",
+        "obsidian",
+        "between-session-summary",
+        "privacy"
       ],
       "target_agents": [
         "hermes",
@@ -5039,21 +5081,24 @@
         "generic-mcp-agents",
         "generic"
       ],
-      "risk_level": "low",
+      "risk_level": "medium",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-12-03",
       "path": "domains/health-fitness/mental-health-organisation/mental-health-organisation-workflow.md"
     },
     {
       "id": "nutrition-workflow",
-      "title": "Nutrition",
+      "title": "Food diary from barcodes with Open Food Facts lookups",
       "domain": "health-fitness",
       "category": "nutrition",
       "tags": [
-        "nutrition",
-        "health-fitness",
-        "mcp"
+        "open-food-facts",
+        "food-diary",
+        "barcode",
+        "macronutrients",
+        "allergen-labels",
+        "data-quality"
       ],
       "target_agents": [
         "hermes",
@@ -5063,8 +5108,8 @@
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-12-03",
       "path": "domains/health-fitness/nutrition/nutrition-workflow.md"
     },
     {

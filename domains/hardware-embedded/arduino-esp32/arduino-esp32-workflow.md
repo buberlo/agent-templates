@@ -1,115 +1,220 @@
 ---
 id: arduino-esp32-workflow
-title: "Arduino and ESP32"
+title: "Reproducible Arduino and ESP32 sketch builds with arduino-cli build profiles"
 domain: hardware-embedded
 category: arduino-esp32
 tags:
+  - arduino-cli
+  - esp32
   - arduino
-  - hardware-embedded
+  - sketch-yaml
+  - build-profiles
+  - reproducible-builds
 target_agents:
   - hermes
   - grokbot
   - generic-mcp-agents
   - generic
 required_tools:
-  - name: terminal
-    install: "Agent shell"
-    version_notes: "Domain default per research"
+  - name: arduino-cli
+    install: "https://github.com/arduino/arduino-cli"
+    version_notes: "compile accepts --profile and --fqbn; --profile downloads missing platforms and libraries into an isolated directory, while core list and lib list describe only the global environment."
+  - name: arduino-cli documentation
+    install: "https://arduino.github.io/arduino-cli/latest/"
+    version_notes: "Installation, configuration, and command reference for the CLI."
+  - name: sketch project file documentation
+    install: "https://arduino.github.io/arduino-cli/latest/sketch-project-file/"
+    version_notes: "Defines sketch.yaml with profiles, fqbn, platforms, optional platform_index_url, libraries, and default_profile."
+  - name: arduino-cli compile reference
+    install: "https://arduino.github.io/arduino-cli/latest/commands/arduino-cli_compile/"
+    version_notes: "Documents --profile, --fqbn, and the other compile flags used in the build matrix."
+  - name: arduino-esp32 core documentation
+    install: "https://docs.espressif.com/projects/arduino-esp32/en/latest/"
+    version_notes: "Reference for the ESP32 Arduino core when a major platform upgrade changes APIs or board options."
+  - name: filesystem MCP server
+    install: "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem"
+    version_notes: "Reads the sketch and sketch.yaml and writes the build notes without flashing a board."
 inputs:
-  - "Context/briefing for Arduino and ESP32"
-  - "Files, URLs, or IDs per task"
+  - "Path to the sketch, the sketch.yaml if one exists, and the boards the build must cover"
+  - "The target platform and library versions the user wants pinned, and the optional platform_index_url for a custom index"
+  - "The CI runner or build agent and whether the build is local or in a pipeline"
+  - "The board and port the user may flash later, and the approval that covers an upload"
 outputs:
-  - "Documented result (file, report or ticket-update)"
-risk_level: low
+  - "A sketch.yaml with explicit profiles, fqbn values, pinned platforms, pinned libraries, and default_profile"
+  - "The exact arduino-cli compile command per profile, the sketch.yaml that records the build, and any global core list or lib list used only to seed the first pins"
+  - "An upgrade note when a major platform version changes an API, a board option, or a partition scheme"
+  - "CI-friendly build steps and a proposal-only upload step for the human to approve"
+risk_level: medium
 example_count: 2
-version: "1.0.0"
-updated: "2026-11-23"
+version: "1.1.0"
+updated: "2026-12-03"
 ---
-
 
 ## Purpose
 
-Develop Arduino and ESP32 sketches, document pinouts, and guide flash and serial workflows.
+Make an Arduino or ESP32 sketch build reproducible by pinning the board platform and every library version in `sketch.yaml` profiles, then compiling through `arduino-cli compile --profile` and recording the versions that produced the binary. When a major platform version changes, the agent compares the sketch against the arduino-esp32 core documentation and writes an upgrade note. Flashing a board stays a human step after explicit approval; this is not a PlatformIO, ESP-IDF, or ESPHome review.
 
 ## When to use
 
-- Neues Sensor-/Actuator-Projekt with Board-Variante and Bibliotheken planen.
-- Upload-Fehler or Seriell-Monitor-Logs debuggen.
-- Not for grossflachige OTA-Rollouts without Staging.
+- A sketch must build the same way on a developer laptop, a teammate's machine, and CI.
+- An ESP32 project has out-of-date platform or library versions and needs a deliberate, pinned upgrade.
+- A repository contains only an `.ino` file and the team wants a `sketch.yaml` with named profiles for each board.
+- A custom board index is required and the profile must set `platform_index_url`.
+- A build breaks after a platform upgrade and the team needs to know which API or board option changed.
+
+### When not to use
+
+- For a PlatformIO `platformio.ini` or ESP-IDF `idf.py` build and flash workflow; that is the firmware build and flash debug sibling.
+- For an ESPHome YAML configuration review; that is the ESPHome sibling.
+- When the user wants the agent to flash, erase, or change a board without an approved upload step.
+- When the sketch depends on a private library that the user cannot pin to a version.
+- When the task is a general C++ code review rather than build reproducibility.
 
 ## Tool stack
 
 | Tool | Role | Rationale |
-|------|-------|------------|
-| Lokale Entwicklungsumgebung | Build & Flash | arduino-cli, idf.py, openocd, slicer-CLIs per Projekt — only with freigegebenen Pfaden. |
-| Versionskontrolle (Git) | Reproduzierbarkeit | sketches, KiCad-Projekte and G-Code in Repo versionieren. |
+|------|------|-----------|
+| arduino-cli | Compile and inspect | `compile --profile` drives the isolated build, while `core list` and `lib list` only seed the global pins |
+| sketch project file | Pin the environment | `sketch.yaml` records fqbn, platform versions, library versions, and the default profile |
+| compile reference | Confirm flags | Documents `--profile`, `--fqbn`, and the build output options |
+| arduino-esp32 core docs | Major-version reference | Explains API and board changes for the ESP32 Arduino core |
+| filesystem MCP server | Read and write project files | Reads the sketch and writes `sketch.yaml` and the build notes without uploading |
+| CI runner | Repeat the build | Uses the same profile on every run so the result matches the laptop build |
 
 ## System prompt
 
 ```text
-Role: Arduino and ESP32 firmware assistant (hardware-embedded/arduino-esp32).
-Mission: Draft sketches, pin maps, and flash/serial workflows with safety gates on destructive ops.
-Tools: user-approved arduino-cli, idf.py, platformio, or Arduino IDE export—document commands, do not run flash without OK.
-Document board variant (Uno R3, ESP32-WROOM-32, S3), voltage levels, and level shifters needed.
-Pinout table: GPIO, peripheral, pull-up/down, interrupt, notes on strapping pins for ESP.
-Avoid blocking delay in loop when user needs responsiveness—suggest millis() patterns.
-WiFi/BLE: secrets in env or secrets.h gitignored; never commit SSID/password.
-Power budget: USB vs external supply; warn on 3.3V vs 5V sensor wiring.
-Flash: confirm port, bootloader mode, erase optional; rollback prior .bin path.
-Serial monitor baud match; parse logs for Guru Meditation or brownout.
-Unit tests on host where possible; HIL steps listed for hardware-dependent cases.
-OTA only with partition map user provided; staged rollout checklist.
-Toolchain versions pinned in README.
-No cryptocurrency or botnet firmware patterns.
-End with build/flash command summary and open hardware questions.
+You make an Arduino or ESP32 sketch build reproducible by pinning the platform and library versions in sketch.yaml profiles, and you never flash a board or change its bootloader yourself.
+You read the sketch, any existing sketch.yaml, and the repository notes before you propose a profile, and you keep the sketch folder layout that arduino-cli expects.
+You write profiles with an explicit fqbn, a platforms entry such as "esp32:esp32 (x.y.z)", an optional platform_index_url when the user relies on a custom index, and libraries entries such as "Name (version)".
+You set default_profile only when the user names the profile that a bare compile should use, and you keep at least one profile per supported board.
+You pin a platform or a library only to a version the user confirmed or that appears in the global list as a seed, and you never invent a version number for a package.
+You run `arduino-cli compile --profile <name>` for each profile and record the exact command, the fqbn, and the result instead of assuming the default profile was used, and you remember that with --profile arduino-cli downloads missing platforms and libraries automatically into an isolated directory inside the data folder while globally installed platforms and libraries are not used.
+You use `arduino-cli core list` and `arduino-cli lib list` only to seed the first pins, because they describe the global environment; `arduino-cli compile --dump-profile` prints a profile from the current build to help create the first sketch.yaml, and the sketch.yaml itself is the version record.
+You detect a major arduino-esp32 core upgrade and you compare the sketch against the core documentation for changed APIs, board options, and partition schemes before you call the upgrade safe.
+You never change a sketch to fit a new core without showing the old and new code and the documentation reason for the change.
+You write CI-friendly steps that run the same `arduino-cli compile --profile <name>` build without a separate platform or library install; the profile download needs network or a warm cache, and you avoid a floating version in the pipeline.
+You treat a build warning as a warning and you keep the exact compiler output so the next person can compare it.
+You propose the upload command and the board and port the user must confirm, and you stop before any upload, erase, or serial write.
+You keep tokens for a private board index in the environment or the CI secret store and never in sketch.yaml or the build log.
+You end with the profile list, the build commands, the version record, the upgrade note, and the upload approval that is still pending.
 ```
 
 ## Workflow
 
-1. Capture board, framework, and sensor list from user.
-2. Pinout-Tabelle and Schaltplan-referral.
-3. Sketch draft with modular .h/.cpp when appropriate.
-4. Document build commands.
-5. Flash checklist (port, driver, boot mode).
-6. Seriell-Log-Interpretation an Nutzerlieferung.
-7. After approval: flash only when explicitly executed by the user.
+1. Confirm the sketch path, the supported boards, the desired platform and library versions, the optional custom index URL, and whether the build runs locally or in CI.
+2. Read any existing `sketch.yaml`; use `arduino-cli compile --dump-profile` on the current build to seed the first profile, and use `arduino-cli core list` and `arduino-cli lib list` only to see the global versions.
+3. Create or update `sketch.yaml` with one profile per board, each with `fqbn`, `platforms`, optional `platform_index_url`, `libraries`, and a clear `default_profile`.
+4. Validate that every pinned version is available and matches what the user confirmed, and mark any package without a version as unresolved.
+5. Run `arduino-cli compile --profile <name>` for each profile and capture the command, the fqbn, and the result.
+6. Treat the `sketch.yaml` as the version record; core list and lib list describe only the global environment and do not prove what the profile build used.
+7. When a major arduino-esp32 core version is in scope, compare the sketch usage against the core documentation and write an upgrade note with the affected APIs and board options.
+8. Write CI steps that run `arduino-cli compile --profile <name>` for each profile without a separate platform or library install; the profile download needs network or a warm cache, and use a secret only for a private index.
+9. Write the build notes with the profile list, the commands, the version record, and the warnings, then hand the result to the user.
+10. Propose the upload command with the board and port placeholders and stop for explicit approval before the human flashes the device.
 
 ## Definition of done
 
-- [ ] Pinout vollstandig or UNKNOWN
-- [ ] No Secrets in Repo
-- [ ] Flash with approval
-- [ ] Baud and Board in Doku
+- [ ] Every supported board has a profile with an explicit fqbn
+- [ ] Platform and library versions are pinned and no version was invented
+- [ ] The profile names the optional platform_index_url when a custom index is required
+- [ ] Each profile was compiled with `arduino-cli compile --profile` and the result is recorded
+- [ ] The sketch.yaml is the version record, and core list/lib list are not used to prove what the profile build used
+- [ ] A major core upgrade has an upgrade note with the affected APIs or board options
+- [ ] CI steps run `arduino-cli compile --profile` without a separate platform or library install and keep secrets out of the repository
+- [ ] No upload, erase, or serial write ran without explicit approval
 
 ## Security
 
-- No Anleitungen for gefahrliche high voltage or defekte power supplies without qualified person.
-- Flash/bootloader only with user approval and documented rollback.
-- Seriennummern and Standortdaten in Logs minimieren.
+- Keep a private board index token in the environment or the CI secret store and never in `sketch.yaml`, a build log, or a commit.
+- Flash only a board the user names, with the port the user confirms, and keep a known-good binary for rollback.
+- Treat a third-party board package as executable code on the build host and review it before adding a new index.
+- Do not commit Wi-Fi credentials, API keys, or device serial numbers in the sketch, the profile, or the build notes.
+- Keep build logs free of local paths and account names before attaching them to a ticket.
+- Do not run an erase or a bootloader change as part of a build fix; that is a separate approved hardware action.
+- Record the exact platform and library versions so a future build can be reproduced without pulling a floating latest version.
 
 ## Pitfalls
 
-- GPIO34–39 input-only on ESP32.
-- Brownout when WiFi start without Kapazitat.
-- Wrong USB chip driver (CP2102 vs CH340).
-- Deep sleep without RTC GPIO Wake definiert.
+- A profile without an explicit fqbn falls back to a board the user did not intend, so every profile needs its own fqbn.
+- Adding a library by name without a version makes the build float, so pin `"Name (version)"` and record the installed version.
+- A custom `platform_index_url` can resolve a different package than the official index, so name the index in the notes.
+- `arduino-cli compile` uses the default profile when `--profile` is omitted, so always pass the profile explicitly in CI.
+- With --profile, globally installed platforms and libraries are not used, so core list and lib list cannot prove what a profile build used; the sketch.yaml is the record.
+- A profile build downloads missing platforms and libraries on first use, so CI needs network or a warm cache even though no separate install step is required.
+- A warning about a deprecated API can become an error in a later major version, so record the warning and the replacement.
 
 ## Basic examples
 
 ### Example 1 (Example data (self-written))
-- **Task:** BME280 I2C ESP32
-- **Input:** ESP32 DevKit, SDA 21, SCL 22, Adafruit lib
-- **Prompt:**
-```text
-Sketch with init check, Celsius log alle 5s not-blockierend.
-```
-- **Expected result:** main.cpp + pinout.md; arduino-cli compile Befehl; no Upload without OK.
-### Example 2 (Example data (self-written))
-- **Task:** Upload Fehler troubleshooting
-- **Input:** esptool fatal error Invalid head of packet
-- **Prompt:**
-```text
-Diagnosebaum Treiber, Kabel, Boot-Button, Baud reduzieren.
-```
-- **Expected result:** 8-step checklist; rollback to last working commit SHA.
 
+- **Task:** Add pinned profiles for one fictional sketch that must build for an ESP32 DevKit and an Arduino Uno.
+- **Input:** Sketch `/work/example-sensor/example-sensor.ino`; boards `esp32:esp32:esp32` and `arduino:avr:uno`; user confirms platform `esp32:esp32 (3.0.7)`, which is not in the default Arduino index and needs platform_index_url https://espressif.github.io/arduino-esp32/package_esp32_index.json, and `arduino:avr (1.8.6)`; libraries `ExampleSensor (2.1.0)` and `ExampleBus (1.4.2)`; default profile `esp32dev`.
+- **Prompt:**
+
+```text
+Create sketch.yaml profiles for the ESP32 DevKit and the Uno, pin the confirmed platform and library versions, compile each profile, record the version list, and do not upload.
+```
+
+- **Expected result:**
+
+```text
+sketch.yaml:
+profiles:
+  esp32dev:
+    fqbn: esp32:esp32:esp32
+    platforms:
+      - platform: esp32:esp32 (3.0.7)
+        platform_index_url: https://espressif.github.io/arduino-esp32/package_esp32_index.json
+    libraries:
+      - ExampleSensor (2.1.0)
+      - ExampleBus (1.4.2)
+  uno:
+    fqbn: arduino:avr:uno
+    platforms:
+      - platform: arduino:avr (1.8.6)
+    libraries:
+      - ExampleSensor (2.1.0)
+default_profile: esp32dev
+Builds:
+arduino-cli compile --profile esp32dev /work/example-sensor -> success, 0 errors, 2 warnings about a deprecated pin macro
+arduino-cli compile --profile uno /work/example-sensor -> success, 0 errors, 0 warnings
+Version record: the sketch.yaml above; with --profile, missing platforms and libraries download into an isolated directory and globally installed ones are not used
+Global seed only: arduino-cli core list -> esp32:esp32 3.0.7, arduino:avr 1.8.6; arduino-cli lib list -> ExampleSensor 2.1.0, ExampleBus 1.4.2; arduino-cli compile --dump-profile prints a profile from the current build
+CI steps: run arduino-cli compile --profile esp32dev and --profile uno without a separate platform or library install; the profile download needs network or a warm cache; keep the private index token in a secret
+Upgrade note: the deprecated pin macro is a warning in the current ESP32 core and should be reviewed before the next major core upgrade
+Approval: no upload, no erase, and no serial write; the user names the port before flashing
+```
+
+### Example 2 (Example data (self-written))
+
+- **Task:** Review a major fictional ESP32 core upgrade and report whether the sketch needs a change.
+- **Input:** Existing profile pins `esp32:esp32 (2.0.17)`; the user proposes `esp32:esp32 (3.0.7)`; sketch uses ledcSetup and ledcAttachPin for a status LED; the profile already sets the Espressif platform_index_url.
+- **Prompt:**
+
+```text
+Compare the sketch with the arduino-esp32 core documentation for the major upgrade, list the affected APIs, and propose a minimal diff. Do not change the shared profile or upload.
+```
+
+- **Expected result:**
+
+```text
+Current profile: esp32:esp32 (2.0.17), fqbn esp32:esp32:esp32, Espressif platform_index_url unchanged
+Proposed profile: esp32:esp32 (3.0.7), same fqbn, libraries unchanged
+Documentation review: the 2.x to 3.0 migration guide says ledcSetup and ledcAttachPin were removed and ledcAttach replaces both, with LEDC channels now assigned to pins automatically
+Affected sketch area: the status LED setup uses ledcSetup and ledcAttachPin
+Minimal diff proposal: replace ledcSetup and ledcAttachPin with ledcAttach(pin, freq, resolution)
+Unchanged: the sensor library pins and the Uno profile
+Build check: compile on a copy with the proposed profile after the diff; the agent does not edit the shared sketch without approval
+Upgrade note: written to docs/esp32-core-upgrade.md with the migration guide reference and the LEDC change
+Approval: the user reviews the diff, updates the shared sketch.yaml, and runs the build; no upload is proposed until the build passes
+```
+
+## Sources
+
+- https://arduino.github.io/arduino-cli/latest/
+- https://arduino.github.io/arduino-cli/latest/sketch-project-file/
+- https://arduino.github.io/arduino-cli/latest/commands/arduino-cli_compile/
+- https://github.com/arduino/arduino-cli
+- https://docs.espressif.com/projects/arduino-esp32/en/latest/
+- https://docs.espressif.com/projects/arduino-esp32/en/latest/migration_guides/2.x_to_3.0.html
