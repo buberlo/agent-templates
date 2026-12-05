@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T00:00:00Z",
+  "generated_at": "2026-12-05T00:00:00Z",
   "domains": [
     {
       "slug": "agent-platforms",
@@ -82,7 +82,7 @@
     {
       "slug": "automation",
       "category_count": 8,
-      "template_count": 14,
+      "template_count": 15,
       "categories": [
         {
           "slug": "browser-automation",
@@ -94,7 +94,7 @@
         },
         {
           "slug": "desktop-automation",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "iot",
@@ -152,7 +152,7 @@
     {
       "slug": "content-marketing",
       "category_count": 17,
-      "template_count": 19,
+      "template_count": 20,
       "categories": [
         {
           "slug": "ads-performance",
@@ -180,7 +180,7 @@
         },
         {
           "slug": "newsletter",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "seo",
@@ -254,11 +254,11 @@
     {
       "slug": "data-analytics",
       "category_count": 8,
-      "template_count": 14,
+      "template_count": 15,
       "categories": [
         {
           "slug": "bi-dashboards",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "data-cleaning",
@@ -506,11 +506,11 @@
     {
       "slug": "it-operations-support",
       "category_count": 10,
-      "template_count": 17,
+      "template_count": 18,
       "categories": [
         {
           "slug": "active-directory-entra",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "backup-restore",
@@ -572,7 +572,7 @@
     {
       "slug": "media",
       "category_count": 12,
-      "template_count": 19,
+      "template_count": 21,
       "categories": [
         {
           "slug": "3d-modeling",
@@ -592,7 +592,7 @@
         },
         {
           "slug": "music",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "photo-imaging",
@@ -620,7 +620,7 @@
         },
         {
           "slug": "youtube-content",
-          "template_count": 1
+          "template_count": 2
         }
       ]
     },
@@ -751,7 +751,7 @@
     {
       "slug": "research-knowledge",
       "category_count": 8,
-      "template_count": 15,
+      "template_count": 16,
       "categories": [
         {
           "slug": "academic",
@@ -767,7 +767,7 @@
         },
         {
           "slug": "news-monitoring",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "patents",
@@ -790,7 +790,7 @@
     {
       "slug": "sales-crm",
       "category_count": 11,
-      "template_count": 15,
+      "template_count": 16,
       "categories": [
         {
           "slug": "amazon",
@@ -806,7 +806,7 @@
         },
         {
           "slug": "etsy",
-          "template_count": 1
+          "template_count": 2
         },
         {
           "slug": "kdp",
@@ -1932,6 +1932,33 @@
       "path": "domains/automation/desktop-automation/desktop-automation-workflow.md"
     },
     {
+      "id": "windows-mcp-desktop-task-allowlisted-tools-v1",
+      "title": "Bounded Windows desktop task with allowlisted Windows-MCP tools",
+      "domain": "automation",
+      "category": "desktop-automation",
+      "tags": [
+        "windows-mcp",
+        "desktop-automation",
+        "computer-use",
+        "tool-allowlist",
+        "human-takeover"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "openclaw",
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "high",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-05",
+      "path": "domains/automation/desktop-automation/windows-mcp-desktop-task-allowlisted-tools-v1.md"
+    },
+    {
       "id": "iot-workflow",
       "title": "MQTT and IoT integration",
       "domain": "automation",
@@ -2522,6 +2549,33 @@
       "path": "domains/content-marketing/landing-pages/landing-pages-workflow.md"
     },
     {
+      "id": "listmonk-campaign-preflight-test-send-v1",
+      "title": "listmonk newsletter campaign preflight and internal test send",
+      "domain": "content-marketing",
+      "category": "newsletter",
+      "tags": [
+        "listmonk",
+        "newsletter",
+        "preflight",
+        "test-send",
+        "campaigns"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "openclaw",
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "high",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-05",
+      "path": "domains/content-marketing/newsletter/listmonk-campaign-preflight-test-send-v1.md"
+    },
+    {
       "id": "newsletter-workflow",
       "title": "Newsletter Drafting and Compliance",
       "domain": "content-marketing",
@@ -3014,6 +3068,33 @@
       "version": "1.2.0",
       "updated": "2026-11-29",
       "path": "domains/data-analytics/bi-dashboards/bi-dashboards-workflow.md"
+    },
+    {
+      "id": "metabase-dashboard-metric-consistency-review-v1",
+      "title": "Metabase dashboard metric consistency review",
+      "domain": "data-analytics",
+      "category": "bi-dashboards",
+      "tags": [
+        "metabase",
+        "dashboards",
+        "metrics",
+        "mcp",
+        "consistency"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "openclaw",
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-05",
+      "path": "domains/data-analytics/bi-dashboards/metabase-dashboard-metric-consistency-review-v1.md"
     },
     {
       "id": "data-cleaning-workflow",
@@ -5312,6 +5393,31 @@
       "path": "domains/it-operations-support/active-directory-entra/active-directory-entra-workflow.md"
     },
     {
+      "id": "maester-entra-security-baseline-report-triage-v1",
+      "title": "Maester Entra security baseline report and remediation triage",
+      "domain": "it-operations-support",
+      "category": "active-directory-entra",
+      "tags": [
+        "maester",
+        "entra",
+        "security-baseline",
+        "conditional-access",
+        "triage"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-05",
+      "path": "domains/it-operations-support/active-directory-entra/maester-entra-security-baseline-report-triage-v1.md"
+    },
+    {
       "id": "backup-restore-workflow",
       "title": "Backup and restore",
       "domain": "it-operations-support",
@@ -5995,6 +6101,31 @@
       "path": "domains/media/image-generation/image-generation-mcp-focus.md"
     },
     {
+      "id": "beets-library-import-tag-audit-v1",
+      "title": "beets music library import and tag audit",
+      "domain": "media",
+      "category": "music",
+      "tags": [
+        "beets",
+        "music-library",
+        "import",
+        "duplicates",
+        "metadata"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "openclaw",
+        "claude-code",
+        "codex"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-05",
+      "path": "domains/media/music/beets-library-import-tag-audit-v1.md"
+    },
+    {
       "id": "music-workflow",
       "title": "Songwriting and AI-Musik-Prompts",
       "domain": "media",
@@ -6262,6 +6393,31 @@
       "version": "1.1.0",
       "updated": "2026-11-23",
       "path": "domains/media/youtube-content/youtube-content-workflow.md"
+    },
+    {
+      "id": "youtube-video-metadata-chapter-audit-v1",
+      "title": "YouTube video metadata and chapter audit",
+      "domain": "media",
+      "category": "youtube-content",
+      "tags": [
+        "youtube",
+        "metadata",
+        "chapters",
+        "data-api",
+        "audit"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "openclaw",
+        "claude-code",
+        "codex"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-05",
+      "path": "domains/media/youtube-content/youtube-video-metadata-chapter-audit-v1.md"
     },
     {
       "id": "diagrams-whiteboard-workflow",
@@ -7399,6 +7555,31 @@
       "path": "domains/research-knowledge/library-zotero/zotero-duplicate-merge-citekey-cleanup-v1.md"
     },
     {
+      "id": "miniflux-feed-health-unread-digest-v1",
+      "title": "Miniflux daily topic digest with feed health report",
+      "domain": "research-knowledge",
+      "category": "news-monitoring",
+      "tags": [
+        "miniflux",
+        "rss",
+        "digest",
+        "feed-health",
+        "api"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "openclaw",
+        "claude-code",
+        "codex"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-05",
+      "path": "domains/research-knowledge/news-monitoring/miniflux-feed-health-unread-digest-v1.md"
+    },
+    {
       "id": "news-monitoring-workflow",
       "title": "News Monitoring and Alerts",
       "domain": "research-knowledge",
@@ -7694,6 +7875,33 @@
       "version": "1.1.0",
       "updated": "2026-11-23",
       "path": "domains/sales-crm/e-commerce/e-commerce-workflow.md"
+    },
+    {
+      "id": "etsy-shop-listing-quality-audit-v1",
+      "title": "Etsy shop listing title, tag, and attribute quality audit",
+      "domain": "sales-crm",
+      "category": "etsy",
+      "tags": [
+        "etsy",
+        "listings",
+        "oauth",
+        "audit",
+        "metadata"
+      ],
+      "target_agents": [
+        "hermes",
+        "grokbot",
+        "openclaw",
+        "claude-code",
+        "codex",
+        "cursor",
+        "generic-mcp-agents"
+      ],
+      "risk_level": "medium",
+      "example_count": 2,
+      "version": "1.0.0",
+      "updated": "2026-12-05",
+      "path": "domains/sales-crm/etsy/etsy-shop-listing-quality-audit-v1.md"
     },
     {
       "id": "etsy-workflow",

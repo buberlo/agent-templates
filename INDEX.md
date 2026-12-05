@@ -1,6 +1,6 @@
 # Template index
 
-Auto-generated. **27** domains, **199** categories, **358** templates.
+Auto-generated. **27** domains, **199** categories, **366** templates.
 
 ## Domain: `agent-platforms` (17 templates)
 
@@ -122,7 +122,7 @@ Auto-generated. **27** domains, **199** categories, **358** templates.
 | `agent-skill-md-spec-review-v1` | Agent Skills SKILL.md specification review with a corrected file | hermes, grokbot, claude-code… | low | 2 |
 | `skills-authoring-workflow` | Skills authoring | hermes, grokbot, cursor… | low | 2 |
 
-## Domain: `automation` (14 templates)
+## Domain: `automation` (15 templates)
 
 ### `automation/browser-automation` (2)
 
@@ -138,11 +138,12 @@ Auto-generated. **27** domains, **199** categories, **358** templates.
 | `cron-routines-workflow` | Cron and scheduled routines | hermes, cursor, claude-code… | medium | 2 |
 | `cron-to-systemd-timer-migration-v1` | Migrate crontab entries to systemd service and timer units | hermes, grokbot, claude-code… | medium | 2 |
 
-### `automation/desktop-automation` (1)
+### `automation/desktop-automation` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `desktop-automation-workflow` | Desktop GUI automation | hermes, cursor, claude-code… | medium | 2 |
+| `windows-mcp-desktop-task-allowlisted-tools-v1` | Bounded Windows desktop task with allowlisted Windows-MCP tools | hermes, grokbot, openclaw… | high | 2 |
 
 ### `automation/iot` (2)
 
@@ -220,7 +221,7 @@ Auto-generated. **27** domains, **199** categories, **358** templates.
 |----|-------|--------|------|----------|
 | `phone-voice-agents-workflow` | Phone and voice agent call planning and review | hermes, grokbot, generic-mcp-agents… | high | 2 |
 
-## Domain: `content-marketing` (19 templates)
+## Domain: `content-marketing` (20 templates)
 
 ### `content-marketing/ads-performance` (1)
 
@@ -259,10 +260,11 @@ Auto-generated. **27** domains, **199** categories, **358** templates.
 |----|-------|--------|------|----------|
 | `landing-pages-workflow` | Landing pages and CRO | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-### `content-marketing/newsletter` (1)
+### `content-marketing/newsletter` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `listmonk-campaign-preflight-test-send-v1` | listmonk newsletter campaign preflight and internal test send | hermes, grokbot, openclaw… | high | 2 |
 | `newsletter-workflow` | Newsletter Drafting and Compliance | hermes, grokbot, claude-code… | medium | 2 |
 
 ### `content-marketing/seo` (2)
@@ -361,13 +363,14 @@ Auto-generated. **27** domains, **199** categories, **358** templates.
 |----|-------|--------|------|----------|
 | `qos-csat-workflow` | CSAT and support quality review | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 
-## Domain: `data-analytics` (14 templates)
+## Domain: `data-analytics` (15 templates)
 
-### `data-analytics/bi-dashboards` (1)
+### `data-analytics/bi-dashboards` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `bi-dashboards-workflow` | BI dashboard specification and metric definitions | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `metabase-dashboard-metric-consistency-review-v1` | Metabase dashboard metric consistency review | hermes, grokbot, openclaw… | medium | 2 |
 
 ### `data-analytics/data-cleaning` (2)
 
@@ -716,13 +719,14 @@ Auto-generated. **27** domains, **199** categories, **358** templates.
 | `employee-onboarding-provisioning-v1` | New hire onboarding checklist and provisioning tracker | hermes, grokbot, cursor… | medium | 2 |
 | `onboarding-workflow` | Onboarding | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-## Domain: `it-operations-support` (17 templates)
+## Domain: `it-operations-support` (18 templates)
 
-### `it-operations-support/active-directory-entra` (1)
+### `it-operations-support/active-directory-entra` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `active-directory-entra-workflow` | Active Directory and Entra ID | hermes, claude-code, cursor… | high | 2 |
+| `maester-entra-security-baseline-report-triage-v1` | Maester Entra security baseline report and remediation triage | hermes, grokbot, claude-code… | medium | 2 |
 
 ### `it-operations-support/backup-restore` (2)
 
@@ -808,7 +812,7 @@ Auto-generated. **27** domains, **199** categories, **358** templates.
 | `gdpr-dsar-intake-response-v1` | GDPR DSAR intake and response workflow | hermes, grokbot, cursor… | high | 2 |
 | `privacy-compliance-workflow` | Privacy and compliance | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-## Domain: `media` (19 templates)
+## Domain: `media` (21 templates)
 
 ### `media/3d-modeling` (2)
 
@@ -837,10 +841,11 @@ Auto-generated. **27** domains, **199** categories, **358** templates.
 | `image-comfyui-sdxl-workflow` | SDXL-Bilder over ComfyUI-Workflow | hermes, generic-mcp-agents, openclaw | medium | 2 |
 | `image-generation-mcp-focus` | Bildgenerierung: ComfyUI, Cloudinary and Skills | hermes, generic-mcp-agents, openclaw | medium | 2 |
 
-### `media/music` (1)
+### `media/music` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `beets-library-import-tag-audit-v1` | beets music library import and tag audit | hermes, grokbot, openclaw… | medium | 2 |
 | `music-workflow` | Songwriting and AI-Musik-Prompts | hermes, openclaw, generic | medium | 2 |
 
 ### `media/photo-imaging` (2)
@@ -883,11 +888,12 @@ Auto-generated. **27** domains, **199** categories, **358** templates.
 |----|-------|--------|------|----------|
 | `video-remotion-programmatic` | Datengetriebenes Video with Remotion | hermes, claude-code, cursor… | medium | 2 |
 
-### `media/youtube-content` (1)
+### `media/youtube-content` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `youtube-content-workflow` | YouTube Transcript to Chapters and Content | hermes, openclaw, generic | low | 2 |
+| `youtube-video-metadata-chapter-audit-v1` | YouTube video metadata and chapter audit | hermes, grokbot, openclaw… | medium | 2 |
 
 ## Domain: `office-documents` (20 templates)
 
@@ -1060,7 +1066,7 @@ Auto-generated. **27** domains, **199** categories, **358** templates.
 | `property-search-workflow` | Immobiliensuche | hermes, grokbot, generic-mcp-agents… | low | 2 |
 | `rental-application-checklist-v1` | Rental application document checklist and packet assembly | hermes, grokbot, openclaw… | medium | 2 |
 
-## Domain: `research-knowledge` (15 templates)
+## Domain: `research-knowledge` (16 templates)
 
 ### `research-knowledge/academic` (1)
 
@@ -1083,10 +1089,11 @@ Auto-generated. **27** domains, **199** categories, **358** templates.
 | `library-zotero-workflow` | Build a Zotero collection from a reading list | hermes, claude-code, cursor… | low | 2 |
 | `zotero-duplicate-merge-citekey-cleanup-v1` | Zotero duplicate merge plan and Better BibTeX citation key cleanup | hermes, grokbot, claude-code… | high | 2 |
 
-### `research-knowledge/news-monitoring` (1)
+### `research-knowledge/news-monitoring` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `miniflux-feed-health-unread-digest-v1` | Miniflux daily topic digest with feed health report | hermes, grokbot, openclaw… | medium | 2 |
 | `news-monitoring-workflow` | News Monitoring and Alerts | hermes, grokbot, generic | low | 2 |
 
 ### `research-knowledge/patents` (2)
@@ -1117,7 +1124,7 @@ Auto-generated. **27** domains, **199** categories, **358** templates.
 | `wikis-documentation-mcp-focus` | Wiki-Docs: MCP for Research | generic-mcp-agents, grokbot | low | 2 |
 | `wikis-documentation-workflow` | Structure wiki documentation | cursor, claude-code, generic | low | 2 |
 
-## Domain: `sales-crm` (15 templates)
+## Domain: `sales-crm` (16 templates)
 
 ### `sales-crm/amazon` (1)
 
@@ -1138,10 +1145,11 @@ Auto-generated. **27** domains, **199** categories, **358** templates.
 |----|-------|--------|------|----------|
 | `e-commerce-workflow` | E-Commerce Ops (cross-channel) | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
-### `sales-crm/etsy` (1)
+### `sales-crm/etsy` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
+| `etsy-shop-listing-quality-audit-v1` | Etsy shop listing title, tag, and attribute quality audit | hermes, grokbot, openclaw… | medium | 2 |
 | `etsy-workflow` | Etsy shop and listing operations | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
 ### `sales-crm/kdp` (1)
