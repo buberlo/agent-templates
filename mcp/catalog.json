@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-11-30T00:00:00Z",
-  "count": 165,
+  "count": 173,
   "servers": [
     {
       "name": "Agent Skills progressive disclosure",
@@ -2093,6 +2093,94 @@
       ],
       "auth": "local Java runtime and PDF files",
       "risk_notes": "Reads and extracts embedded invoice XML from PDFs; process personal and banking data locally, redact IBANs, and never send rejections or payment instructions."
+    },
+    {
+      "name": "Windows-MCP (CursorTouch)",
+      "url": "https://github.com/CursorTouch/Windows-MCP",
+      "type": "MCP",
+      "stars": null,
+      "categories": [
+        "automation/desktop-automation"
+      ],
+      "auth": "local Windows user session over stdio; an auth key, IP allowlist, and TLS for network transports",
+      "risk_notes": "Grants real desktop control on Windows and can click, type, and change files; run it with an allowlist, a strict control policy, PowerShell and Registry excluded, and a human takeover path."
+    },
+    {
+      "name": "Miniflux REST API",
+      "url": "https://miniflux.app/docs/api.html",
+      "type": "API",
+      "stars": null,
+      "categories": [
+        "research-knowledge/news-monitoring"
+      ],
+      "auth": "per-application API key in the X-Auth-Token header",
+      "risk_notes": "Reads feeds and can mark entries read; keep the API key in an environment variable, propose exact entry_ids, and never mark all read or delete feeds."
+    },
+    {
+      "name": "listmonk MCP server (built-in)",
+      "url": "https://listmonk.app/docs/apis/mcp/",
+      "type": "MCP",
+      "stars": null,
+      "categories": [
+        "content-marketing/newsletter"
+      ],
+      "auth": "listmonk API user token in the Authorization header",
+      "risk_notes": "Can perform any campaign action the API user is allowed, including destructive ones and real sends; use a role that cannot change status or delete, and send only to an internal seed list."
+    },
+    {
+      "name": "beets (CLI)",
+      "url": "https://github.com/beetbox/beets",
+      "type": "CLI",
+      "stars": null,
+      "categories": [
+        "media/music"
+      ],
+      "auth": "local library database and filesystem access",
+      "risk_notes": "Imports, moves, and tags music files and can delete them with -d; always dry-run first, back up the database, and never run remove -d or dup -d."
+    },
+    {
+      "name": "Maester (PowerShell)",
+      "url": "https://github.com/maester365/maester",
+      "type": "CLI",
+      "stars": null,
+      "categories": [
+        "it-operations-support/active-directory-entra"
+      ],
+      "auth": "Microsoft Graph read-only account, usually Global Reader",
+      "risk_notes": "Runs read-only Entra baseline tests but the report contains tenant details; use a read-only account, store the report privately, and never change Conditional Access or tenant settings."
+    },
+    {
+      "name": "Etsy Dev MCP server",
+      "url": "https://developers.etsy.com/documentation/mcp_server/devmcpserver",
+      "type": "MCP",
+      "stars": null,
+      "categories": [
+        "sales-crm/etsy"
+      ],
+      "auth": "none for the MCP server; the Etsy API uses x-api-key plus OAuth 2.0",
+      "risk_notes": "Documents the Etsy Open API v3 and does not call Etsy itself; the real risk sits in the API token, so keep it read-only with listings_r and never call updateListing from this audit."
+    },
+    {
+      "name": "Metabase MCP server (built-in)",
+      "url": "https://www.metabase.com/docs/latest/ai/mcp",
+      "type": "MCP",
+      "stars": null,
+      "categories": [
+        "data-analytics/bi-dashboards"
+      ],
+      "auth": "OAuth 2.0 against the Metabase embedded server; inherits the signed-in person's permissions",
+      "risk_notes": "Inherits the signed-in person's permissions and exposes write and raw SQL tools; request only content:read and query:run, avoid execute_sql unless approved, and require owner approval for any write."
+    },
+    {
+      "name": "YouTube Data API v3",
+      "url": "https://developers.google.com/youtube/v3/docs/videos",
+      "type": "API",
+      "stars": null,
+      "categories": [
+        "media/youtube-content"
+      ],
+      "auth": "Google Cloud OAuth client with the youtube scope",
+      "risk_notes": "Reads metadata cheaply but videos.update costs 50 units per call and can clear omitted fields; read the full part, change only approved fields, send the whole part back, and keep the OAuth token in the environment."
     }
   ]
 }

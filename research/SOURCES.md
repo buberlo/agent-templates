@@ -2,7 +2,7 @@
 
 As of: 2026-12-01 (Europe/Vienna). Each URL below was cited in at least one category file.
 
-Unique HTTP sources: **742**
+Unique HTTP sources: **772**
 
 Raw research dumps are not versioned (see `.gitignore`).
 
@@ -803,3 +803,36 @@ Important primary sources (short)
 - https://www.nimh.nih.gov/health/find-help
 - https://www.who.int/news-room/fact-sheets/detail/mental-disorders
 - https://www.who.int/news-room/fact-sheets/detail/physical-activity
+
+## Batch 26
+
+- https://beets.readthedocs.io/en/stable/guides/tagger.html
+- https://beets.readthedocs.io/en/stable/plugins/duplicates.html
+- https://beets.readthedocs.io/en/stable/plugins/missing.html
+- https://beets.readthedocs.io/en/stable/reference/cli.html
+- https://developers.etsy.com/documentation/essentials/authentication
+- https://developers.etsy.com/documentation/essentials/rate-limits
+- https://developers.etsy.com/documentation/mcp_server/devmcpserver
+- https://developers.etsy.com/documentation/tutorials/listings
+- https://developers.google.com/youtube/v3/determine_quota_cost
+- https://developers.google.com/youtube/v3/docs/videos
+- https://developers.google.com/youtube/v3/docs/videos/list
+- https://developers.google.com/youtube/v3/docs/videos/update
+- https://github.com/CursorTouch/Windows-MCP
+- https://github.com/beetbox/beets
+- https://github.com/knadh/listmonk
+- https://github.com/maester365/maester
+- https://github.com/metabase/metabase/blob/master/src/metabase/mcp/README.md
+- https://github.com/miniflux/python-client
+- https://github.com/miniflux/v2/blob/main/internal/api/README.md
+- https://listmonk.app/docs/apis/apis/
+- https://listmonk.app/docs/apis/campaigns/
+- https://listmonk.app/docs/apis/mcp/
+- https://listmonk.app/docs/templating/
+- https://maester.dev/docs/getting-started
+- https://maester.dev/docs/installation
+- https://miniflux.app/docs/api.html
+- https://pypi.org/project/windows-mcp/
+- https://support.google.com/youtube/answer/9884579?hl=en
+- https://www.metabase.com/docs/latest/ai/mcp
+- https://www.metabase.com/features/mcp-server
