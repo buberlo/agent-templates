@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T00:00:00Z",
-  "count": 173,
+  "generated_at": "2026-12-06T00:00:00Z",
+  "count": 175,
   "servers": [
     {
       "name": "Agent Skills progressive disclosure",
@@ -2181,6 +2181,30 @@
       ],
       "auth": "Google Cloud OAuth client with the youtube scope",
       "risk_notes": "Reads metadata cheaply but videos.update costs 50 units per call and can clear omitted fields; read the full part, change only approved fields, send the whole part back, and keep the OAuth token in the environment."
+    },
+    {
+      "name": "Attio MCP (hosted)",
+      "url": "https://docs.attio.com/mcp/overview",
+      "type": "MCP",
+      "stars": null,
+      "categories": [
+        "sales-crm/crm",
+        "sales-crm/leadgen"
+      ],
+      "auth": "OAuth as the Attio user; no API key",
+      "risk_notes": "Read operations are auto-approved while write operations ask for confirmation, so keep the pipeline review read-only and approve any note, task, stage or status change item by item."
+    },
+    {
+      "name": "Close MCP server (remote)",
+      "url": "https://developer.close.com/mcp/",
+      "type": "MCP",
+      "stars": null,
+      "categories": [
+        "sales-crm/crm",
+        "sales-crm/offers-proposals"
+      ],
+      "auth": "OAuth 2.0 or Close-API-Key with a Close-Scope header",
+      "risk_notes": "Use the mcp.read scope for pipeline reviews; never grant mcp.write_destructive, and propose every stage or status edit for explicit approval before it runs."
     }
   ]
 }
