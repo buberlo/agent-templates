@@ -2,7 +2,7 @@
 
 As of: 2026-12-01 (Europe/Vienna). Each URL below was cited in at least one category file.
 
-Unique HTTP sources: **772**
+Unique HTTP sources: **820**
 
 Raw research dumps are not versioned (see `.gitignore`).
 
@@ -836,3 +836,54 @@ Important primary sources (short)
 - https://support.google.com/youtube/answer/9884579?hl=en
 - https://www.metabase.com/docs/latest/ai/mcp
 - https://www.metabase.com/features/mcp-server
+
+## Batch 27
+
+- https://changedetection.io/docs/api_v1/index.html
+- https://developer.close.com/mcp/
+- https://developer.close.com/resources/opportunities/
+- https://developer.close.com/topics/rate-limits/
+- https://developer.ticketmaster.com/products-and-docs/apis/discovery-api/v2/
+- https://developer.ticketmaster.com/support/terms-of-use/
+- https://developer.woocommerce.com/docs/apis/rest-api/
+- https://developers.google.com/search/docs/appearance/structured-data/product
+- https://developers.google.com/workspace/calendar/api/v3/reference/events
+- https://developers.google.com/workspace/gmail/api/guides/drafts
+- https://developers.google.com/workspace/sheets/api/guides/concepts
+- https://docs.attio.com/mcp/overview
+- https://docs.attio.com/rest-api/endpoint-reference/records/list-records
+- https://docs.attio.com/rest-api/endpoint-reference/records/upsert-a-record
+- https://docs.stripe.com/api/quotes
+- https://docs.stripe.com/quotes
+- https://docs.stripe.com/quotes/overview
+- https://duffel.com/docs/api/v2/offer-requests
+- https://duffel.com/docs/api/v2/offers
+- https://duffel.com/docs/guides/displaying-the-cancellation-timeline
+- https://duffel.com/docs/guides/getting-started-with-flights
+- https://duffel.com/docs/guides/getting-started-with-stays
+- https://esta.cbp.dhs.gov/
+- https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm
+- https://github.com/dgtlmoon/changedetection.io
+- https://github.com/stripe/agent-toolkit
+- https://github.com/woocommerce/woocommerce
+- https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/entry-exit-system_en
+- https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/electronic-mail-marketing/
+- https://kdp.amazon.com/en_US/help/topic/G200652170
+- https://kdp.amazon.com/en_US/help/topic/G201097560
+- https://kdp.amazon.com/en_US/help/topic/G201298500
+- https://kdp.amazon.com/en_US/help/topic/G202172740
+- https://schema.org/Offer
+- https://shopify.dev/docs/api/admin-graphql
+- https://shopify.dev/docs/api/admin-graphql/latest/mutations/productUpdate
+- https://shopify.dev/docs/api/admin-graphql/latest/queries/products
+- https://shopify.dev/docs/api/usage/bulk-operations/queries
+- https://shopify.dev/docs/api/usage/rate-limits
+- https://woocommerce.com/document/managing-orders/order-statuses/
+- https://woocommerce.com/document/woocommerce-refunds/
+- https://woocommerce.github.io/woocommerce-rest-api-docs/
+- https://www.bisg.org/complete-bisac-subject-headings-list
+- https://www.gov.uk/foreign-travel-advice
+- https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta
+- https://www.rfc-editor.org/rfc/rfc5545
+- https://www.rfc-editor.org/rfc/rfc8058
+- https://www.rfc-editor.org/rfc/rfc9309

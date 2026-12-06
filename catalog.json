@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:00:00Z",
+  "generated_at": "2026-12-06T00:00:00Z",
   "domains": [
     {
       "slug": "agent-platforms",
@@ -7806,14 +7806,18 @@
     },
     {
       "id": "crm-workflow",
-      "title": "CRM Pipeline & Data Hygiene",
+      "title": "Stale deal and pipeline hygiene review in Attio or Close",
       "domain": "sales-crm",
       "category": "crm",
       "tags": [
         "crm",
-        "pipeline",
+        "pipeline-hygiene",
+        "stale-deals",
         "attio",
-        "close"
+        "close",
+        "sales-ops",
+        "read-only",
+        "weekly-review"
       ],
       "target_agents": [
         "hermes",
@@ -7821,10 +7825,10 @@
         "generic-mcp-agents",
         "generic"
       ],
-      "risk_level": "low",
+      "risk_level": "medium",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-12-06",
       "path": "domains/sales-crm/crm/crm-workflow.md"
     },
     {
@@ -7856,13 +7860,18 @@
     },
     {
       "id": "e-commerce-workflow",
-      "title": "E-Commerce Ops (cross-channel)",
+      "title": "WooCommerce order exception triage with the REST API",
       "domain": "sales-crm",
       "category": "e-commerce",
       "tags": [
-        "ecommerce",
+        "woocommerce",
         "orders",
-        "catalog"
+        "triage",
+        "rest-api",
+        "order-status",
+        "refunds",
+        "customer-service",
+        "read-only"
       ],
       "target_agents": [
         "hermes",
@@ -7870,10 +7879,10 @@
         "generic-mcp-agents",
         "generic"
       ],
-      "risk_level": "low",
+      "risk_level": "medium",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-12-06",
       "path": "domains/sales-crm/e-commerce/e-commerce-workflow.md"
     },
     {
@@ -7927,13 +7936,18 @@
     },
     {
       "id": "kdp-workflow",
-      "title": "Amazon KDP & Buch-Metadaten",
+      "title": "Amazon KDP book metadata pre-publish check",
       "domain": "sales-crm",
       "category": "kdp",
       "tags": [
         "kdp",
         "publishing",
-        "amazon"
+        "metadata",
+        "keywords",
+        "categories",
+        "isbn",
+        "self-publishing",
+        "preflight"
       ],
       "target_agents": [
         "hermes",
@@ -7943,8 +7957,8 @@
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-12-06",
       "path": "domains/sales-crm/kdp/kdp-workflow.md"
     },
     {
@@ -7971,13 +7985,18 @@
     },
     {
       "id": "leadgen-workflow",
-      "title": "Leadgen & ICP-Listen",
+      "title": "ICP-scored lead list with source evidence before CRM import",
       "domain": "sales-crm",
       "category": "leadgen",
       "tags": [
         "leadgen",
         "icp",
-        "prospecting"
+        "prospecting",
+        "lead-scoring",
+        "source-evidence",
+        "crm-import",
+        "deduplication",
+        "compliance"
       ],
       "target_agents": [
         "hermes",
@@ -7987,8 +8006,8 @@
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-12-06",
       "path": "domains/sales-crm/leadgen/leadgen-workflow.md"
     },
     {
@@ -8014,13 +8033,17 @@
     },
     {
       "id": "offers-proposals-workflow",
-      "title": "Angebote & Sales Proposals",
+      "title": "Sales quote and proposal drafting with Stripe Quotes",
       "domain": "sales-crm",
       "category": "offers-proposals",
       "tags": [
         "proposal",
         "quoting",
-        "b2b"
+        "stripe",
+        "line-items",
+        "sales-crm",
+        "invoicing",
+        "approval"
       ],
       "target_agents": [
         "hermes",
@@ -8030,8 +8053,8 @@
       ],
       "risk_level": "medium",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-12-06",
       "path": "domains/sales-crm/offers-proposals/offers-proposals-workflow.md"
     },
     {
@@ -8059,14 +8082,18 @@
     },
     {
       "id": "outreach-workflow",
-      "title": "1:1 Outreach & Sequencing",
+      "title": "Personalized one-to-one outreach drafts with sender-compliance checks",
       "domain": "sales-crm",
       "category": "outreach",
       "tags": [
         "outreach",
         "email",
-        "sdr",
-        "sales-crm"
+        "gmail",
+        "compliance",
+        "can-spam",
+        "pecr",
+        "gdpr",
+        "suppression-list"
       ],
       "target_agents": [
         "hermes",
@@ -8076,19 +8103,22 @@
       ],
       "risk_level": "medium",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-12-06",
       "path": "domains/sales-crm/outreach/outreach-workflow.md"
     },
     {
       "id": "price-monitoring-workflow",
-      "title": "Preis- & Wettbewerbsmonitoring",
+      "title": "Competitor price watch with changedetection.io and structured offer data",
       "domain": "sales-crm",
       "category": "price-monitoring",
       "tags": [
-        "pricing",
-        "monitoring",
-        "competitive"
+        "competitor-pricing",
+        "price-watch",
+        "changedetection",
+        "schema-org",
+        "json-ld",
+        "robots-txt"
       ],
       "target_agents": [
         "hermes",
@@ -8098,8 +8128,8 @@
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-12-06",
       "path": "domains/sales-crm/price-monitoring/price-monitoring-workflow.md"
     },
     {
@@ -8130,13 +8160,16 @@
     },
     {
       "id": "shopify-workflow",
-      "title": "Shopify Store Ops & catalog",
+      "title": "Shopify product catalog data-quality audit with the Admin GraphQL API",
       "domain": "sales-crm",
       "category": "shopify",
       "tags": [
         "shopify",
-        "ecommerce",
-        "sales-crm"
+        "catalog-audit",
+        "data-quality",
+        "admin-graphql",
+        "bulk-operations",
+        "seo-fields"
       ],
       "target_agents": [
         "hermes",
@@ -8146,8 +8179,8 @@
       ],
       "risk_level": "medium",
       "example_count": 2,
-      "version": "1.1.0",
-      "updated": "2026-11-23",
+      "version": "1.2.0",
+      "updated": "2026-12-06",
       "path": "domains/sales-crm/shopify/shopify-workflow.md"
     },
     {
@@ -9438,13 +9471,16 @@
     },
     {
       "id": "event-planning-workflow",
-      "title": "Event Planning",
+      "title": "Event venue, vendor and budget tracker with deadline calendar",
       "domain": "travel-events",
       "category": "event-planning",
       "tags": [
-        "event",
-        "travel-events",
-        "mcp"
+        "event-planning",
+        "venue-comparison",
+        "vendor-quotes",
+        "budget-tracker",
+        "deadlines",
+        "icalendar"
       ],
       "target_agents": [
         "hermes",
@@ -9452,10 +9488,10 @@
         "generic-mcp-agents",
         "generic"
       ],
-      "risk_level": "low",
+      "risk_level": "medium",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-12-06",
       "path": "domains/travel-events/event-planning/event-planning-workflow.md"
     },
     {
@@ -9505,13 +9541,17 @@
     },
     {
       "id": "flights-hotels-workflow",
-      "title": "Flights and Hotels",
+      "title": "Flight and hotel offer comparison with total trip cost and change rules",
       "domain": "travel-events",
       "category": "flights-hotels",
       "tags": [
-        "fluege",
-        "travel-events",
-        "mcp"
+        "flights",
+        "hotels",
+        "duffel",
+        "total-trip-cost",
+        "fare-rules",
+        "cancellation-timeline",
+        "offer-expiry"
       ],
       "target_agents": [
         "hermes",
@@ -9519,21 +9559,25 @@
         "generic-mcp-agents",
         "generic"
       ],
-      "risk_level": "low",
+      "risk_level": "medium",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-12-06",
       "path": "domains/travel-events/flights-hotels/flights-hotels-workflow.md"
     },
     {
       "id": "tickets-workflow",
-      "title": "Tickets",
+      "title": "Event ticket on-sale tracker and official-seller check",
       "domain": "travel-events",
       "category": "tickets",
       "tags": [
-        "tickets",
-        "travel-events",
-        "mcp"
+        "event-tickets",
+        "on-sale",
+        "presale",
+        "ticketmaster",
+        "official-seller",
+        "calendar-reminders",
+        "resale-warning"
       ],
       "target_agents": [
         "hermes",
@@ -9543,8 +9587,8 @@
       ],
       "risk_level": "low",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-12-06",
       "path": "domains/travel-events/tickets/tickets-workflow.md"
     },
     {
@@ -9570,13 +9614,17 @@
     },
     {
       "id": "trip-planning-workflow",
-      "title": "Trip planning",
+      "title": "Pre-trip document and entry-requirements checklist",
       "domain": "travel-events",
       "category": "trip-planning",
       "tags": [
-        "trip-planning",
-        "travel-events",
-        "mcp"
+        "passport-validity",
+        "visa",
+        "esta",
+        "uk-eta",
+        "entry-exit-system",
+        "travel-advice",
+        "document-checklist"
       ],
       "target_agents": [
         "hermes",
@@ -9584,10 +9632,10 @@
         "generic-mcp-agents",
         "generic"
       ],
-      "risk_level": "low",
+      "risk_level": "medium",
       "example_count": 2,
-      "version": "1.0.0",
-      "updated": "2026-11-23",
+      "version": "1.1.0",
+      "updated": "2026-12-06",
       "path": "domains/travel-events/trip-planning/trip-planning-workflow.md"
     }
   ]

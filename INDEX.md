@@ -1136,14 +1136,14 @@ Auto-generated. **27** domains, **199** categories, **366** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `crm-workflow` | CRM Pipeline & Data Hygiene | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `crm-workflow` | Stale deal and pipeline hygiene review in Attio or Close | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 | `hubspot-duplicate-contact-review-v1` | HubSpot duplicate contact and company review with the HubSpot MCP server | grokbot, claude-code, cursor… | high | 2 |
 
 ### `sales-crm/e-commerce` (1)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `e-commerce-workflow` | E-Commerce Ops (cross-channel) | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `e-commerce-workflow` | WooCommerce order exception triage with the REST API | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 
 ### `sales-crm/etsy` (2)
 
@@ -1156,14 +1156,14 @@ Auto-generated. **27** domains, **199** categories, **366** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `kdp-workflow` | Amazon KDP & Buch-Metadaten | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `kdp-workflow` | Amazon KDP book metadata pre-publish check | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
 ### `sales-crm/leadgen` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `leadgen-mcp-focus` | Leadgen: Recherche-MCP vs. CRM-Import | hermes, grokbot, generic-mcp-agents… | low | 2 |
-| `leadgen-workflow` | Leadgen & ICP-Listen | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `leadgen-workflow` | ICP-scored lead list with source evidence before CRM import | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
 ### `sales-crm/marketplaces` (1)
 
@@ -1175,27 +1175,27 @@ Auto-generated. **27** domains, **199** categories, **366** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `offers-proposals-workflow` | Angebote & Sales Proposals | hermes, grokbot, generic-mcp-agents… | medium | 2 |
+| `offers-proposals-workflow` | Sales quote and proposal drafting with Stripe Quotes | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 
 ### `sales-crm/outreach` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `outreach-mcp-focus` | Outreach: E-Mail-Skills vs. CRM-MCP | hermes, grokbot, generic-mcp-agents… | medium | 2 |
-| `outreach-workflow` | 1:1 Outreach & Sequencing | hermes, grokbot, generic-mcp-agents… | medium | 2 |
+| `outreach-workflow` | Personalized one-to-one outreach drafts with sender-compliance checks | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 
 ### `sales-crm/price-monitoring` (1)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `price-monitoring-workflow` | Preis- & Wettbewerbsmonitoring | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `price-monitoring-workflow` | Competitor price watch with changedetection.io and structured offer data | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
 ### `sales-crm/shopify` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `shopify-theme-check-preview-release-review-v1` | Shopify theme check and preview release review | hermes, grokbot, claude-code… | medium | 2 |
-| `shopify-workflow` | Shopify Store Ops & catalog | hermes, grokbot, generic-mcp-agents… | medium | 2 |
+| `shopify-workflow` | Shopify product catalog data-quality audit with the Admin GraphQL API | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 
 ## Domain: `science-engineering` (10 templates)
 
@@ -1394,7 +1394,7 @@ Auto-generated. **27** domains, **199** categories, **366** templates.
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `event-planning-workflow` | Event Planning | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `event-planning-workflow` | Event venue, vendor and budget tracker with deadline calendar | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 | `event-run-of-show-comms-drafter-v1` | Event run-of-show and attendee communications drafter | hermes, grokbot, generic-mcp-agents | medium | 2 |
 
 ### `travel-events/flights-hotels` (2)
@@ -1402,17 +1402,17 @@ Auto-generated. **27** domains, **199** categories, **366** templates.
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `flight-disruption-rebooking-checklist-v1` | Flight disruption rebooking and passenger-rights checklist | hermes, grokbot, openclaw… | medium | 2 |
-| `flights-hotels-workflow` | Flights and Hotels | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `flights-hotels-workflow` | Flight and hotel offer comparison with total trip cost and change rules | hermes, grokbot, generic-mcp-agents… | medium | 2 |
 
 ### `travel-events/tickets` (1)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
-| `tickets-workflow` | Tickets | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `tickets-workflow` | Event ticket on-sale tracker and official-seller check | hermes, grokbot, generic-mcp-agents… | low | 2 |
 
 ### `travel-events/trip-planning` (2)
 
 | id | title | agents | risk | examples |
 |----|-------|--------|------|----------|
 | `multi-city-itinerary-planner-v1` | Multi-city trip itinerary planner | hermes, grokbot, generic-mcp-agents | low | 2 |
-| `trip-planning-workflow` | Trip planning | hermes, grokbot, generic-mcp-agents… | low | 2 |
+| `trip-planning-workflow` | Pre-trip document and entry-requirements checklist | hermes, grokbot, generic-mcp-agents… | medium | 2 |
