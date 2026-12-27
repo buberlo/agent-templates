@@ -1,6 +1,6 @@
 # agent-templates
 
-Public **template database** for AI agents (Hermes, Grok Bot, OpenClaw, Claude Code, Codex, Cursor, generic MCP agents): **which tools fit which job**, with workflows, MCP catalog, basic examples, and approval rules.
+Public **template database** for AI agents (Hermes, Grok Bot, OpenClaw, Claude Code, Codex, Cursor, generic MCP agents): **which tools fit which job**, with workflows, MCP catalog, basic examples, and approval rules. This repository is the AgentStencil content source.
 
 Research baseline: **2026-11-24** (see `research/SOURCES.md`; raw archive is not versioned).
 
@@ -69,3 +69,15 @@ Templates are **maintained manually** (no bulk generator). Research archives sta
 ## Privacy
 
 No secrets or customer data in examples. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Related projects
+
+- **AgentStencil web catalog** — public site for browsing, searching, and exporting templates from this repository: [https://agent-templates-web.vercel.app](https://agent-templates-web.vercel.app). Source: [buberlo/agent-templates-web](https://github.com/buberlo/agent-templates-web).
+- **aaf-gate** — deterministic runtime guardrail and governance gate, licensed Apache-2.0: [buberlo/aaf-gate](https://github.com/buberlo/aaf-gate).
+- **Warden** — local-first enterprise desktop workspace that integrates AgentStencil templates and `aaf-gate`. The Warden repository is currently private.
+
+## License
+
+Copyright 2026 Konrad Kern.
+
+This repository is licensed under the Apache License, Version 2.0 (`Apache-2.0`). See [LICENSE](LICENSE).
